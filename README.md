@@ -1,0 +1,29 @@
+# Wa-Iro Color Wheel
+
+A color wheel of 630 traditional Japanese colors (和色), collected from
+[wa-iro.com](https://wa-iro.com/) and [iro-code.com](https://iro-code.com/).
+Colors that share a HEX code are kept once.
+
+## Files
+
+- `index.html` — interactive color wheel. Tiles are arranged by hue around the
+  circle and by lightness from the center (pale) to the rim (dark). Click a tile
+  to see its name, reading, romaji, HEX, RGB and HSL; use the search box to
+  filter.
+- `list.html` — the same 630 colors as a swatch grid.
+- `wairo-colors.csv` — color data (`kana,romaji,name,hex,source,url`).
+- `wairo-colors.md` — color data as a Markdown table.
+- `build_wheel.py` — builds `index.html` from `wairo-colors.csv`.
+
+## Notes
+
+- wa-iro.com: 313 colors, with kana readings, romaji and HEX.
+- iro-code.com 和色図鑑: 317 additional colors whose HEX is not already listed
+  (romaji comes from the page slug).
+- 630 colors in total.
+
+## Rebuild
+
+```sh
+python3 build_wheel.py
+```

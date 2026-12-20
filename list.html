@@ -1,0 +1,2572 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>和色 一覧（色見本）</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:#f4f4f4;color:#111}
+@media (prefers-color-scheme:dark){body{background:#181818;color:#eee}}
+header{position:sticky;top:0;z-index:5;padding:12px 16px;background:inherit;border-bottom:1px solid #8884;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+h1{font-size:16px;margin:0 10px 0 0}
+input[type=search]{flex:1;min-width:200px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}
+button{padding:7px 12px;border:1px solid #8886;border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer}
+button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+@media (prefers-color-scheme:dark){button[aria-pressed=true]{background:#eee;color:#111;border-color:#eee}}
+#count{font-size:12px;opacity:.65;margin-left:auto;white-space:nowrap}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:12px;padding:16px}
+.c{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 1px 3px #0002;cursor:copy}
+@media (prefers-color-scheme:dark){.c{background:#222}}
+.sw{height:108px;display:flex;align-items:flex-end;justify-content:flex-end;padding:6px 8px;border:1px solid #0002}
+.hx{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.9}
+.meta{padding:8px 10px 10px;display:flex;flex-direction:column;gap:1px}
+.meta b{font-size:14px;font-weight:600}
+.k{font-size:11px;opacity:.7}
+.c.copied{outline:2px solid #0a84ff;outline-offset:-2px}
+</style></head><body>
+<header>
+  <h1>和色 一覧 <small style="font-weight:400;opacity:.6">630色</small></h1>
+  <input id="q" type="search" placeholder="色名・読み・ローマ字・HEXで絞り込み" aria-label="絞り込み">
+  <span id="count"></span>
+</header>
+<main id="grid">
+<article class="c" data-src="iro-code" data-hex="#8b0000" data-q="真紅  shinku #8b0000">
+  <div class="sw" style="background:#8b0000;color:#fff"><span class="hx">#8b0000</span></div>
+  <div class="meta"><b>真紅</b><span class="k">shinku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#745858" data-q="似紫 にせむらさき nisemurasaki #745858">
+  <div class="sw" style="background:#745858;color:#fff"><span class="hx">#745858</span></div>
+  <div class="meta"><b>似紫</b><span class="k">にせむらさき / nisemurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b22222" data-q="深紅  shinku #b22222">
+  <div class="sw" style="background:#b22222;color:#fff"><span class="hx">#b22222</span></div>
+  <div class="meta"><b>深紅</b><span class="k">shinku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9e7a7a" data-q="梅鼠  umenezumi #9e7a7a">
+  <div class="sw" style="background:#9e7a7a;color:#fff"><span class="hx">#9e7a7a</span></div>
+  <div class="meta"><b>梅鼠</b><span class="k">umenezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#cc5959" data-q="長春  choshun #cc5959">
+  <div class="sw" style="background:#cc5959;color:#fff"><span class="hx">#cc5959</span></div>
+  <div class="meta"><b>長春</b><span class="k">choshun</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#eea9a9" data-q="鴇色  tokiiro #eea9a9">
+  <div class="sw" style="background:#eea9a9;color:#111"><span class="hx">#eea9a9</span></div>
+  <div class="meta"><b>鴇色</b><span class="k">tokiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fef4f4" data-q="桜 さくら sakura #fef4f4">
+  <div class="sw" style="background:#fef4f4;color:#111"><span class="hx">#fef4f4</span></div>
+  <div class="meta"><b>桜</b><span class="k">さくら / sakura</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c73e3a" data-q="銀朱 ぎんしゅ ginshu #c73e3a">
+  <div class="sw" style="background:#c73e3a;color:#fff"><span class="hx">#c73e3a</span></div>
+  <div class="meta"><b>銀朱</b><span class="k">ぎんしゅ / ginshu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fb9996" data-q="桜貝  sakuragai #fb9996">
+  <div class="sw" style="background:#fb9996;color:#111"><span class="hx">#fb9996</span></div>
+  <div class="meta"><b>桜貝</b><span class="k">sakuragai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e68683" data-q="長春 ちょうしゅん choushun #e68683">
+  <div class="sw" style="background:#e68683;color:#111"><span class="hx">#e68683</span></div>
+  <div class="meta"><b>長春</b><span class="k">ちょうしゅん / choushun</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d8bebd" data-q="浪花鼠 なにわねず naniwanezu #d8bebd">
+  <div class="sw" style="background:#d8bebd;color:#111"><span class="hx">#d8bebd</span></div>
+  <div class="meta"><b>浪花鼠</b><span class="k">なにわねず / naniwanezu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eb9793" data-q="乾鮭 からさけ karasake #eb9793">
+  <div class="sw" style="background:#eb9793;color:#111"><span class="hx">#eb9793</span></div>
+  <div class="meta"><b>乾鮭</b><span class="k">からさけ / karasake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7e0f09" data-q="赤銅色  shakudouiro #7e0f09">
+  <div class="sw" style="background:#7e0f09;color:#fff"><span class="hx">#7e0f09</span></div>
+  <div class="meta"><b>赤銅色</b><span class="k">shakudouiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f2bbb8" data-q="虹 にじ niji #f2bbb8">
+  <div class="sw" style="background:#f2bbb8;color:#111"><span class="hx">#f2bbb8</span></div>
+  <div class="meta"><b>虹</b><span class="k">にじ / niji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#96514d" data-q="小豆色  azukiiro #96514d">
+  <div class="sw" style="background:#96514d;color:#fff"><span class="hx">#96514d</span></div>
+  <div class="meta"><b>小豆色</b><span class="k">azukiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eb6159" data-q="中紅 なかべに nakabeni #eb6159">
+  <div class="sw" style="background:#eb6159;color:#fff"><span class="hx">#eb6159</span></div>
+  <div class="meta"><b>中紅</b><span class="k">なかべに / nakabeni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d3c2c1" data-q="桜鼠 さくらねず sakuranezu #d3c2c1">
+  <div class="sw" style="background:#d3c2c1;color:#111"><span class="hx">#d3c2c1</span></div>
+  <div class="meta"><b>桜鼠</b><span class="k">さくらねず / sakuranezu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#feeeed" data-q="桜色  sakurairo #feeeed">
+  <div class="sw" style="background:#feeeed;color:#111"><span class="hx">#feeeed</span></div>
+  <div class="meta"><b>桜色</b><span class="k">sakurairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a86965" data-q="蘇芳香  suoukoh #a86965">
+  <div class="sw" style="background:#a86965;color:#fff"><span class="hx">#a86965</span></div>
+  <div class="meta"><b>蘇芳香</b><span class="k">suoukoh</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#954039" data-q="雀 すずめ suzume #954039">
+  <div class="sw" style="background:#954039;color:#fff"><span class="hx">#954039</span></div>
+  <div class="meta"><b>雀</b><span class="k">すずめ / suzume</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f83929" data-q="紅緋  benihi #f83929">
+  <div class="sw" style="background:#f83929;color:#fff"><span class="hx">#f83929</span></div>
+  <div class="meta"><b>紅緋</b><span class="k">benihi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#85403a" data-q="鳶色  tobiiro #85403a">
+  <div class="sw" style="background:#85403a;color:#fff"><span class="hx">#85403a</span></div>
+  <div class="meta"><b>鳶色</b><span class="k">tobiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e8d3d1" data-q="灰梅  haiume #e8d3d1">
+  <div class="sw" style="background:#e8d3d1;color:#111"><span class="hx">#e8d3d1</span></div>
+  <div class="meta"><b>灰梅</b><span class="k">haiume</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#72221a" data-q="赤銅 しゃくどう shakudou #72221a">
+  <div class="sw" style="background:#72221a;color:#fff"><span class="hx">#72221a</span></div>
+  <div class="meta"><b>赤銅</b><span class="k">しゃくどう / shakudou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e7311d" data-q="猩猩緋 しょうじょうひ shoujouhi #e7311d">
+  <div class="sw" style="background:#e7311d;color:#fff"><span class="hx">#e7311d</span></div>
+  <div class="meta"><b>猩猩緋</b><span class="k">しょうじょうひ / shoujouhi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#904840" data-q="栗梅  kuriume #904840">
+  <div class="sw" style="background:#904840;color:#fff"><span class="hx">#904840</span></div>
+  <div class="meta"><b>栗梅</b><span class="k">kuriume</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b19693" data-q="桜鼠  sakuranezumi #b19693">
+  <div class="sw" style="background:#b19693;color:#111"><span class="hx">#b19693</span></div>
+  <div class="meta"><b>桜鼠</b><span class="k">sakuranezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a0564d" data-q="小豆 あずき azuki #a0564d">
+  <div class="sw" style="background:#a0564d;color:#fff"><span class="hx">#a0564d</span></div>
+  <div class="meta"><b>小豆</b><span class="k">あずき / azuki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8b4239" data-q="鳶 とび tobi #8b4239">
+  <div class="sw" style="background:#8b4239;color:#fff"><span class="hx">#8b4239</span></div>
+  <div class="meta"><b>鳶</b><span class="k">とび / tobi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#df7163" data-q="浅緋  asaake #df7163">
+  <div class="sw" style="background:#df7163;color:#fff"><span class="hx">#df7163</span></div>
+  <div class="meta"><b>浅緋</b><span class="k">asaake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bb5548" data-q="紅樺色  benikabairo #bb5548">
+  <div class="sw" style="background:#bb5548;color:#fff"><span class="hx">#bb5548</span></div>
+  <div class="meta"><b>紅樺色</b><span class="k">benikabairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ce5242" data-q="赤丹  akani #ce5242">
+  <div class="sw" style="background:#ce5242;color:#fff"><span class="hx">#ce5242</span></div>
+  <div class="meta"><b>赤丹</b><span class="k">akani</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e8b2aa" data-q="退紅 あらぞめ arazome #e8b2aa">
+  <div class="sw" style="background:#e8b2aa;color:#111"><span class="hx">#e8b2aa</span></div>
+  <div class="meta"><b>退紅</b><span class="k">あらぞめ / arazome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#433634" data-q="涅色  kuriiro #433634">
+  <div class="sw" style="background:#433634;color:#fff"><span class="hx">#433634</span></div>
+  <div class="meta"><b>涅色</b><span class="k">kuriiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eddbd8" data-q="灰桜 はいざくら haizakura #eddbd8">
+  <div class="sw" style="background:#eddbd8;color:#111"><span class="hx">#eddbd8</span></div>
+  <div class="meta"><b>灰桜</b><span class="k">はいざくら / haizakura</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fae8e5" data-q="淡紅 たんこう tankou #fae8e5">
+  <div class="sw" style="background:#fae8e5;color:#111"><span class="hx">#fae8e5</span></div>
+  <div class="meta"><b>淡紅</b><span class="k">たんこう / tankou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6f514c" data-q="煤竹色  susutakeiro #6f514c">
+  <div class="sw" style="background:#6f514c;color:#fff"><span class="hx">#6f514c</span></div>
+  <div class="meta"><b>煤竹色</b><span class="k">susutakeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#864337" data-q="雀色  suzumeiro #864337">
+  <div class="sw" style="background:#864337;color:#fff"><span class="hx">#864337</span></div>
+  <div class="meta"><b>雀色</b><span class="k">suzumeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f17c67" data-q="珊瑚色  sangoiro #f17c67">
+  <div class="sw" style="background:#f17c67;color:#111"><span class="hx">#f17c67</span></div>
+  <div class="meta"><b>珊瑚色</b><span class="k">sangoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f12b00" data-q="銀朱  ginshu #f12b00">
+  <div class="sw" style="background:#f12b00;color:#fff"><span class="hx">#f12b00</span></div>
+  <div class="meta"><b>銀朱</b><span class="k">ginshu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e66a4f" data-q="鉛丹 えんたん entan #e66a4f">
+  <div class="sw" style="background:#e66a4f;color:#fff"><span class="hx">#e66a4f</span></div>
+  <div class="meta"><b>鉛丹</b><span class="k">えんたん / entan</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e2421f" data-q="紅葉 もみじ momiji #e2421f">
+  <div class="sw" style="background:#e2421f;color:#fff"><span class="hx">#e2421f</span></div>
+  <div class="meta"><b>紅葉</b><span class="k">もみじ / momiji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e94824" data-q="京緋 きょうひ kyouhi #e94824">
+  <div class="sw" style="background:#e94824;color:#fff"><span class="hx">#e94824</span></div>
+  <div class="meta"><b>京緋</b><span class="k">きょうひ / kyouhi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b9887d" data-q="水がき  mizugaki #b9887d">
+  <div class="sw" style="background:#b9887d;color:#111"><span class="hx">#b9887d</span></div>
+  <div class="meta"><b>水がき</b><span class="k">mizugaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ff8264" data-q="紅緋 べにひ benihi #ff8264">
+  <div class="sw" style="background:#ff8264;color:#111"><span class="hx">#ff8264</span></div>
+  <div class="meta"><b>紅緋</b><span class="k">べにひ / benihi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e8380d" data-q="金赤 きんあか kinaka #e8380d">
+  <div class="sw" style="background:#e8380d;color:#fff"><span class="hx">#e8380d</span></div>
+  <div class="meta"><b>金赤</b><span class="k">きんあか / kinaka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#aa4f37" data-q="雀茶  suzumeka #aa4f37">
+  <div class="sw" style="background:#aa4f37;color:#fff"><span class="hx">#aa4f37</span></div>
+  <div class="meta"><b>雀茶</b><span class="k">suzumeka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7b4334" data-q="桧皮色  hiwadairo #7b4334">
+  <div class="sw" style="background:#7b4334;color:#fff"><span class="hx">#7b4334</span></div>
+  <div class="meta"><b>桧皮色</b><span class="k">hiwadairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8f2e14" data-q="弁柄色  bengarairo #8f2e14">
+  <div class="sw" style="background:#8f2e14;color:#fff"><span class="hx">#8f2e14</span></div>
+  <div class="meta"><b>弁柄色</b><span class="k">bengarairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8f2d12" data-q="弁柄 べんがら bengara #8f2d12">
+  <div class="sw" style="background:#8f2d12;color:#fff"><span class="hx">#8f2d12</span></div>
+  <div class="meta"><b>弁柄</b><span class="k">べんがら / bengara</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6c3424" data-q="錆色  sabiiro #6c3424">
+  <div class="sw" style="background:#6c3424;color:#fff"><span class="hx">#6c3424</span></div>
+  <div class="meta"><b>錆色</b><span class="k">sabiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f47a55" data-q="赤橙  akadaidai #f47a55">
+  <div class="sw" style="background:#f47a55;color:#111"><span class="hx">#f47a55</span></div>
+  <div class="meta"><b>赤橙</b><span class="k">akadaidai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fb3c02" data-q="紛紅  magaibeni #fb3c02">
+  <div class="sw" style="background:#fb3c02;color:#fff"><span class="hx">#fb3c02</span></div>
+  <div class="meta"><b>紛紅</b><span class="k">magaibeni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ed6d46" data-q="丹 に ni #ed6d46">
+  <div class="sw" style="background:#ed6d46;color:#fff"><span class="hx">#ed6d46</span></div>
+  <div class="meta"><b>丹</b><span class="k">に / ni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c29b8f" data-q="嵯峨鼠 さがねず saganezu #c29b8f">
+  <div class="sw" style="background:#c29b8f;color:#111"><span class="hx">#c29b8f</span></div>
+  <div class="meta"><b>嵯峨鼠</b><span class="k">さがねず / saganezu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6c3524" data-q="焦茶  kogecha #6c3524">
+  <div class="sw" style="background:#6c3524;color:#fff"><span class="hx">#6c3524</span></div>
+  <div class="meta"><b>焦茶</b><span class="k">kogecha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f19072" data-q="曙色  akebonoiro #f19072">
+  <div class="sw" style="background:#f19072;color:#111"><span class="hx">#f19072</span></div>
+  <div class="meta"><b>曙色</b><span class="k">akebonoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8a3318" data-q="赤錆 あかさび akasabi #8a3318">
+  <div class="sw" style="background:#8a3318;color:#fff"><span class="hx">#8a3318</span></div>
+  <div class="meta"><b>赤錆</b><span class="k">あかさび / akasabi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b55233" data-q="煉瓦 れんが renga #b55233">
+  <div class="sw" style="background:#b55233;color:#fff"><span class="hx">#b55233</span></div>
+  <div class="meta"><b>煉瓦</b><span class="k">れんが / renga</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bd7862" data-q="柿渋色  kakishibuiro #bd7862">
+  <div class="sw" style="background:#bd7862;color:#fff"><span class="hx">#bd7862</span></div>
+  <div class="meta"><b>柿渋色</b><span class="k">kakishibuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e45e32" data-q="丹色  niiro #e45e32">
+  <div class="sw" style="background:#e45e32;color:#fff"><span class="hx">#e45e32</span></div>
+  <div class="meta"><b>丹色</b><span class="k">niiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ab6953" data-q="赭  soho #ab6953">
+  <div class="sw" style="background:#ab6953;color:#fff"><span class="hx">#ab6953</span></div>
+  <div class="meta"><b>赭</b><span class="k">soho</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f8d8cd" data-q="御所染 ごしょぞめ goshozome #f8d8cd">
+  <div class="sw" style="background:#f8d8cd;color:#111"><span class="hx">#f8d8cd</span></div>
+  <div class="meta"><b>御所染</b><span class="k">ごしょぞめ / goshozome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#efab93" data-q="宍色  shishiiro #efab93">
+  <div class="sw" style="background:#efab93;color:#111"><span class="hx">#efab93</span></div>
+  <div class="meta"><b>宍色</b><span class="k">shishiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f5b199" data-q="一斤染  ikkonzome #f5b199">
+  <div class="sw" style="background:#f5b199;color:#111"><span class="hx">#f5b199</span></div>
+  <div class="meta"><b>一斤染</b><span class="k">ikkonzome</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#965036" data-q="檜皮 ひわだ hiwada #965036">
+  <div class="sw" style="background:#965036;color:#fff"><span class="hx">#965036</span></div>
+  <div class="meta"><b>檜皮</b><span class="k">ひわだ / hiwada</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#dd7a55" data-q="肉桂色 にっけいいろ nikkeiiro #dd7a55">
+  <div class="sw" style="background:#dd7a55;color:#111"><span class="hx">#dd7a55</span></div>
+  <div class="meta"><b>肉桂色</b><span class="k">にっけいいろ / nikkeiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ed6d3d" data-q="柿 かき kaki #ed6d3d">
+  <div class="sw" style="background:#ed6d3d;color:#fff"><span class="hx">#ed6d3d</span></div>
+  <div class="meta"><b>柿</b><span class="k">かき / kaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e37e58" data-q="洗朱 あらいしゅ araishu #e37e58">
+  <div class="sw" style="background:#e37e58;color:#111"><span class="hx">#e37e58</span></div>
+  <div class="meta"><b>洗朱</b><span class="k">あらいしゅ / araishu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f8a484" data-q="曙 あけぼの akebono #f8a484">
+  <div class="sw" style="background:#f8a484;color:#111"><span class="hx">#f8a484</span></div>
+  <div class="meta"><b>曙</b><span class="k">あけぼの / akebono</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e94709" data-q="朱 しゅ shu #e94709">
+  <div class="sw" style="background:#e94709;color:#fff"><span class="hx">#e94709</span></div>
+  <div class="meta"><b>朱</b><span class="k">しゅ / shu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9f563a" data-q="団十郎茶  danjurocha #9f563a">
+  <div class="sw" style="background:#9f563a;color:#fff"><span class="hx">#9f563a</span></div>
+  <div class="meta"><b>団十郎茶</b><span class="k">danjurocha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9b5438" data-q="柿渋 かきしぶ kakishibu #9b5438">
+  <div class="sw" style="background:#9b5438;color:#fff"><span class="hx">#9b5438</span></div>
+  <div class="meta"><b>柿渋</b><span class="k">かきしぶ / kakishibu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fb966e" data-q="洗朱  araishu #fb966e">
+  <div class="sw" style="background:#fb966e;color:#111"><span class="hx">#fb966e</span></div>
+  <div class="meta"><b>洗朱</b><span class="k">araishu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ba5126" data-q="蒲 かば kaba #ba5126">
+  <div class="sw" style="background:#ba5126;color:#fff"><span class="hx">#ba5126</span></div>
+  <div class="meta"><b>蒲</b><span class="k">かば / kaba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#724938" data-q="百塩茶  momoshiocha #724938">
+  <div class="sw" style="background:#724938;color:#fff"><span class="hx">#724938</span></div>
+  <div class="meta"><b>百塩茶</b><span class="k">momoshiocha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6b5146" data-q="煤竹 すすたけ susutake #6b5146">
+  <div class="sw" style="background:#6b5146;color:#fff"><span class="hx">#6b5146</span></div>
+  <div class="meta"><b>煤竹</b><span class="k">すすたけ / susutake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b35c37" data-q="樺茶  kabacha #b35c37">
+  <div class="sw" style="background:#b35c37;color:#fff"><span class="hx">#b35c37</span></div>
+  <div class="meta"><b>樺茶</b><span class="k">kabacha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#281a14" data-q="黒鉄  kurotetsu #281a14">
+  <div class="sw" style="background:#281a14;color:#fff"><span class="hx">#281a14</span></div>
+  <div class="meta"><b>黒鉄</b><span class="k">kurotetsu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ff814a" data-q="赭 そほ soho #ff814a">
+  <div class="sw" style="background:#ff814a;color:#111"><span class="hx">#ff814a</span></div>
+  <div class="meta"><b>赭</b><span class="k">そほ / soho</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#af5f3c" data-q="江戸茶  edocha #af5f3c">
+  <div class="sw" style="background:#af5f3c;color:#fff"><span class="hx">#af5f3c</span></div>
+  <div class="meta"><b>江戸茶</b><span class="k">edocha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6f4d3e" data-q="焦茶 こげちゃ kogecha #6f4d3e">
+  <div class="sw" style="background:#6f4d3e;color:#fff"><span class="hx">#6f4d3e</span></div>
+  <div class="meta"><b>焦茶</b><span class="k">こげちゃ / kogecha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d7c4bb" data-q="灰桜  haizakura #d7c4bb">
+  <div class="sw" style="background:#d7c4bb;color:#111"><span class="hx">#d7c4bb</span></div>
+  <div class="meta"><b>灰桜</b><span class="k">haizakura</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a0522d" data-q="赤茶  akacha #a0522d">
+  <div class="sw" style="background:#a0522d;color:#fff"><span class="hx">#a0522d</span></div>
+  <div class="meta"><b>赤茶</b><span class="k">akacha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#be7552" data-q="土器 かわらけ kawarake #be7552">
+  <div class="sw" style="background:#be7552;color:#fff"><span class="hx">#be7552</span></div>
+  <div class="meta"><b>土器</b><span class="k">かわらけ / kawarake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c37854" data-q="土器色  kawarakeiro #c37854">
+  <div class="sw" style="background:#c37854;color:#fff"><span class="hx">#c37854</span></div>
+  <div class="meta"><b>土器色</b><span class="k">kawarakeiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d15a20" data-q="緋 ひ hi #d15a20">
+  <div class="sw" style="background:#d15a20;color:#fff"><span class="hx">#d15a20</span></div>
+  <div class="meta"><b>緋</b><span class="k">ひ / hi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a0674b" data-q="煉瓦色  rengairo #a0674b">
+  <div class="sw" style="background:#a0674b;color:#fff"><span class="hx">#a0674b</span></div>
+  <div class="meta"><b>煉瓦色</b><span class="k">rengairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbe1d4" data-q="一斤染 いっこんぞめ ikkonzome #fbe1d4">
+  <div class="sw" style="background:#fbe1d4;color:#111"><span class="hx">#fbe1d4</span></div>
+  <div class="meta"><b>一斤染</b><span class="k">いっこんぞめ / ikkonzome</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bb541f" data-q="代赭色 たいしゃいろ taishairo #bb541f">
+  <div class="sw" style="background:#bb541f;color:#fff"><span class="hx">#bb541f</span></div>
+  <div class="meta"><b>代赭色</b><span class="k">たいしゃいろ / taishairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a26748" data-q="銅 あかがね akagane #a26748">
+  <div class="sw" style="background:#a26748;color:#fff"><span class="hx">#a26748</span></div>
+  <div class="meta"><b>銅</b><span class="k">あかがね / akagane</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#250d00" data-q="黒檀  kokutan #250d00">
+  <div class="sw" style="background:#250d00;color:#fff"><span class="hx">#250d00</span></div>
+  <div class="meta"><b>黒檀</b><span class="k">kokutan</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f4a57a" data-q="朱華 はねず hanezu #f4a57a">
+  <div class="sw" style="background:#f4a57a;color:#111"><span class="hx">#f4a57a</span></div>
+  <div class="meta"><b>朱華</b><span class="k">はねず / hanezu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ee7836" data-q="人参 にんじん ninjin #ee7836">
+  <div class="sw" style="background:#ee7836;color:#111"><span class="hx">#ee7836</span></div>
+  <div class="meta"><b>人参</b><span class="k">にんじん / ninjin</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f8d8c6" data-q="乙女 おとめ otome #f8d8c6">
+  <div class="sw" style="background:#f8d8c6;color:#111"><span class="hx">#f8d8c6</span></div>
+  <div class="meta"><b>乙女</b><span class="k">おとめ / otome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#762f07" data-q="栗色  kuriiro #762f07">
+  <div class="sw" style="background:#762f07;color:#fff"><span class="hx">#762f07</span></div>
+  <div class="meta"><b>栗色</b><span class="k">kuriiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#762e05" data-q="栗 くり kuri #762e05">
+  <div class="sw" style="background:#762e05;color:#fff"><span class="hx">#762e05</span></div>
+  <div class="meta"><b>栗</b><span class="k">くり / kuri</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#824522" data-q="栗皮茶 くりかわちゃ kurikawacha #824522">
+  <div class="sw" style="background:#824522;color:#fff"><span class="hx">#824522</span></div>
+  <div class="meta"><b>栗皮茶</b><span class="k">くりかわちゃ / kurikawacha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f6b894" data-q="赤香色  akakouiro #f6b894">
+  <div class="sw" style="background:#f6b894;color:#111"><span class="hx">#f6b894</span></div>
+  <div class="meta"><b>赤香色</b><span class="k">akakouiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c5591a" data-q="樺色  kabairo #c5591a">
+  <div class="sw" style="background:#c5591a;color:#fff"><span class="hx">#c5591a</span></div>
+  <div class="meta"><b>樺色</b><span class="k">kabairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f0b694" data-q="洗柿  araigaki #f0b694">
+  <div class="sw" style="background:#f0b694;color:#111"><span class="hx">#f0b694</span></div>
+  <div class="meta"><b>洗柿</b><span class="k">araigaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4e3f36" data-q="涅 くり kuri #4e3f36">
+  <div class="sw" style="background:#4e3f36;color:#fff"><span class="hx">#4e3f36</span></div>
+  <div class="meta"><b>涅</b><span class="k">くり / kuri</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a26540" data-q="団十郎茶 だんじゅうろうちゃ danjuuroucha #a26540">
+  <div class="sw" style="background:#a26540;color:#fff"><span class="hx">#a26540</span></div>
+  <div class="meta"><b>団十郎茶</b><span class="k">だんじゅうろうちゃ / danjuuroucha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a86f4c" data-q="胡桃色  kurumiiro #a86f4c">
+  <div class="sw" style="background:#a86f4c;color:#fff"><span class="hx">#a86f4c</span></div>
+  <div class="meta"><b>胡桃色</b><span class="k">kurumiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bf794e" data-q="駱駝色 らくだいろ rakudairo #bf794e">
+  <div class="sw" style="background:#bf794e;color:#fff"><span class="hx">#bf794e</span></div>
+  <div class="meta"><b>駱駝色</b><span class="k">らくだいろ / rakudairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#543f32" data-q="憲法色  kenpouiro #543f32">
+  <div class="sw" style="background:#543f32;color:#fff"><span class="hx">#543f32</span></div>
+  <div class="meta"><b>憲法色</b><span class="k">kenpouiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#926041" data-q="渋紙 しぶがみ shibugami #926041">
+  <div class="sw" style="background:#926041;color:#fff"><span class="hx">#926041</span></div>
+  <div class="meta"><b>渋紙</b><span class="k">しぶがみ / shibugami</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8d6449" data-q="枯茶  karacha #8d6449">
+  <div class="sw" style="background:#8d6449;color:#fff"><span class="hx">#8d6449</span></div>
+  <div class="meta"><b>枯茶</b><span class="k">karacha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#cd6118" data-q="飴色  ameiro #cd6118">
+  <div class="sw" style="background:#cd6118;color:#fff"><span class="hx">#cd6118</span></div>
+  <div class="meta"><b>飴色</b><span class="k">ameiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b36c3c" data-q="代赭色  taishairo #b36c3c">
+  <div class="sw" style="background:#b36c3c;color:#fff"><span class="hx">#b36c3c</span></div>
+  <div class="meta"><b>代赭色</b><span class="k">taishairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#db8449" data-q="赤朽葉 あかくちば akakuchiba #db8449">
+  <div class="sw" style="background:#db8449;color:#111"><span class="hx">#db8449</span></div>
+  <div class="meta"><b>赤朽葉</b><span class="k">あかくちば / akakuchiba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e17b34" data-q="黄赤  kiaka #e17b34">
+  <div class="sw" style="background:#e17b34;color:#fff"><span class="hx">#e17b34</span></div>
+  <div class="meta"><b>黄赤</b><span class="k">kiaka</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#74492b" data-q="羊羹 ようかん youkan #74492b">
+  <div class="sw" style="background:#74492b;color:#fff"><span class="hx">#74492b</span></div>
+  <div class="meta"><b>羊羹</b><span class="k">ようかん / youkan</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7d4e2d" data-q="栗皮茶  kurikawacha #7d4e2d">
+  <div class="sw" style="background:#7d4e2d;color:#fff"><span class="hx">#7d4e2d</span></div>
+  <div class="meta"><b>栗皮茶</b><span class="k">kurikawacha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8d5025" data-q="茶 ちゃ cha #8d5025">
+  <div class="sw" style="background:#8d5025;color:#fff"><span class="hx">#8d5025</span></div>
+  <div class="meta"><b>茶</b><span class="k">ちゃ / cha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e0803a" data-q="金木犀 きんもくせい kinmokusei #e0803a">
+  <div class="sw" style="background:#e0803a;color:#111"><span class="hx">#e0803a</span></div>
+  <div class="meta"><b>金木犀</b><span class="k">きんもくせい / kinmokusei</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f1bb93" data-q="肌色  hadairo #f1bb93">
+  <div class="sw" style="background:#f1bb93;color:#111"><span class="hx">#f1bb93</span></div>
+  <div class="meta"><b>肌色</b><span class="k">hadairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4b2d16" data-q="黒茶 くろちゃ kurocha #4b2d16">
+  <div class="sw" style="background:#4b2d16;color:#fff"><span class="hx">#4b2d16</span></div>
+  <div class="meta"><b>黒茶</b><span class="k">くろちゃ / kurocha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f4a466" data-q="杏色  anzuiro #f4a466">
+  <div class="sw" style="background:#f4a466;color:#111"><span class="hx">#f4a466</span></div>
+  <div class="meta"><b>杏色</b><span class="k">anzuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#85654c" data-q="路考茶  rokocha #85654c">
+  <div class="sw" style="background:#85654c;color:#fff"><span class="hx">#85654c</span></div>
+  <div class="meta"><b>路考茶</b><span class="k">rokocha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ec6800" data-q="黄赤 きあか kiaka #ec6800">
+  <div class="sw" style="background:#ec6800;color:#fff"><span class="hx">#ec6800</span></div>
+  <div class="meta"><b>黄赤</b><span class="k">きあか / kiaka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6d3c14" data-q="羊羹色  youkaniro #6d3c14">
+  <div class="sw" style="background:#6d3c14;color:#fff"><span class="hx">#6d3c14</span></div>
+  <div class="meta"><b>羊羹色</b><span class="k">youkaniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bf783d" data-q="胡桃 くるみ kurumi #bf783d">
+  <div class="sw" style="background:#bf783d;color:#fff"><span class="hx">#bf783d</span></div>
+  <div class="meta"><b>胡桃</b><span class="k">くるみ / kurumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#856b55" data-q="銀煤竹  ginsusutake #856b55">
+  <div class="sw" style="background:#856b55;color:#fff"><span class="hx">#856b55</span></div>
+  <div class="meta"><b>銀煤竹</b><span class="k">ginsusutake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fc9f4d" data-q="萱草  kanzo #fc9f4d">
+  <div class="sw" style="background:#fc9f4d;color:#111"><span class="hx">#fc9f4d</span></div>
+  <div class="meta"><b>萱草</b><span class="k">kanzo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ae7c4f" data-q="焦香  kogarekou #ae7c4f">
+  <div class="sw" style="background:#ae7c4f;color:#fff"><span class="hx">#ae7c4f</span></div>
+  <div class="meta"><b>焦香</b><span class="k">kogarekou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d8a373" data-q="伽羅色  kyarairo #d8a373">
+  <div class="sw" style="background:#d8a373;color:#111"><span class="hx">#d8a373</span></div>
+  <div class="meta"><b>伽羅色</b><span class="k">kyarairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f9c89b" data-q="雌黄  shiou #f9c89b">
+  <div class="sw" style="background:#f9c89b;color:#111"><span class="hx">#f9c89b</span></div>
+  <div class="meta"><b>雌黄</b><span class="k">shiou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7d532c" data-q="黄櫨染  kourozen #7d532c">
+  <div class="sw" style="background:#7d532c;color:#fff"><span class="hx">#7d532c</span></div>
+  <div class="meta"><b>黄櫨染</b><span class="k">kourozen</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bc7b3d" data-q="土 つち tsuchi #bc7b3d">
+  <div class="sw" style="background:#bc7b3d;color:#fff"><span class="hx">#bc7b3d</span></div>
+  <div class="meta"><b>土</b><span class="k">つち / tsuchi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e59f5c" data-q="小麦 こむぎ komugi #e59f5c">
+  <div class="sw" style="background:#e59f5c;color:#111"><span class="hx">#e59f5c</span></div>
+  <div class="meta"><b>小麦</b><span class="k">こむぎ / komugi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ca7a2c" data-q="琥珀 こはく kohaku #ca7a2c">
+  <div class="sw" style="background:#ca7a2c;color:#fff"><span class="hx">#ca7a2c</span></div>
+  <div class="meta"><b>琥珀</b><span class="k">こはく / kohaku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#855b32" data-q="煎茶色  sencha #855b32">
+  <div class="sw" style="background:#855b32;color:#fff"><span class="hx">#855b32</span></div>
+  <div class="meta"><b>煎茶色</b><span class="k">sencha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#994c00" data-q="茶色  chairo #994c00">
+  <div class="sw" style="background:#994c00;color:#fff"><span class="hx">#994c00</span></div>
+  <div class="meta"><b>茶色</b><span class="k">chairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#996c3f" data-q="煙草 たばこ tabako #996c3f">
+  <div class="sw" style="background:#996c3f;color:#fff"><span class="hx">#996c3f</span></div>
+  <div class="meta"><b>煙草</b><span class="k">たばこ / tabako</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ee7800" data-q="橙  daidai #ee7800">
+  <div class="sw" style="background:#ee7800;color:#fff"><span class="hx">#ee7800</span></div>
+  <div class="meta"><b>橙</b><span class="k">daidai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e98b2a" data-q="紅鬱金  beniukon #e98b2a">
+  <div class="sw" style="background:#e98b2a;color:#111"><span class="hx">#e98b2a</span></div>
+  <div class="meta"><b>紅鬱金</b><span class="k">beniukon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f49d43" data-q="萱草 かんぞう kanzou #f49d43">
+  <div class="sw" style="background:#f49d43;color:#111"><span class="hx">#f49d43</span></div>
+  <div class="meta"><b>萱草</b><span class="k">かんぞう / kanzou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c89259" data-q="焦香 こがれこう kogarekou #c89259">
+  <div class="sw" style="background:#c89259;color:#111"><span class="hx">#c89259</span></div>
+  <div class="meta"><b>焦香</b><span class="k">こがれこう / kogarekou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f3bf88" data-q="淡香  usukou #f3bf88">
+  <div class="sw" style="background:#f3bf88;color:#111"><span class="hx">#f3bf88</span></div>
+  <div class="meta"><b>淡香</b><span class="k">usukou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f7b977" data-q="杏 あんず anzu #f7b977">
+  <div class="sw" style="background:#f7b977;color:#111"><span class="hx">#f7b977</span></div>
+  <div class="meta"><b>杏</b><span class="k">あんず / anzu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eddece" data-q="惚 ぼけ boke #eddece">
+  <div class="sw" style="background:#eddece;color:#111"><span class="hx">#eddece</span></div>
+  <div class="meta"><b>惚</b><span class="k">ぼけ / boke</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e07400" data-q="濃朽葉 こいくちば koikuchiba #e07400">
+  <div class="sw" style="background:#e07400;color:#fff"><span class="hx">#e07400</span></div>
+  <div class="meta"><b>濃朽葉</b><span class="k">こいくちば / koikuchiba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c48847" data-q="狐色  kitsuneiro #c48847">
+  <div class="sw" style="background:#c48847;color:#111"><span class="hx">#c48847</span></div>
+  <div class="meta"><b>狐色</b><span class="k">kitsuneiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f4c99a" data-q="赤香 あかこう akakou #f4c99a">
+  <div class="sw" style="background:#f4c99a;color:#111"><span class="hx">#f4c99a</span></div>
+  <div class="meta"><b>赤香</b><span class="k">あかこう / akakou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e0bf9a" data-q="翁茶 おきなちゃ okinacha #e0bf9a">
+  <div class="sw" style="background:#e0bf9a;color:#111"><span class="hx">#e0bf9a</span></div>
+  <div class="meta"><b>翁茶</b><span class="k">おきなちゃ / okinacha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d6c7b6" data-q="砂 すな suna #d6c7b6">
+  <div class="sw" style="background:#d6c7b6;color:#111"><span class="hx">#d6c7b6</span></div>
+  <div class="meta"><b>砂</b><span class="k">すな / suna</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fce2c4" data-q="肌色 はだいろ hadairo #fce2c4">
+  <div class="sw" style="background:#fce2c4;color:#111"><span class="hx">#fce2c4</span></div>
+  <div class="meta"><b>肌色</b><span class="k">はだいろ / hadairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c49a69" data-q="芝翫茶 しかんちゃ shikancha #c49a69">
+  <div class="sw" style="background:#c49a69;color:#111"><span class="hx">#c49a69</span></div>
+  <div class="meta"><b>芝翫茶</b><span class="k">しかんちゃ / shikancha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d17e1d" data-q="飴 あめ ame #d17e1d">
+  <div class="sw" style="background:#d17e1d;color:#fff"><span class="hx">#d17e1d</span></div>
+  <div class="meta"><b>飴</b><span class="k">あめ / ame</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c7802d" data-q="金茶  kincha #c7802d">
+  <div class="sw" style="background:#c7802d;color:#fff"><span class="hx">#c7802d</span></div>
+  <div class="meta"><b>金茶</b><span class="k">kincha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c67414" data-q="黄櫨染 こうろぜん kourozen #c67414">
+  <div class="sw" style="background:#c67414;color:#fff"><span class="hx">#c67414</span></div>
+  <div class="meta"><b>黄櫨染</b><span class="k">こうろぜん / kourozen</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#896a45" data-q="朽葉色  kuchibairo #896a45">
+  <div class="sw" style="background:#896a45;color:#fff"><span class="hx">#896a45</span></div>
+  <div class="meta"><b>朽葉色</b><span class="k">kuchibairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e79a3e" data-q="鶏冠石 けいかんせき keikanseki #e79a3e">
+  <div class="sw" style="background:#e79a3e;color:#111"><span class="hx">#e79a3e</span></div>
+  <div class="meta"><b>鶏冠石</b><span class="k">けいかんせき / keikanseki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f08300" data-q="橙 だいだい daidai #f08300">
+  <div class="sw" style="background:#f08300;color:#111"><span class="hx">#f08300</span></div>
+  <div class="meta"><b>橙</b><span class="k">だいだい / daidai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ff8c00" data-q="蜜柑色  mikan #ff8c00">
+  <div class="sw" style="background:#ff8c00;color:#111"><span class="hx">#ff8c00</span></div>
+  <div class="meta"><b>蜜柑色</b><span class="k">mikan</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#595045" data-q="消炭色  keshizumiiro #595045">
+  <div class="sw" style="background:#595045;color:#fff"><span class="hx">#595045</span></div>
+  <div class="meta"><b>消炭色</b><span class="k">keshizumiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d6a569" data-q="江戸茶 えどちゃ edocha #d6a569">
+  <div class="sw" style="background:#d6a569;color:#111"><span class="hx">#d6a569</span></div>
+  <div class="meta"><b>江戸茶</b><span class="k">えどちゃ / edocha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fbc27b" data-q="玉子色  tamagoiro #fbc27b">
+  <div class="sw" style="background:#fbc27b;color:#111"><span class="hx">#fbc27b</span></div>
+  <div class="meta"><b>玉子色</b><span class="k">tamagoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8b7355" data-q="砂色  suna #8b7355">
+  <div class="sw" style="background:#8b7355;color:#fff"><span class="hx">#8b7355</span></div>
+  <div class="meta"><b>砂色</b><span class="k">suna</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#996c33" data-q="黄楢  kinara #996c33">
+  <div class="sw" style="background:#996c33;color:#fff"><span class="hx">#996c33</span></div>
+  <div class="meta"><b>黄楢</b><span class="k">kinara</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f7ce98" data-q="晒柿 されがき saregaki #f7ce98">
+  <div class="sw" style="background:#f7ce98;color:#111"><span class="hx">#f7ce98</span></div>
+  <div class="meta"><b>晒柿</b><span class="k">されがき / saregaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#aa8c63" data-q="生壁色  namakabeiro #aa8c63">
+  <div class="sw" style="background:#aa8c63;color:#111"><span class="hx">#aa8c63</span></div>
+  <div class="meta"><b>生壁色</b><span class="k">namakabeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f6ad49" data-q="柑子色  koujiiro #f6ad49">
+  <div class="sw" style="background:#f6ad49;color:#111"><span class="hx">#f6ad49</span></div>
+  <div class="meta"><b>柑子色</b><span class="k">koujiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e1b982" data-q="伽羅 きゃら kyara #e1b982">
+  <div class="sw" style="background:#e1b982;color:#111"><span class="hx">#e1b982</span></div>
+  <div class="meta"><b>伽羅</b><span class="k">きゃら / kyara</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bc9f77" data-q="白茶  shiracha #bc9f77">
+  <div class="sw" style="background:#bc9f77;color:#111"><span class="hx">#bc9f77</span></div>
+  <div class="meta"><b>白茶</b><span class="k">shiracha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f6ad48" data-q="柑子 こうじ kouji #f6ad48">
+  <div class="sw" style="background:#f6ad48;color:#111"><span class="hx">#f6ad48</span></div>
+  <div class="meta"><b>柑子</b><span class="k">こうじ / kouji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#dabc91" data-q="桑染 くわぞめ kuwazome #dabc91">
+  <div class="sw" style="background:#dabc91;color:#111"><span class="hx">#dabc91</span></div>
+  <div class="meta"><b>桑染</b><span class="k">くわぞめ / kuwazome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d6c6af" data-q="亜麻色  amairo #d6c6af">
+  <div class="sw" style="background:#d6c6af;color:#111"><span class="hx">#d6c6af</span></div>
+  <div class="meta"><b>亜麻色</b><span class="k">amairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eac897" data-q="丁子 ちょうじ chouji #eac897">
+  <div class="sw" style="background:#eac897;color:#111"><span class="hx">#eac897</span></div>
+  <div class="meta"><b>丁子</b><span class="k">ちょうじ / chouji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#feecd2" data-q="象牙 ぞうげ zouge #feecd2">
+  <div class="sw" style="background:#feecd2;color:#111"><span class="hx">#feecd2</span></div>
+  <div class="meta"><b>象牙</b><span class="k">ぞうげ / zouge</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9d896c" data-q="空五倍子色  utsubushiiro #9d896c">
+  <div class="sw" style="background:#9d896c;color:#fff"><span class="hx">#9d896c</span></div>
+  <div class="meta"><b>空五倍子色</b><span class="k">utsubushiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#917347" data-q="朽葉 くちば kuchiba #917347">
+  <div class="sw" style="background:#917347;color:#fff"><span class="hx">#917347</span></div>
+  <div class="meta"><b>朽葉</b><span class="k">くちば / kuchiba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e4a343" data-q="小麦色  komugiiro #e4a343">
+  <div class="sw" style="background:#e4a343;color:#111"><span class="hx">#e4a343</span></div>
+  <div class="meta"><b>小麦色</b><span class="k">komugiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e4b267" data-q="淡朽葉 うすくちば usukuchiba #e4b267">
+  <div class="sw" style="background:#e4b267;color:#111"><span class="hx">#e4b267</span></div>
+  <div class="meta"><b>淡朽葉</b><span class="k">うすくちば / usukuchiba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#efcd9a" data-q="香色  kouiro #efcd9a">
+  <div class="sw" style="background:#efcd9a;color:#111"><span class="hx">#efcd9a</span></div>
+  <div class="meta"><b>香色</b><span class="k">kouiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c39043" data-q="黄土 おうどいろ oudoiro #c39043">
+  <div class="sw" style="background:#c39043;color:#111"><span class="hx">#c39043</span></div>
+  <div class="meta"><b>黄土</b><span class="k">おうどいろ / oudoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c39143" data-q="黄土色  oudoiro #c39143">
+  <div class="sw" style="background:#c39143;color:#111"><span class="hx">#c39143</span></div>
+  <div class="meta"><b>黄土色</b><span class="k">oudoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ea930a" data-q="琥珀色  kohakuiro #ea930a">
+  <div class="sw" style="background:#ea930a;color:#111"><span class="hx">#ea930a</span></div>
+  <div class="meta"><b>琥珀色</b><span class="k">kohakuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ee9d19" data-q="雄黄色  yuuouiro #ee9d19">
+  <div class="sw" style="background:#ee9d19;color:#111"><span class="hx">#ee9d19</span></div>
+  <div class="meta"><b>雄黄色</b><span class="k">yuuouiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c3b091" data-q="カーキ色  kaakiiro #c3b091">
+  <div class="sw" style="background:#c3b091;color:#111"><span class="hx">#c3b091</span></div>
+  <div class="meta"><b>カーキ色</b><span class="k">kaakiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8c7042" data-q="路考茶 ろこうちゃ rokoucha #8c7042">
+  <div class="sw" style="background:#8c7042;color:#fff"><span class="hx">#8c7042</span></div>
+  <div class="meta"><b>路考茶</b><span class="k">ろこうちゃ / rokoucha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fcd697" data-q="密陀僧 みつだそう mitsudasou #fcd697">
+  <div class="sw" style="background:#fcd697;color:#111"><span class="hx">#fcd697</span></div>
+  <div class="meta"><b>密陀僧</b><span class="k">みつだそう / mitsudasou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a06705" data-q="唐茶  karacha #a06705">
+  <div class="sw" style="background:#a06705;color:#fff"><span class="hx">#a06705</span></div>
+  <div class="meta"><b>唐茶</b><span class="k">karacha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffe4b5" data-q="卵色  tamago #ffe4b5">
+  <div class="sw" style="background:#ffe4b5;color:#111"><span class="hx">#ffe4b5</span></div>
+  <div class="meta"><b>卵色</b><span class="k">tamago</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#dcb879" data-q="白橡  shirotsurubami #dcb879">
+  <div class="sw" style="background:#dcb879;color:#111"><span class="hx">#dcb879</span></div>
+  <div class="meta"><b>白橡</b><span class="k">shirotsurubami</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b7a688" data-q="空五倍子 うつぶし utsubushi #b7a688">
+  <div class="sw" style="background:#b7a688;color:#111"><span class="hx">#b7a688</span></div>
+  <div class="meta"><b>空五倍子</b><span class="k">うつぶし / utsubushi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#956f29" data-q="黄茶  kicha #956f29">
+  <div class="sw" style="background:#956f29;color:#fff"><span class="hx">#956f29</span></div>
+  <div class="meta"><b>黄茶</b><span class="k">kicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#706145" data-q="媚茶 こびちゃ kobicha #706145">
+  <div class="sw" style="background:#706145;color:#fff"><span class="hx">#706145</span></div>
+  <div class="meta"><b>媚茶</b><span class="k">こびちゃ / kobicha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#716246" data-q="媚茶  kobicha #716246">
+  <div class="sw" style="background:#716246;color:#fff"><span class="hx">#716246</span></div>
+  <div class="meta"><b>媚茶</b><span class="k">kobicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e1d1b3" data-q="亜麻 あま ama #e1d1b3">
+  <div class="sw" style="background:#e1d1b3;color:#111"><span class="hx">#e1d1b3</span></div>
+  <div class="meta"><b>亜麻</b><span class="k">あま / ama</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#594828" data-q="憲法 けんぽう kenpou #594828">
+  <div class="sw" style="background:#594828;color:#fff"><span class="hx">#594828</span></div>
+  <div class="meta"><b>憲法</b><span class="k">けんぽう / kenpou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a89165" data-q="子鹿 こじか kojika #a89165">
+  <div class="sw" style="background:#a89165;color:#111"><span class="hx">#a89165</span></div>
+  <div class="meta"><b>子鹿</b><span class="k">こじか / kojika</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bfa46f" data-q="榛色  hashibamiiro #bfa46f">
+  <div class="sw" style="background:#bfa46f;color:#111"><span class="hx">#bfa46f</span></div>
+  <div class="meta"><b>榛色</b><span class="k">hashibamiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fdfcfa" data-q="卯の花 うのはな unohana #fdfcfa">
+  <div class="sw" style="background:#fdfcfa;color:#111"><span class="hx">#fdfcfa</span></div>
+  <div class="meta"><b>卯の花</b><span class="k">うのはな / unohana</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c99833" data-q="桑茶  kuwacha #c99833">
+  <div class="sw" style="background:#c99833;color:#111"><span class="hx">#c99833</span></div>
+  <div class="meta"><b>桑茶</b><span class="k">kuwacha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e4ce9d" data-q="枯野 かれの kareno #e4ce9d">
+  <div class="sw" style="background:#e4ce9d;color:#111"><span class="hx">#e4ce9d</span></div>
+  <div class="meta"><b>枯野</b><span class="k">かれの / kareno</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f6c555" data-q="梔子色  kuchinashiiro #f6c555">
+  <div class="sw" style="background:#f6c555;color:#111"><span class="hx">#f6c555</span></div>
+  <div class="meta"><b>梔子色</b><span class="k">kuchinashiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#eac05d" data-q="鼈甲 べっこう bekkou #eac05d">
+  <div class="sw" style="background:#eac05d;color:#111"><span class="hx">#eac05d</span></div>
+  <div class="meta"><b>鼈甲</b><span class="k">べっこう / bekkou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fde7b3" data-q="雄黄 ゆうおう yuuou #fde7b3">
+  <div class="sw" style="background:#fde7b3;color:#111"><span class="hx">#fde7b3</span></div>
+  <div class="meta"><b>雄黄</b><span class="k">ゆうおう / yuuou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fcd475" data-q="卵 たまご tamago #fcd475">
+  <div class="sw" style="background:#fcd475;color:#111"><span class="hx">#fcd475</span></div>
+  <div class="meta"><b>卵</b><span class="k">たまご / tamago</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9e8d64" data-q="生壁 なまかべ namakabe #9e8d64">
+  <div class="sw" style="background:#9e8d64;color:#111"><span class="hx">#9e8d64</span></div>
+  <div class="meta"><b>生壁</b><span class="k">なまかべ / namakabe</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fff1cf" data-q="鳥の子色  torinokoiro #fff1cf">
+  <div class="sw" style="background:#fff1cf;color:#111"><span class="hx">#fff1cf</span></div>
+  <div class="meta"><b>鳥の子色</b><span class="k">torinokoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f4dda5" data-q="砥粉色  tonokoiro #f4dda5">
+  <div class="sw" style="background:#f4dda5;color:#111"><span class="hx">#f4dda5</span></div>
+  <div class="meta"><b>砥粉色</b><span class="k">tonokoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#dfb755" data-q="黄朽葉 きくちば kikuchiba #dfb755">
+  <div class="sw" style="background:#dfb755;color:#111"><span class="hx">#dfb755</span></div>
+  <div class="meta"><b>黄朽葉</b><span class="k">きくちば / kikuchiba</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f2cf74" data-q="玉蜀黍 とうもろこし toumorokoshi #f2cf74">
+  <div class="sw" style="background:#f2cf74;color:#111"><span class="hx">#f2cf74</span></div>
+  <div class="meta"><b>玉蜀黍</b><span class="k">とうもろこし / toumorokoshi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f8b400" data-q="山吹色  yamabukiiro #f8b400">
+  <div class="sw" style="background:#f8b400;color:#111"><span class="hx">#f8b400</span></div>
+  <div class="meta"><b>山吹色</b><span class="k">yamabukiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f9e7b7" data-q="砥粉 とのこ tonoko #f9e7b7">
+  <div class="sw" style="background:#f9e7b7;color:#111"><span class="hx">#f9e7b7</span></div>
+  <div class="meta"><b>砥粉</b><span class="k">とのこ / tonoko</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f8b500" data-q="山吹 やまぶき yamabuki #f8b500">
+  <div class="sw" style="background:#f8b500;color:#111"><span class="hx">#f8b500</span></div>
+  <div class="meta"><b>山吹</b><span class="k">やまぶき / yamabuki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffd768" data-q="苅安色  kariyasuiro #ffd768">
+  <div class="sw" style="background:#ffd768;color:#111"><span class="hx">#ffd768</span></div>
+  <div class="meta"><b>苅安色</b><span class="k">kariyasuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9e9478" data-q="灰汁色  akuiro #9e9478">
+  <div class="sw" style="background:#9e9478;color:#111"><span class="hx">#9e9478</span></div>
+  <div class="meta"><b>灰汁色</b><span class="k">akuiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbf6e8" data-q="尾花 おばな obana #fbf6e8">
+  <div class="sw" style="background:#fbf6e8;color:#111"><span class="hx">#fbf6e8</span></div>
+  <div class="meta"><b>尾花</b><span class="k">おばな / obana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ecd38b" data-q="麦藁 むぎわら mugiwara #ecd38b">
+  <div class="sw" style="background:#ecd38b;color:#111"><span class="hx">#ecd38b</span></div>
+  <div class="meta"><b>麦藁</b><span class="k">むぎわら / mugiwara</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fabf14" data-q="鬱金色  ukoniro #fabf14">
+  <div class="sw" style="background:#fabf14;color:#111"><span class="hx">#fabf14</span></div>
+  <div class="meta"><b>鬱金色</b><span class="k">ukoniro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#715c1f" data-q="鶯茶  uguisucha #715c1f">
+  <div class="sw" style="background:#715c1f;color:#fff"><span class="hx">#715c1f</span></div>
+  <div class="meta"><b>鶯茶</b><span class="k">uguisucha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fabf13" data-q="鬱金 うこん ukon #fabf13">
+  <div class="sw" style="background:#fabf13;color:#111"><span class="hx">#fabf13</span></div>
+  <div class="meta"><b>鬱金</b><span class="k">うこん / ukon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#956f00" data-q="榛摺 はりずり harizuri #956f00">
+  <div class="sw" style="background:#956f00;color:#fff"><span class="hx">#956f00</span></div>
+  <div class="meta"><b>榛摺</b><span class="k">はりずり / harizuri</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffc20e" data-q="黄金  kogane #ffc20e">
+  <div class="sw" style="background:#ffc20e;color:#111"><span class="hx">#ffc20e</span></div>
+  <div class="meta"><b>黄金</b><span class="k">kogane</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#897845" data-q="利休茶  rikyuucha #897845">
+  <div class="sw" style="background:#897845;color:#fff"><span class="hx">#897845</span></div>
+  <div class="meta"><b>利休茶</b><span class="k">rikyuucha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d0af4c" data-q="芥子色  karashiiro #d0af4c">
+  <div class="sw" style="background:#d0af4c;color:#111"><span class="hx">#d0af4c</span></div>
+  <div class="meta"><b>芥子色</b><span class="k">karashiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffcc33" data-q="浅黄色  asagiiro #ffcc33">
+  <div class="sw" style="background:#ffcc33;color:#111"><span class="hx">#ffcc33</span></div>
+  <div class="meta"><b>浅黄色</b><span class="k">asagiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f1ede1" data-q="灰白 かいはく kaihaku #f1ede1">
+  <div class="sw" style="background:#f1ede1;color:#111"><span class="hx">#f1ede1</span></div>
+  <div class="meta"><b>灰白</b><span class="k">かいはく / kaihaku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f5b800" data-q="向日葵  himawari #f5b800">
+  <div class="sw" style="background:#f5b800;color:#111"><span class="hx">#f5b800</span></div>
+  <div class="meta"><b>向日葵</b><span class="k">himawari</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7b6c3e" data-q="国防色  kokuboiro #7b6c3e">
+  <div class="sw" style="background:#7b6c3e;color:#fff"><span class="hx">#7b6c3e</span></div>
+  <div class="meta"><b>国防色</b><span class="k">kokuboiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c2b280" data-q="生成色  kinariiro #c2b280">
+  <div class="sw" style="background:#c2b280;color:#111"><span class="hx">#c2b280</span></div>
+  <div class="meta"><b>生成色</b><span class="k">kinariiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f7c114" data-q="藤黄  touou #f7c114">
+  <div class="sw" style="background:#f7c114;color:#111"><span class="hx">#f7c114</span></div>
+  <div class="meta"><b>藤黄</b><span class="k">touou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b8b096" data-q="灰汁 あく aku #b8b096">
+  <div class="sw" style="background:#b8b096;color:#111"><span class="hx">#b8b096</span></div>
+  <div class="meta"><b>灰汁</b><span class="k">あく / aku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c7b370" data-q="木蘭色  mokuraniro #c7b370">
+  <div class="sw" style="background:#c7b370;color:#111"><span class="hx">#c7b370</span></div>
+  <div class="meta"><b>木蘭色</b><span class="k">mokuraniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ecc129" data-q="黄金 こがね kogane #ecc129">
+  <div class="sw" style="background:#ecc129;color:#111"><span class="hx">#ecc129</span></div>
+  <div class="meta"><b>黄金</b><span class="k">こがね / kogane</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fddb5d" data-q="支子 くちなし kuchinashi #fddb5d">
+  <div class="sw" style="background:#fddb5d;color:#111"><span class="hx">#fddb5d</span></div>
+  <div class="meta"><b>支子</b><span class="k">くちなし / kuchinashi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fff9e2" data-q="練色  neriiro #fff9e2">
+  <div class="sw" style="background:#fff9e2;color:#111"><span class="hx">#fff9e2</span></div>
+  <div class="meta"><b>練色</b><span class="k">neriiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbe89f" data-q="淡黄 たんこう tankou #fbe89f">
+  <div class="sw" style="background:#fbe89f;color:#111"><span class="hx">#fbe89f</span></div>
+  <div class="meta"><b>淡黄</b><span class="k">たんこう / tankou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fcc800" data-q="向日葵 ひまわり himawari #fcc800">
+  <div class="sw" style="background:#fcc800;color:#111"><span class="hx">#fcc800</span></div>
+  <div class="meta"><b>向日葵</b><span class="k">ひまわり / himawari</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffdb4f" data-q="刈安  kariyasu #ffdb4f">
+  <div class="sw" style="background:#ffdb4f;color:#111"><span class="hx">#ffdb4f</span></div>
+  <div class="meta"><b>刈安</b><span class="k">kariyasu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ffd530" data-q="蒲公英 たんぽぽ tanpopo #ffd530">
+  <div class="sw" style="background:#ffd530;color:#111"><span class="hx">#ffd530</span></div>
+  <div class="meta"><b>蒲公英</b><span class="k">たんぽぽ / tanpopo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fcfaf2" data-q="白練 しろねり shironeri #fcfaf2">
+  <div class="sw" style="background:#fcfaf2;color:#111"><span class="hx">#fcfaf2</span></div>
+  <div class="meta"><b>白練</b><span class="k">しろねり / shironeri</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fffbeb" data-q="鳥の子 とりのこ torinoko #fffbeb">
+  <div class="sw" style="background:#fffbeb;color:#111"><span class="hx">#fffbeb</span></div>
+  <div class="meta"><b>鳥の子</b><span class="k">とりのこ / torinoko</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f9ca00" data-q="金 かな kana #f9ca00">
+  <div class="sw" style="background:#f9ca00;color:#111"><span class="hx">#f9ca00</span></div>
+  <div class="meta"><b>金</b><span class="k">かな / kana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f3e9be" data-q="蒸栗 むしぐり mushiguri #f3e9be">
+  <div class="sw" style="background:#f3e9be;color:#111"><span class="hx">#f3e9be</span></div>
+  <div class="meta"><b>蒸栗</b><span class="k">むしぐり / mushiguri</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6a5d21" data-q="璃寛茶  rikuncha #6a5d21">
+  <div class="sw" style="background:#6a5d21;color:#fff"><span class="hx">#6a5d21</span></div>
+  <div class="meta"><b>璃寛茶</b><span class="k">rikuncha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#857736" data-q="梅幸茶 ばいこうちゃ baikoucha #857736">
+  <div class="sw" style="background:#857736;color:#fff"><span class="hx">#857736</span></div>
+  <div class="meta"><b>梅幸茶</b><span class="k">ばいこうちゃ / baikoucha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f8e58c" data-q="淡黄  tankoh #f8e58c">
+  <div class="sw" style="background:#f8e58c;color:#111"><span class="hx">#f8e58c</span></div>
+  <div class="meta"><b>淡黄</b><span class="k">tankoh</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbcf00" data-q="藤黄 とうおう touou #fbcf00">
+  <div class="sw" style="background:#fbcf00;color:#111"><span class="hx">#fbcf00</span></div>
+  <div class="meta"><b>藤黄</b><span class="k">とうおう / touou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#867835" data-q="黄海松茶  kimirucha #867835">
+  <div class="sw" style="background:#867835;color:#fff"><span class="hx">#867835</span></div>
+  <div class="meta"><b>黄海松茶</b><span class="k">kimirucha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#62592c" data-q="海松茶  mirucha #62592c">
+  <div class="sw" style="background:#62592c;color:#fff"><span class="hx">#62592c</span></div>
+  <div class="meta"><b>海松茶</b><span class="k">mirucha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bfa933" data-q="菜種油 なたねあぶら nataneabura #bfa933">
+  <div class="sw" style="background:#bfa933;color:#111"><span class="hx">#bfa933</span></div>
+  <div class="meta"><b>菜種油</b><span class="k">なたねあぶら / nataneabura</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ffd700" data-q="金色  kiniro #ffd700">
+  <div class="sw" style="background:#ffd700;color:#111"><span class="hx">#ffd700</span></div>
+  <div class="meta"><b>金色</b><span class="k">kiniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ffd900" data-q="黄 き ki #ffd900">
+  <div class="sw" style="background:#ffd900;color:#111"><span class="hx">#ffd900</span></div>
+  <div class="meta"><b>黄</b><span class="k">き / ki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6e6636" data-q="璃寛茶 りかんちゃ rikancha #6e6636">
+  <div class="sw" style="background:#6e6636;color:#fff"><span class="hx">#6e6636</span></div>
+  <div class="meta"><b>璃寛茶</b><span class="k">りかんちゃ / rikancha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fcd900" data-q="菜の花色  nanohanairo #fcd900">
+  <div class="sw" style="background:#fcd900;color:#111"><span class="hx">#fcd900</span></div>
+  <div class="meta"><b>菜の花色</b><span class="k">nanohanairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f6d600" data-q="菜の花 なのはな nanohana #f6d600">
+  <div class="sw" style="background:#f6d600;color:#111"><span class="hx">#f6d600</span></div>
+  <div class="meta"><b>菜の花</b><span class="k">なのはな / nanohana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#91884a" data-q="根岸 ねぎし negishi #91884a">
+  <div class="sw" style="background:#91884a;color:#fff"><span class="hx">#91884a</span></div>
+  <div class="meta"><b>根岸</b><span class="k">ねぎし / negishi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbfaf3" data-q="生成 きなり kinari #fbfaf3">
+  <div class="sw" style="background:#fbfaf3;color:#111"><span class="hx">#fbfaf3</span></div>
+  <div class="meta"><b>生成</b><span class="k">きなり / kinari</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#706a3e" data-q="海松 みる miru #706a3e">
+  <div class="sw" style="background:#706a3e;color:#fff"><span class="hx">#706a3e</span></div>
+  <div class="meta"><b>海松</b><span class="k">みる / miru</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f5e56b" data-q="刈安 かりやす kariyasu #f5e56b">
+  <div class="sw" style="background:#f5e56b;color:#111"><span class="hx">#f5e56b</span></div>
+  <div class="meta"><b>刈安</b><span class="k">かりやす / kariyasu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ada350" data-q="青朽葉 あおくちば aokuchiba #ada350">
+  <div class="sw" style="background:#ada350;color:#111"><span class="hx">#ada350</span></div>
+  <div class="meta"><b>青朽葉</b><span class="k">あおくちば / aokuchiba</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ffef64" data-q="檸檬 れもん remon #ffef64">
+  <div class="sw" style="background:#ffef64;color:#111"><span class="hx">#ffef64</span></div>
+  <div class="meta"><b>檸檬</b><span class="k">れもん / remon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f5f4eb" data-q="生牡蠣 なまがき namagaki #f5f4eb">
+  <div class="sw" style="background:#f5f4eb;color:#111"><span class="hx">#f5f4eb</span></div>
+  <div class="meta"><b>生牡蠣</b><span class="k">なまがき / namagaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f7ed92" data-q="承和 そが soga #f7ed92">
+  <div class="sw" style="background:#f7ed92;color:#111"><span class="hx">#f7ed92</span></div>
+  <div class="meta"><b>承和</b><span class="k">そが / soga</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ffea00" data-q="中黄 ちゅうき chuuki #ffea00">
+  <div class="sw" style="background:#ffea00;color:#111"><span class="hx">#ffea00</span></div>
+  <div class="meta"><b>中黄</b><span class="k">ちゅうき / chuuki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fcf16e" data-q="黄蘗色  kihadairo #fcf16e">
+  <div class="sw" style="background:#fcf16e;color:#111"><span class="hx">#fcf16e</span></div>
+  <div class="meta"><b>黄蘗色</b><span class="k">kihadairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fef263" data-q="黄檗 きはだ kihada #fef263">
+  <div class="sw" style="background:#fef263;color:#111"><span class="hx">#fef263</span></div>
+  <div class="meta"><b>黄檗</b><span class="k">きはだ / kihada</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fff450" data-q="檸檬色  remoniro #fff450">
+  <div class="sw" style="background:#fff450;color:#111"><span class="hx">#fff450</span></div>
+  <div class="meta"><b>檸檬色</b><span class="k">remoniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9d973b" data-q="鶯 うぐいす uguisu #9d973b">
+  <div class="sw" style="background:#9d973b;color:#111"><span class="hx">#9d973b</span></div>
+  <div class="meta"><b>鶯</b><span class="k">うぐいす / uguisu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a5a051" data-q="鶸茶  hiwacha #a5a051">
+  <div class="sw" style="background:#a5a051;color:#111"><span class="hx">#a5a051</span></div>
+  <div class="meta"><b>鶸茶</b><span class="k">hiwacha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d7cf3a" data-q="鶸 ひわ hiwa #d7cf3a">
+  <div class="sw" style="background:#d7cf3a;color:#111"><span class="hx">#d7cf3a</span></div>
+  <div class="meta"><b>鶸</b><span class="k">ひわ / hiwa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#908e65" data-q="根岸色  negishiiro #908e65">
+  <div class="sw" style="background:#908e65;color:#fff"><span class="hx">#908e65</span></div>
+  <div class="meta"><b>根岸色</b><span class="k">negishiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#efecad" data-q="女郎花 おみなえし ominaeshi #efecad">
+  <div class="sw" style="background:#efecad;color:#111"><span class="hx">#efecad</span></div>
+  <div class="meta"><b>女郎花</b><span class="k">おみなえし / ominaeshi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6c6a2d" data-q="鶯  uguisu #6c6a2d">
+  <div class="sw" style="background:#6c6a2d;color:#fff"><span class="hx">#6c6a2d</span></div>
+  <div class="meta"><b>鶯</b><span class="k">uguisu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e6e49d" data-q="若菜 わかな wakana #e6e49d">
+  <div class="sw" style="background:#e6e49d;color:#111"><span class="hx">#e6e49d</span></div>
+  <div class="meta"><b>若菜</b><span class="k">わかな / wakana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c4c46a" data-q="抹茶 まっちゃ matcha #c4c46a">
+  <div class="sw" style="background:#c4c46a;color:#111"><span class="hx">#c4c46a</span></div>
+  <div class="meta"><b>抹茶</b><span class="k">まっちゃ / matcha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c5c56a" data-q="抹茶色  matchairo #c5c56a">
+  <div class="sw" style="background:#c5c56a;color:#111"><span class="hx">#c5c56a</span></div>
+  <div class="meta"><b>抹茶色</b><span class="k">matchairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#fbfbf6" data-q="卯の花色  unohanairo #fbfbf6">
+  <div class="sw" style="background:#fbfbf6;color:#111"><span class="hx">#fbfbf6</span></div>
+  <div class="meta"><b>卯の花色</b><span class="k">unohanairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fbfbf8" data-q="真珠 しんじゅ shinju #fbfbf8">
+  <div class="sw" style="background:#fbfbf8;color:#111"><span class="hx">#fbfbf8</span></div>
+  <div class="meta"><b>真珠</b><span class="k">しんじゅ / shinju</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fffffb" data-q="乳白 にゅうはく nyuuhaku #fffffb">
+  <div class="sw" style="background:#fffffb;color:#111"><span class="hx">#fffffb</span></div>
+  <div class="meta"><b>乳白</b><span class="k">にゅうはく / nyuuhaku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fffffc" data-q="胡粉色 ごふんいろ gofuniro #fffffc">
+  <div class="sw" style="background:#fffffc;color:#111"><span class="hx">#fffffc</span></div>
+  <div class="meta"><b>胡粉色</b><span class="k">ごふんいろ / gofuniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#fffffe" data-q="白 しろ shiro #fffffe">
+  <div class="sw" style="background:#fffffe;color:#111"><span class="hx">#fffffe</span></div>
+  <div class="meta"><b>白</b><span class="k">しろ / shiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bec23f" data-q="鶸  hiwa #bec23f">
+  <div class="sw" style="background:#bec23f;color:#111"><span class="hx">#bec23f</span></div>
+  <div class="meta"><b>鶸</b><span class="k">hiwa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b1b479" data-q="麹塵  kikujin #b1b479">
+  <div class="sw" style="background:#b1b479;color:#111"><span class="hx">#b1b479</span></div>
+  <div class="meta"><b>麹塵</b><span class="k">kikujin</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#858954" data-q="青丹  aoni #858954">
+  <div class="sw" style="background:#858954;color:#fff"><span class="hx">#858954</span></div>
+  <div class="meta"><b>青丹</b><span class="k">aoni</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4b4e2a" data-q="藍媚茶  aikobicha #4b4e2a">
+  <div class="sw" style="background:#4b4e2a;color:#fff"><span class="hx">#4b4e2a</span></div>
+  <div class="meta"><b>藍媚茶</b><span class="k">aikobicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#878e3d" data-q="青丹 あおに aoni #878e3d">
+  <div class="sw" style="background:#878e3d;color:#fff"><span class="hx">#878e3d</span></div>
+  <div class="meta"><b>青丹</b><span class="k">あおに / aoni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c8d921" data-q="若草 わかくさ wakakusa #c8d921">
+  <div class="sw" style="background:#c8d921;color:#111"><span class="hx">#c8d921</span></div>
+  <div class="meta"><b>若草</b><span class="k">わかくさ / wakakusa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#616b07" data-q="蓬色  yomogiiro #616b07">
+  <div class="sw" style="background:#616b07;color:#fff"><span class="hx">#616b07</span></div>
+  <div class="meta"><b>蓬色</b><span class="k">yomogiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9da36a" data-q="柳茶 やなぎちゃ yanagicha #9da36a">
+  <div class="sw" style="background:#9da36a;color:#111"><span class="hx">#9da36a</span></div>
+  <div class="meta"><b>柳茶</b><span class="k">やなぎちゃ / yanagicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b8d200" data-q="黄緑 きみどり kimidori #b8d200">
+  <div class="sw" style="background:#b8d200;color:#111"><span class="hx">#b8d200</span></div>
+  <div class="meta"><b>黄緑</b><span class="k">きみどり / kimidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#abc900" data-q="若草色  wakakusairo #abc900">
+  <div class="sw" style="background:#abc900;color:#111"><span class="hx">#abc900</span></div>
+  <div class="meta"><b>若草色</b><span class="k">wakakusairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ccde68" data-q="若菜色  wakanairo #ccde68">
+  <div class="sw" style="background:#ccde68;color:#111"><span class="hx">#ccde68</span></div>
+  <div class="meta"><b>若菜色</b><span class="k">wakanairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4d5139" data-q="海松色  miruiro #4d5139">
+  <div class="sw" style="background:#4d5139;color:#fff"><span class="hx">#4d5139</span></div>
+  <div class="meta"><b>海松色</b><span class="k">miruiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#78882d" data-q="苔色  kokeiro #78882d">
+  <div class="sw" style="background:#78882d;color:#fff"><span class="hx">#78882d</span></div>
+  <div class="meta"><b>苔色</b><span class="k">kokeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c7dc68" data-q="若苗色  wakanaeiro #c7dc68">
+  <div class="sw" style="background:#c7dc68;color:#111"><span class="hx">#c7dc68</span></div>
+  <div class="meta"><b>若苗色</b><span class="k">wakanaeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e0ebaf" data-q="若芽色  wakameiro #e0ebaf">
+  <div class="sw" style="background:#e0ebaf;color:#111"><span class="hx">#e0ebaf</span></div>
+  <div class="meta"><b>若芽色</b><span class="k">wakameiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c0ca9c" data-q="柳 やなぎ yanagi #c0ca9c">
+  <div class="sw" style="background:#c0ca9c;color:#111"><span class="hx">#c0ca9c</span></div>
+  <div class="meta"><b>柳</b><span class="k">やなぎ / yanagi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#86964e" data-q="苔 こけ koke #86964e">
+  <div class="sw" style="background:#86964e;color:#111"><span class="hx">#86964e</span></div>
+  <div class="meta"><b>苔</b><span class="k">こけ / koke</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bcd079" data-q="苗 なえ nae #bcd079">
+  <div class="sw" style="background:#bcd079;color:#111"><span class="hx">#bcd079</span></div>
+  <div class="meta"><b>苗</b><span class="k">なえ / nae</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7b8d41" data-q="草 くさ kusa #7b8d41">
+  <div class="sw" style="background:#7b8d41;color:#fff"><span class="hx">#7b8d41</span></div>
+  <div class="meta"><b>草</b><span class="k">くさ / kusa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7b8d42" data-q="草色  kusairo #7b8d42">
+  <div class="sw" style="background:#7b8d42;color:#fff"><span class="hx">#7b8d42</span></div>
+  <div class="meta"><b>草色</b><span class="k">kusairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6e7753" data-q="麹塵 きくじん kikujin #6e7753">
+  <div class="sw" style="background:#6e7753;color:#fff"><span class="hx">#6e7753</span></div>
+  <div class="meta"><b>麹塵</b><span class="k">きくじん / kikujin</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9ba582" data-q="利休鼠 りきゅうねずみ rikyuunezumi #9ba582">
+  <div class="sw" style="background:#9ba582;color:#111"><span class="hx">#9ba582</span></div>
+  <div class="meta"><b>利休鼠</b><span class="k">りきゅうねずみ / rikyuunezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#aacf53" data-q="萌黄 もえぎ moegi #aacf53">
+  <div class="sw" style="background:#aacf53;color:#111"><span class="hx">#aacf53</span></div>
+  <div class="meta"><b>萌黄</b><span class="k">もえぎ / moegi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7baa17" data-q="青柳 あおやぎ aoyagi #7baa17">
+  <div class="sw" style="background:#7baa17;color:#111"><span class="hx">#7baa17</span></div>
+  <div class="meta"><b>青柳</b><span class="k">あおやぎ / aoyagi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#85916d" data-q="青白橡 あおしろつるばみ aoshirotsurubami #85916d">
+  <div class="sw" style="background:#85916d;color:#fff"><span class="hx">#85916d</span></div>
+  <div class="meta"><b>青白橡</b><span class="k">あおしろつるばみ / aoshirotsurubami</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b9d08b" data-q="若葉 わかば wakaba #b9d08b">
+  <div class="sw" style="background:#b9d08b;color:#111"><span class="hx">#b9d08b</span></div>
+  <div class="meta"><b>若葉</b><span class="k">わかば / wakaba</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#839a5c" data-q="松葉 まつば matsuba #839a5c">
+  <div class="sw" style="background:#839a5c;color:#111"><span class="hx">#839a5c</span></div>
+  <div class="meta"><b>松葉</b><span class="k">まつば / matsuba</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d2dbc4" data-q="裏柳 うらやなぎ urayanagi #d2dbc4">
+  <div class="sw" style="background:#d2dbc4;color:#111"><span class="hx">#d2dbc4</span></div>
+  <div class="meta"><b>裏柳</b><span class="k">うらやなぎ / urayanagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7ba23f" data-q="若竹色  wakatakeiro #7ba23f">
+  <div class="sw" style="background:#7ba23f;color:#111"><span class="hx">#7ba23f</span></div>
+  <div class="meta"><b>若竹色</b><span class="k">wakatakeiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b4cf8f" data-q="山葵 わさび wasabi #b4cf8f">
+  <div class="sw" style="background:#b4cf8f;color:#111"><span class="hx">#b4cf8f</span></div>
+  <div class="meta"><b>山葵</b><span class="k">わさび / wasabi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#82ae46" data-q="鶸萌黄  hiwamoegi #82ae46">
+  <div class="sw" style="background:#82ae46;color:#111"><span class="hx">#82ae46</span></div>
+  <div class="meta"><b>鶸萌黄</b><span class="k">hiwamoegi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a8c97f" data-q="柳色  yanagiiro #a8c97f">
+  <div class="sw" style="background:#a8c97f;color:#111"><span class="hx">#a8c97f</span></div>
+  <div class="meta"><b>柳色</b><span class="k">yanagiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c1d8ac" data-q="裏葉柳  urahayanagi #c1d8ac">
+  <div class="sw" style="background:#c1d8ac;color:#111"><span class="hx">#c1d8ac</span></div>
+  <div class="meta"><b>裏葉柳</b><span class="k">urahayanagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4a593d" data-q="柳煤竹  yanagisusutake #4a593d">
+  <div class="sw" style="background:#4a593d;color:#fff"><span class="hx">#4a593d</span></div>
+  <div class="meta"><b>柳煤竹</b><span class="k">yanagisusutake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#42602d" data-q="松葉色  matsubairo #42602d">
+  <div class="sw" style="background:#42602d;color:#fff"><span class="hx">#42602d</span></div>
+  <div class="meta"><b>松葉色</b><span class="k">matsubairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#769164" data-q="老竹色  oitakeiro #769164">
+  <div class="sw" style="background:#769164;color:#fff"><span class="hx">#769164</span></div>
+  <div class="meta"><b>老竹色</b><span class="k">oitakeiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d6e9ca" data-q="白緑 びゃくろく byakuroku #d6e9ca">
+  <div class="sw" style="background:#d6e9ca;color:#111"><span class="hx">#d6e9ca</span></div>
+  <div class="meta"><b>白緑</b><span class="k">びゃくろく / byakuroku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a2cc89" data-q="若緑 わかみどり wakamidori #a2cc89">
+  <div class="sw" style="background:#a2cc89;color:#111"><span class="hx">#a2cc89</span></div>
+  <div class="meta"><b>若緑</b><span class="k">わかみどり / wakamidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#86c166" data-q="苗色  naeiro #86c166">
+  <div class="sw" style="background:#86c166;color:#111"><span class="hx">#86c166</span></div>
+  <div class="meta"><b>苗色</b><span class="k">naeiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#91b37f" data-q="柳染 やなぎぞめ yanagizome #91b37f">
+  <div class="sw" style="background:#91b37f;color:#111"><span class="hx">#91b37f</span></div>
+  <div class="meta"><b>柳染</b><span class="k">やなぎぞめ / yanagizome</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3e5b35" data-q="老緑 おいみどり oimidori #3e5b35">
+  <div class="sw" style="background:#3e5b35;color:#fff"><span class="hx">#3e5b35</span></div>
+  <div class="meta"><b>老緑</b><span class="k">おいみどり / oimidori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#67b255" data-q="鮮緑 せんりょく senryoku #67b255">
+  <div class="sw" style="background:#67b255;color:#111"><span class="hx">#67b255</span></div>
+  <div class="meta"><b>鮮緑</b><span class="k">せんりょく / senryoku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#88cb7f" data-q="浅緑  asamidori #88cb7f">
+  <div class="sw" style="background:#88cb7f;color:#111"><span class="hx">#88cb7f</span></div>
+  <div class="meta"><b>浅緑</b><span class="k">asamidori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#367331" data-q="濡葉 ぬれは nureha #367331">
+  <div class="sw" style="background:#367331;color:#fff"><span class="hx">#367331</span></div>
+  <div class="meta"><b>濡葉</b><span class="k">ぬれは / nureha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#328131" data-q="左伊多津万色  saitazumairo #328131">
+  <div class="sw" style="background:#328131;color:#fff"><span class="hx">#328131</span></div>
+  <div class="meta"><b>左伊多津万色</b><span class="k">saitazumairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#000b00" data-q="濡羽色  nurebairo #000b00">
+  <div class="sw" style="background:#000b00;color:#fff"><span class="hx">#000b00</span></div>
+  <div class="meta"><b>濡羽色</b><span class="k">nurebairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#125115" data-q="織部色  oribeiro #125115">
+  <div class="sw" style="background:#125115;color:#fff"><span class="hx">#125115</span></div>
+  <div class="meta"><b>織部色</b><span class="k">oribeiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#36563c" data-q="千歳緑  chitosemidori #36563c">
+  <div class="sw" style="background:#36563c;color:#fff"><span class="hx">#36563c</span></div>
+  <div class="meta"><b>千歳緑</b><span class="k">chitosemidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8ec298" data-q="山葵色  wasabiiro #8ec298">
+  <div class="sw" style="background:#8ec298;color:#111"><span class="hx">#8ec298</span></div>
+  <div class="meta"><b>山葵色</b><span class="k">wasabiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4f8a5d" data-q="緑青 ろくしょう rokushou #4f8a5d">
+  <div class="sw" style="background:#4f8a5d;color:#fff"><span class="hx">#4f8a5d</span></div>
+  <div class="meta"><b>緑青</b><span class="k">ろくしょう / rokushou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#93b69c" data-q="薄青  usuao #93b69c">
+  <div class="sw" style="background:#93b69c;color:#111"><span class="hx">#93b69c</span></div>
+  <div class="meta"><b>薄青</b><span class="k">usuao</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#5a7561" data-q="千歳緑 ちとせみどり chitosemidori #5a7561">
+  <div class="sw" style="background:#5a7561;color:#fff"><span class="hx">#5a7561</span></div>
+  <div class="meta"><b>千歳緑</b><span class="k">ちとせみどり / chitosemidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a8d8b9" data-q="白緑  byakuroku #a8d8b9">
+  <div class="sw" style="background:#a8d8b9;color:#111"><span class="hx">#a8d8b9</span></div>
+  <div class="meta"><b>白緑</b><span class="k">byakuroku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3eb370" data-q="緑 みどり midori #3eb370">
+  <div class="sw" style="background:#3eb370;color:#111"><span class="hx">#3eb370</span></div>
+  <div class="meta"><b>緑</b><span class="k">みどり / midori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#68be8d" data-q="若緑  wakamidori #68be8d">
+  <div class="sw" style="background:#68be8d;color:#111"><span class="hx">#68be8d</span></div>
+  <div class="meta"><b>若緑</b><span class="k">wakamidori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bdd7ca" data-q="浅緑 あさみどり asamidori #bdd7ca">
+  <div class="sw" style="background:#bdd7ca;color:#111"><span class="hx">#bdd7ca</span></div>
+  <div class="meta"><b>浅緑</b><span class="k">あさみどり / asamidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#227d51" data-q="緑  midori #227d51">
+  <div class="sw" style="background:#227d51;color:#fff"><span class="hx">#227d51</span></div>
+  <div class="meta"><b>緑</b><span class="k">midori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#86a697" data-q="錆青磁  sabiseiji #86a697">
+  <div class="sw" style="background:#86a697;color:#111"><span class="hx">#86a697</span></div>
+  <div class="meta"><b>錆青磁</b><span class="k">sabiseiji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#007b43" data-q="常磐色  tokiwairo #007b43">
+  <div class="sw" style="background:#007b43;color:#fff"><span class="hx">#007b43</span></div>
+  <div class="meta"><b>常磐色</b><span class="k">tokiwairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3c765c" data-q="木賊 とくさ tokusa #3c765c">
+  <div class="sw" style="background:#3c765c;color:#fff"><span class="hx">#3c765c</span></div>
+  <div class="meta"><b>木賊</b><span class="k">とくさ / tokusa</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00512d" data-q="織部 おりべ oribe #00512d">
+  <div class="sw" style="background:#00512d;color:#fff"><span class="hx">#00512d</span></div>
+  <div class="meta"><b>織部</b><span class="k">おりべ / oribe</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#007c45" data-q="常磐 ときわ tokiwa #007c45">
+  <div class="sw" style="background:#007c45;color:#fff"><span class="hx">#007c45</span></div>
+  <div class="meta"><b>常磐</b><span class="k">ときわ / tokiwa</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#92b1a5" data-q="千草 ちぐさ chigusa #92b1a5">
+  <div class="sw" style="background:#92b1a5;color:#111"><span class="hx">#92b1a5</span></div>
+  <div class="meta"><b>千草</b><span class="k">ちぐさ / chigusa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#22825d" data-q="木賊色  tokusairo #22825d">
+  <div class="sw" style="background:#22825d;color:#fff"><span class="hx">#22825d</span></div>
+  <div class="meta"><b>木賊色</b><span class="k">tokusairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00a86b" data-q="翡翠色  hisui #00a86b">
+  <div class="sw" style="background:#00a86b;color:#fff"><span class="hx">#00a86b</span></div>
+  <div class="meta"><b>翡翠色</b><span class="k">hisui</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3cab84" data-q="翡翠 ひすい hisui #3cab84">
+  <div class="sw" style="background:#3cab84;color:#111"><span class="hx">#3cab84</span></div>
+  <div class="meta"><b>翡翠</b><span class="k">ひすい / hisui</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#24936e" data-q="緑青  rokushou #24936e">
+  <div class="sw" style="background:#24936e;color:#fff"><span class="hx">#24936e</span></div>
+  <div class="meta"><b>緑青</b><span class="k">rokushou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#006242" data-q="柚葉 ゆずは yuzuha #006242">
+  <div class="sw" style="background:#006242;color:#fff"><span class="hx">#006242</span></div>
+  <div class="meta"><b>柚葉</b><span class="k">ゆずは / yuzuha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7ebeab" data-q="青竹 あおたけ aotake #7ebeab">
+  <div class="sw" style="background:#7ebeab;color:#111"><span class="hx">#7ebeab</span></div>
+  <div class="meta"><b>青竹</b><span class="k">あおたけ / aotake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0f4c3a" data-q="藍海松茶  aimirucha #0f4c3a">
+  <div class="sw" style="background:#0f4c3a;color:#fff"><span class="hx">#0f4c3a</span></div>
+  <div class="meta"><b>藍海松茶</b><span class="k">aimirucha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#006d4d" data-q="萌葱 もえぎ moegi #006d4d">
+  <div class="sw" style="background:#006d4d;color:#fff"><span class="hx">#006d4d</span></div>
+  <div class="meta"><b>萌葱</b><span class="k">もえぎ / moegi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#028760" data-q="孔雀緑  kujyakumidori #028760">
+  <div class="sw" style="background:#028760;color:#fff"><span class="hx">#028760</span></div>
+  <div class="meta"><b>孔雀緑</b><span class="k">kujyakumidori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#68b7a1" data-q="青磁 せいじ seiji #68b7a1">
+  <div class="sw" style="background:#68b7a1;color:#111"><span class="hx">#68b7a1</span></div>
+  <div class="meta"><b>青磁</b><span class="k">せいじ / seiji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#006c4f" data-q="萌葱色  moegiiro #006c4f">
+  <div class="sw" style="background:#006c4f;color:#fff"><span class="hx">#006c4f</span></div>
+  <div class="meta"><b>萌葱色</b><span class="k">moegiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#005a42" data-q="深緑 ふかみどり fukamidori #005a42">
+  <div class="sw" style="background:#005a42;color:#fff"><span class="hx">#005a42</span></div>
+  <div class="meta"><b>深緑</b><span class="k">ふかみどり / fukamidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00533f" data-q="常磐緑  tokiwamidori #00533f">
+  <div class="sw" style="background:#00533f;color:#fff"><span class="hx">#00533f</span></div>
+  <div class="meta"><b>常磐緑</b><span class="k">tokiwamidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#006e54" data-q="深緑  fukamidori #006e54">
+  <div class="sw" style="background:#006e54;color:#fff"><span class="hx">#006e54</span></div>
+  <div class="meta"><b>深緑</b><span class="k">fukamidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00896c" data-q="青竹  aotake #00896c">
+  <div class="sw" style="background:#00896c;color:#fff"><span class="hx">#00896c</span></div>
+  <div class="meta"><b>青竹</b><span class="k">aotake</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00a381" data-q="翠  midori #00a381">
+  <div class="sw" style="background:#00a381;color:#fff"><span class="hx">#00a381</span></div>
+  <div class="meta"><b>翠</b><span class="k">midori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00866b" data-q="鸚緑 おうりょく ouryoku #00866b">
+  <div class="sw" style="background:#00866b;color:#fff"><span class="hx">#00866b</span></div>
+  <div class="meta"><b>鸚緑</b><span class="k">おうりょく / ouryoku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#006350" data-q="虫襖 むしあお mushiao #006350">
+  <div class="sw" style="background:#006350;color:#fff"><span class="hx">#006350</span></div>
+  <div class="meta"><b>虫襖</b><span class="k">むしあお / mushiao</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#007e66" data-q="翠 すい sui #007e66">
+  <div class="sw" style="background:#007e66;color:#fff"><span class="hx">#007e66</span></div>
+  <div class="meta"><b>翠</b><span class="k">すい / sui</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#005243" data-q="鉄 てつ tetsu #005243">
+  <div class="sw" style="background:#005243;color:#fff"><span class="hx">#005243</span></div>
+  <div class="meta"><b>鉄</b><span class="k">てつ / tetsu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00a48d" data-q="青緑 あおみどり aomidori #00a48d">
+  <div class="sw" style="background:#00a48d;color:#fff"><span class="hx">#00a48d</span></div>
+  <div class="meta"><b>青緑</b><span class="k">あおみどり / aomidori</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#007364" data-q="鴨の羽 かものは kamonoha #007364">
+  <div class="sw" style="background:#007364;color:#fff"><span class="hx">#007364</span></div>
+  <div class="meta"><b>鴨の羽</b><span class="k">かものは / kamonoha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#74aea9" data-q="水浅葱 みずあさぎ mizuasagi #74aea9">
+  <div class="sw" style="background:#74aea9;color:#111"><span class="hx">#74aea9</span></div>
+  <div class="meta"><b>水浅葱</b><span class="k">みずあさぎ / mizuasagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00a497" data-q="青緑  aomidori #00a497">
+  <div class="sw" style="background:#00a497;color:#fff"><span class="hx">#00a497</span></div>
+  <div class="meta"><b>青緑</b><span class="k">aomidori</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#69b0ac" data-q="青磁  seiji #69b0ac">
+  <div class="sw" style="background:#69b0ac;color:#111"><span class="hx">#69b0ac</span></div>
+  <div class="meta"><b>青磁</b><span class="k">seiji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bce1df" data-q="薄水色  usumizuiro #bce1df">
+  <div class="sw" style="background:#bce1df;color:#111"><span class="hx">#bce1df</span></div>
+  <div class="meta"><b>薄水色</b><span class="k">usumizuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#66bab7" data-q="水浅葱  mizuasagi #66bab7">
+  <div class="sw" style="background:#66bab7;color:#111"><span class="hx">#66bab7</span></div>
+  <div class="meta"><b>水浅葱</b><span class="k">mizuasagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#85a1a0" data-q="深川鼠  fukagawanezumi #85a1a0">
+  <div class="sw" style="background:#85a1a0;color:#111"><span class="hx">#85a1a0</span></div>
+  <div class="meta"><b>深川鼠</b><span class="k">fukagawanezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#268785" data-q="青碧  seiheki #268785">
+  <div class="sw" style="background:#268785;color:#fff"><span class="hx">#268785</span></div>
+  <div class="meta"><b>青碧</b><span class="k">seiheki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5c9291" data-q="錆浅葱  sabiasagi #5c9291">
+  <div class="sw" style="background:#5c9291;color:#fff"><span class="hx">#5c9291</span></div>
+  <div class="meta"><b>錆浅葱</b><span class="k">sabiasagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#2f4f4f" data-q="濃墨  nouzumi #2f4f4f">
+  <div class="sw" style="background:#2f4f4f;color:#fff"><span class="hx">#2f4f4f</span></div>
+  <div class="meta"><b>濃墨</b><span class="k">nouzumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00ced1" data-q="水色  mizuiro #00ced1">
+  <div class="sw" style="background:#00ced1;color:#111"><span class="hx">#00ced1</span></div>
+  <div class="meta"><b>水色</b><span class="k">mizuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#78c2c4" data-q="白群  byakugun #78c2c4">
+  <div class="sw" style="background:#78c2c4;color:#111"><span class="hx">#78c2c4</span></div>
+  <div class="meta"><b>白群</b><span class="k">byakugun</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5f9ea0" data-q="御納戸色  onandoiro #5f9ea0">
+  <div class="sw" style="background:#5f9ea0;color:#111"><span class="hx">#5f9ea0</span></div>
+  <div class="meta"><b>御納戸色</b><span class="k">onandoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00a4ac" data-q="浅葱色  asagiiro #00a4ac">
+  <div class="sw" style="background:#00a4ac;color:#fff"><span class="hx">#00a4ac</span></div>
+  <div class="meta"><b>浅葱色</b><span class="k">asagiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#78ccd2" data-q="白群 びゃくぐん byakugun #78ccd2">
+  <div class="sw" style="background:#78ccd2;color:#111"><span class="hx">#78ccd2</span></div>
+  <div class="meta"><b>白群</b><span class="k">びゃくぐん / byakugun</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#007f89" data-q="碧 へき heki #007f89">
+  <div class="sw" style="background:#007f89;color:#fff"><span class="hx">#007f89</span></div>
+  <div class="meta"><b>碧</b><span class="k">へき / heki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00a2af" data-q="浅葱色 あさぎいろ asagiiro #00a2af">
+  <div class="sw" style="background:#00a2af;color:#fff"><span class="hx">#00a2af</span></div>
+  <div class="meta"><b>浅葱色</b><span class="k">あさぎいろ / asagiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#426669" data-q="御召茶 おめしちゃ omeshicha #426669">
+  <div class="sw" style="background:#426669;color:#fff"><span class="hx">#426669</span></div>
+  <div class="meta"><b>御召茶</b><span class="k">おめしちゃ / omeshicha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#43676b" data-q="御召茶  omeshicha #43676b">
+  <div class="sw" style="background:#43676b;color:#fff"><span class="hx">#43676b</span></div>
+  <div class="meta"><b>御召茶</b><span class="k">omeshicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a2d7dd" data-q="瓶覗色 かめのぞきいろ kamenozokiiro #a2d7dd">
+  <div class="sw" style="background:#a2d7dd;color:#111"><span class="hx">#a2d7dd</span></div>
+  <div class="meta"><b>瓶覗色</b><span class="k">かめのぞきいろ / kamenozokiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#008899" data-q="納戸色  nandoiro #008899">
+  <div class="sw" style="background:#008899;color:#fff"><span class="hx">#008899</span></div>
+  <div class="meta"><b>納戸色</b><span class="k">nandoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#64bcc7" data-q="新橋 しんばし shinbashi #64bcc7">
+  <div class="sw" style="background:#64bcc7;color:#111"><span class="hx">#64bcc7</span></div>
+  <div class="meta"><b>新橋</b><span class="k">しんばし / shinbashi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#255359" data-q="鉄御納戸  tetsuonando #255359">
+  <div class="sw" style="background:#255359;color:#fff"><span class="hx">#255359</span></div>
+  <div class="meta"><b>鉄御納戸</b><span class="k">tetsuonando</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#59b9c6" data-q="新橋色  shimbashiiro #59b9c6">
+  <div class="sw" style="background:#59b9c6;color:#111"><span class="hx">#59b9c6</span></div>
+  <div class="meta"><b>新橋色</b><span class="k">shimbashiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#007d8e" data-q="納戸 なんど nando #007d8e">
+  <div class="sw" style="background:#007d8e;color:#fff"><span class="hx">#007d8e</span></div>
+  <div class="meta"><b>納戸</b><span class="k">なんど / nando</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#2c4f54" data-q="高麗納戸  korainando #2c4f54">
+  <div class="sw" style="background:#2c4f54;color:#fff"><span class="hx">#2c4f54</span></div>
+  <div class="meta"><b>高麗納戸</b><span class="k">korainando</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#1f3134" data-q="百入茶  momoshiocha #1f3134">
+  <div class="sw" style="background:#1f3134;color:#fff"><span class="hx">#1f3134</span></div>
+  <div class="meta"><b>百入茶</b><span class="k">momoshiocha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7ec7d8" data-q="水縹 みはなだ mihanada #7ec7d8">
+  <div class="sw" style="background:#7ec7d8;color:#111"><span class="hx">#7ec7d8</span></div>
+  <div class="meta"><b>水縹</b><span class="k">みはなだ / mihanada</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#47585c" data-q="錆鼠  sabinezumi #47585c">
+  <div class="sw" style="background:#47585c;color:#fff"><span class="hx">#47585c</span></div>
+  <div class="meta"><b>錆鼠</b><span class="k">sabinezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c5e4ed" data-q="瓶覗  kamenozoki #c5e4ed">
+  <div class="sw" style="background:#c5e4ed;color:#111"><span class="hx">#c5e4ed</span></div>
+  <div class="meta"><b>瓶覗</b><span class="k">kamenozoki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#1e88a8" data-q="花浅葱  hanaasagi #1e88a8">
+  <div class="sw" style="background:#1e88a8;color:#fff"><span class="hx">#1e88a8</span></div>
+  <div class="meta"><b>花浅葱</b><span class="k">hanaasagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#566c73" data-q="藍鼠  ainezumi #566c73">
+  <div class="sw" style="background:#566c73;color:#fff"><span class="hx">#566c73</span></div>
+  <div class="meta"><b>藍鼠</b><span class="k">ainezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#051419" data-q="五倍子鉄漿 ふしかね fushikane #051419">
+  <div class="sw" style="background:#051419;color:#fff"><span class="hx">#051419</span></div>
+  <div class="meta"><b>五倍子鉄漿</b><span class="k">ふしかね / fushikane</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#00bfff" data-q="空色  sorairo #00bfff">
+  <div class="sw" style="background:#00bfff;color:#111"><span class="hx">#00bfff</span></div>
+  <div class="meta"><b>空色</b><span class="k">sorairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#87ceeb" data-q="天  ten #87ceeb">
+  <div class="sw" style="background:#87ceeb;color:#111"><span class="hx">#87ceeb</span></div>
+  <div class="meta"><b>天</b><span class="k">ten</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a0d8ef" data-q="空色 そらいろ sorairo #a0d8ef">
+  <div class="sw" style="background:#a0d8ef;color:#111"><span class="hx">#a0d8ef</span></div>
+  <div class="meta"><b>空色</b><span class="k">そらいろ / sorairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#2d5667" data-q="鉄納戸 てつなんど tetsunando #2d5667">
+  <div class="sw" style="background:#2d5667;color:#fff"><span class="hx">#2d5667</span></div>
+  <div class="meta"><b>鉄納戸</b><span class="k">てつなんど / tetsunando</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#0095d9" data-q="青 あお ao #0095d9">
+  <div class="sw" style="background:#0095d9;color:#fff"><span class="hx">#0095d9</span></div>
+  <div class="meta"><b>青</b><span class="k">あお / ao</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#21a0db" data-q="露草色  tsuyukusairo #21a0db">
+  <div class="sw" style="background:#21a0db;color:#fff"><span class="hx">#21a0db</span></div>
+  <div class="meta"><b>露草色</b><span class="k">tsuyukusairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#3a8fb7" data-q="千草色  chigusa #3a8fb7">
+  <div class="sw" style="background:#3a8fb7;color:#fff"><span class="hx">#3a8fb7</span></div>
+  <div class="meta"><b>千草色</b><span class="k">chigusa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#267ca7" data-q="縹色  hanadairo #267ca7">
+  <div class="sw" style="background:#267ca7;color:#fff"><span class="hx">#267ca7</span></div>
+  <div class="meta"><b>縹色</b><span class="k">hanadairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#0083c6" data-q="天 あま ama #0083c6">
+  <div class="sw" style="background:#0083c6;color:#fff"><span class="hx">#0083c6</span></div>
+  <div class="meta"><b>天</b><span class="k">あま / ama</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#165e83" data-q="紺碧  konpeki #165e83">
+  <div class="sw" style="background:#165e83;color:#fff"><span class="hx">#165e83</span></div>
+  <div class="meta"><b>紺碧</b><span class="k">konpeki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#2980af" data-q="縹 はなだ hanada #2980af">
+  <div class="sw" style="background:#2980af;color:#fff"><span class="hx">#2980af</span></div>
+  <div class="meta"><b>縹</b><span class="k">はなだ / hanada</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5b7e91" data-q="舛花色  masuhanairo #5b7e91">
+  <div class="sw" style="background:#5b7e91;color:#fff"><span class="hx">#5b7e91</span></div>
+  <div class="meta"><b>舛花色</b><span class="k">masuhanairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#0c5a85" data-q="裏 うら ura #0c5a85">
+  <div class="sw" style="background:#0c5a85;color:#fff"><span class="hx">#0c5a85</span></div>
+  <div class="meta"><b>裏</b><span class="k">うら / ura</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#38a1db" data-q="露草色 つゆくさいろ tsuyukusairo #38a1db">
+  <div class="sw" style="background:#38a1db;color:#111"><span class="hx">#38a1db</span></div>
+  <div class="meta"><b>露草色</b><span class="k">つゆくさいろ / tsuyukusairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00669f" data-q="孔雀青 くじゃくあお kujakuao #00669f">
+  <div class="sw" style="background:#00669f;color:#fff"><span class="hx">#00669f</span></div>
+  <div class="meta"><b>孔雀青</b><span class="k">くじゃくあお / kujakuao</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b9c9d2" data-q="空色鼠 そらいろねず soraironezu #b9c9d2">
+  <div class="sw" style="background:#b9c9d2;color:#111"><span class="hx">#b9c9d2</span></div>
+  <div class="meta"><b>空色鼠</b><span class="k">そらいろねず / soraironezu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#203744" data-q="褐返  kachikaeshi #203744">
+  <div class="sw" style="background:#203744;color:#fff"><span class="hx">#203744</span></div>
+  <div class="meta"><b>褐返</b><span class="k">kachikaeshi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#426579" data-q="熨斗目花  noshimehana #426579">
+  <div class="sw" style="background:#426579;color:#fff"><span class="hx">#426579</span></div>
+  <div class="meta"><b>熨斗目花</b><span class="k">noshimehana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#004676" data-q="呉須 ごす gosu #004676">
+  <div class="sw" style="background:#004676;color:#fff"><span class="hx">#004676</span></div>
+  <div class="meta"><b>呉須</b><span class="k">ごす / gosu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#89c3eb" data-q="勿忘草 わすれなぐさ wasurenagusa #89c3eb">
+  <div class="sw" style="background:#89c3eb;color:#111"><span class="hx">#89c3eb</span></div>
+  <div class="meta"><b>勿忘草</b><span class="k">わすれなぐさ / wasurenagusa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#002e4e" data-q="濃藍  koiai #002e4e">
+  <div class="sw" style="background:#002e4e;color:#fff"><span class="hx">#002e4e</span></div>
+  <div class="meta"><b>濃藍</b><span class="k">koiai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bbd3e6" data-q="砧青磁 きぬたせいじ kinutaseiji #bbd3e6">
+  <div class="sw" style="background:#bbd3e6;color:#111"><span class="hx">#bbd3e6</span></div>
+  <div class="meta"><b>砧青磁</b><span class="k">きぬたせいじ / kinutaseiji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9cc5e6" data-q="勿忘草色  wasurenagusairo #9cc5e6">
+  <div class="sw" style="background:#9cc5e6;color:#111"><span class="hx">#9cc5e6</span></div>
+  <div class="meta"><b>勿忘草色</b><span class="k">wasurenagusairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0067c0" data-q="青  ao #0067c0">
+  <div class="sw" style="background:#0067c0;color:#fff"><span class="hx">#0067c0</span></div>
+  <div class="meta"><b>青</b><span class="k">ao</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#698aab" data-q="薄花色  usuhanairo #698aab">
+  <div class="sw" style="background:#698aab;color:#fff"><span class="hx">#698aab</span></div>
+  <div class="meta"><b>薄花色</b><span class="k">usuhanairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f6f7f8" data-q="月白 げっぱく geppaku #f6f7f8">
+  <div class="sw" style="background:#f6f7f8;color:#111"><span class="hx">#f6f7f8</span></div>
+  <div class="meta"><b>月白</b><span class="k">げっぱく / geppaku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#062c54" data-q="花紺青 はなこんじょう hanakonjou #062c54">
+  <div class="sw" style="background:#062c54;color:#fff"><span class="hx">#062c54</span></div>
+  <div class="meta"><b>花紺青</b><span class="k">はなこんじょう / hanakonjou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#1a4472" data-q="紺青色  konjouiro #1a4472">
+  <div class="sw" style="background:#1a4472;color:#fff"><span class="hx">#1a4472</span></div>
+  <div class="meta"><b>紺青色</b><span class="k">konjouiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#324356" data-q="青鈍色  aonibiiro #324356">
+  <div class="sw" style="background:#324356;color:#fff"><span class="hx">#324356</span></div>
+  <div class="meta"><b>青鈍色</b><span class="k">aonibiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#213d5d" data-q="瞑 めい mei #213d5d">
+  <div class="sw" style="background:#213d5d;color:#fff"><span class="hx">#213d5d</span></div>
+  <div class="meta"><b>瞑</b><span class="k">めい / mei</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#08192d" data-q="褐  kachi #08192d">
+  <div class="sw" style="background:#08192d;color:#fff"><span class="hx">#08192d</span></div>
+  <div class="meta"><b>褐</b><span class="k">kachi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3d597d" data-q="藍 あい ai #3d597d">
+  <div class="sw" style="background:#3d597d;color:#fff"><span class="hx">#3d597d</span></div>
+  <div class="meta"><b>藍</b><span class="k">あい / ai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#5383c2" data-q="薄群青 うすぐんじょう usugunjou #5383c2">
+  <div class="sw" style="background:#5383c2;color:#fff"><span class="hx">#5383c2</span></div>
+  <div class="meta"><b>薄群青</b><span class="k">うすぐんじょう / usugunjou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#082752" data-q="濃藍 こいあい koiai #082752">
+  <div class="sw" style="background:#082752;color:#fff"><span class="hx">#082752</span></div>
+  <div class="meta"><b>濃藍</b><span class="k">こいあい / koiai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0b346e" data-q="瑠璃紺  rurikon #0b346e">
+  <div class="sw" style="background:#0b346e;color:#fff"><span class="hx">#0b346e</span></div>
+  <div class="meta"><b>瑠璃紺</b><span class="k">rurikon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#133463" data-q="紺青 こんじょう konjou #133463">
+  <div class="sw" style="background:#133463;color:#fff"><span class="hx">#133463</span></div>
+  <div class="meta"><b>紺青</b><span class="k">こんじょう / konjou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#2a5caa" data-q="瑠璃色  ruriiro #2a5caa">
+  <div class="sw" style="background:#2a5caa;color:#fff"><span class="hx">#2a5caa</span></div>
+  <div class="meta"><b>瑠璃色</b><span class="k">ruriiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#1e50a2" data-q="瑠璃紺 るりこん rurikon #1e50a2">
+  <div class="sw" style="background:#1e50a2;color:#fff"><span class="hx">#1e50a2</span></div>
+  <div class="meta"><b>瑠璃紺</b><span class="k">るりこん / rurikon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7c94c0" data-q="御空 みそら misora #7c94c0">
+  <div class="sw" style="background:#7c94c0;color:#111"><span class="hx">#7c94c0</span></div>
+  <div class="meta"><b>御空</b><span class="k">みそら / misora</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#839cca" data-q="青藤 あおふじ aofuji #839cca">
+  <div class="sw" style="background:#839cca;color:#111"><span class="hx">#839cca</span></div>
+  <div class="meta"><b>青藤</b><span class="k">あおふじ / aofuji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#393f4c" data-q="藍鉄  aitetsu #393f4c">
+  <div class="sw" style="background:#393f4c;color:#fff"><span class="hx">#393f4c</span></div>
+  <div class="meta"><b>藍鉄</b><span class="k">aitetsu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#1c305c" data-q="留紺  tomekon #1c305c">
+  <div class="sw" style="background:#1c305c;color:#fff"><span class="hx">#1c305c</span></div>
+  <div class="meta"><b>留紺</b><span class="k">tomekon</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0f2350" data-q="紺  kon #0f2350">
+  <div class="sw" style="background:#0f2350;color:#fff"><span class="hx">#0f2350</span></div>
+  <div class="meta"><b>紺</b><span class="k">kon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#121d3b" data-q="青褐 あおかち aokachi #121d3b">
+  <div class="sw" style="background:#121d3b;color:#fff"><span class="hx">#121d3b</span></div>
+  <div class="meta"><b>青褐</b><span class="k">あおかち / aokachi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4e67b0" data-q="群青 ぐんじょう gunjou #4e67b0">
+  <div class="sw" style="background:#4e67b0;color:#fff"><span class="hx">#4e67b0</span></div>
+  <div class="meta"><b>群青</b><span class="k">ぐんじょう / gunjou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#465daa" data-q="群青色  gunjouiro #465daa">
+  <div class="sw" style="background:#465daa;color:#fff"><span class="hx">#465daa</span></div>
+  <div class="meta"><b>群青色</b><span class="k">gunjouiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4d5269" data-q="勝色  kachiiro #4d5269">
+  <div class="sw" style="background:#4d5269;color:#fff"><span class="hx">#4d5269</span></div>
+  <div class="meta"><b>勝色</b><span class="k">kachiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4653a2" data-q="杜若 かきつばた kakitsubata #4653a2">
+  <div class="sw" style="background:#4653a2;color:#fff"><span class="hx">#4653a2</span></div>
+  <div class="meta"><b>杜若</b><span class="k">かきつばた / kakitsubata</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6e75a4" data-q="藤鼠  fujinezumi #6e75a4">
+  <div class="sw" style="background:#6e75a4;color:#fff"><span class="hx">#6e75a4</span></div>
+  <div class="meta"><b>藤鼠</b><span class="k">fujinezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#afb4db" data-q="藤色  fujiiro #afb4db">
+  <div class="sw" style="background:#afb4db;color:#111"><span class="hx">#afb4db</span></div>
+  <div class="meta"><b>藤色</b><span class="k">fujiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#999ab9" data-q="紅掛空 べにかけそら benikakesora #999ab9">
+  <div class="sw" style="background:#999ab9;color:#111"><span class="hx">#999ab9</span></div>
+  <div class="meta"><b>紅掛空</b><span class="k">べにかけそら / benikakesora</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bbbcde" data-q="藤 ふじ fuji #bbbcde">
+  <div class="sw" style="background:#bbbcde;color:#111"><span class="hx">#bbbcde</span></div>
+  <div class="meta"><b>藤</b><span class="k">ふじ / fuji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#17184b" data-q="鉄紺 てつこん tetsukon #17184b">
+  <div class="sw" style="background:#17184b;color:#fff"><span class="hx">#17184b</span></div>
+  <div class="meta"><b>鉄紺</b><span class="k">てつこん / tetsukon</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4e4f97" data-q="紅掛花  benikakehana #4e4f97">
+  <div class="sw" style="background:#4e4f97;color:#fff"><span class="hx">#4e4f97</span></div>
+  <div class="meta"><b>紅掛花</b><span class="k">benikakehana</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#00001c" data-q="暗黒 あんこく ankoku #00001c">
+  <div class="sw" style="background:#00001c;color:#fff"><span class="hx">#00001c</span></div>
+  <div class="meta"><b>暗黒</b><span class="k">あんこく / ankoku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#000023" data-q="蒼黒 そうこく soukoku #000023">
+  <div class="sw" style="background:#000023;color:#fff"><span class="hx">#000023</span></div>
+  <div class="meta"><b>蒼黒</b><span class="k">そうこく / soukoku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#000026" data-q="檳榔子染 びんろうじぞめ binroujizome #000026">
+  <div class="sw" style="background:#000026;color:#fff"><span class="hx">#000026</span></div>
+  <div class="meta"><b>檳榔子染</b><span class="k">びんろうじぞめ / binroujizome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#000080" data-q="濃紺  nokon #000080">
+  <div class="sw" style="background:#000080;color:#fff"><span class="hx">#000080</span></div>
+  <div class="meta"><b>濃紺</b><span class="k">nokon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#5654a2" data-q="桔梗 ききょう kikyou #5654a2">
+  <div class="sw" style="background:#5654a2;color:#fff"><span class="hx">#5654a2</span></div>
+  <div class="meta"><b>桔梗</b><span class="k">ききょう / kikyou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4d4c61" data-q="搗色  kachiiro #4d4c61">
+  <div class="sw" style="background:#4d4c61;color:#fff"><span class="hx">#4d4c61</span></div>
+  <div class="meta"><b>搗色</b><span class="k">kachiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#211e55" data-q="紺桔梗  konkikyou #211e55">
+  <div class="sw" style="background:#211e55;color:#fff"><span class="hx">#211e55</span></div>
+  <div class="meta"><b>紺桔梗</b><span class="k">konkikyou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6662a4" data-q="竜胆 りんどう rindou #6662a4">
+  <div class="sw" style="background:#6662a4;color:#fff"><span class="hx">#6662a4</span></div>
+  <div class="meta"><b>竜胆</b><span class="k">りんどう / rindou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#706caa" data-q="藤納戸 ふじなんど fujinando #706caa">
+  <div class="sw" style="background:#706caa;color:#fff"><span class="hx">#706caa</span></div>
+  <div class="meta"><b>藤納戸</b><span class="k">ふじなんど / fujinando</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#3b3176" data-q="紺藍 こんあい konai #3b3176">
+  <div class="sw" style="background:#3b3176;color:#fff"><span class="hx">#3b3176</span></div>
+  <div class="meta"><b>紺藍</b><span class="k">こんあい / konai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8b81c3" data-q="藤紫  fujimurasaki #8b81c3">
+  <div class="sw" style="background:#8b81c3;color:#fff"><span class="hx">#8b81c3</span></div>
+  <div class="meta"><b>藤紫</b><span class="k">fujimurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#261e47" data-q="鉄紺  tetsukon #261e47">
+  <div class="sw" style="background:#261e47;color:#fff"><span class="hx">#261e47</span></div>
+  <div class="meta"><b>鉄紺</b><span class="k">tetsukon</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#70649a" data-q="二藍  futaai #70649a">
+  <div class="sw" style="background:#70649a;color:#fff"><span class="hx">#70649a</span></div>
+  <div class="meta"><b>二藍</b><span class="k">futaai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a59aca" data-q="藤紫 ふじむらさき fujimurasaki #a59aca">
+  <div class="sw" style="background:#a59aca;color:#111"><span class="hx">#a59aca</span></div>
+  <div class="meta"><b>藤紫</b><span class="k">ふじむらさき / fujimurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#968abd" data-q="紫苑 しおん shion #968abd">
+  <div class="sw" style="background:#968abd;color:#111"><span class="hx">#968abd</span></div>
+  <div class="meta"><b>紫苑</b><span class="k">しおん / shion</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#705da8" data-q="菫色  sumireiro #705da8">
+  <div class="sw" style="background:#705da8;color:#fff"><span class="hx">#705da8</span></div>
+  <div class="meta"><b>菫色</b><span class="k">sumireiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a596c7" data-q="楝 おうち ouchi #a596c7">
+  <div class="sw" style="background:#a596c7;color:#111"><span class="hx">#a596c7</span></div>
+  <div class="meta"><b>楝</b><span class="k">おうち / ouchi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a69abd" data-q="半色  hashitairo #a69abd">
+  <div class="sw" style="background:#a69abd;color:#111"><span class="hx">#a69abd</span></div>
+  <div class="meta"><b>半色</b><span class="k">hashitairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6a4c9c" data-q="桔梗色  kikyouiro #6a4c9c">
+  <div class="sw" style="background:#6a4c9c;color:#fff"><span class="hx">#6a4c9c</span></div>
+  <div class="meta"><b>桔梗色</b><span class="k">kikyouiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6f51a1" data-q="青紫  aomurasaki #6f51a1">
+  <div class="sw" style="background:#6f51a1;color:#fff"><span class="hx">#6f51a1</span></div>
+  <div class="meta"><b>青紫</b><span class="k">aomurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8f77b5" data-q="紫苑  shion #8f77b5">
+  <div class="sw" style="background:#8f77b5;color:#fff"><span class="hx">#8f77b5</span></div>
+  <div class="meta"><b>紫苑</b><span class="k">shion</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9079ad" data-q="竜胆色  rindo #9079ad">
+  <div class="sw" style="background:#9079ad;color:#fff"><span class="hx">#9079ad</span></div>
+  <div class="meta"><b>竜胆色</b><span class="k">rindo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#674196" data-q="菖蒲 あやめ ayame #674196">
+  <div class="sw" style="background:#674196;color:#fff"><span class="hx">#674196</span></div>
+  <div class="meta"><b>菖蒲</b><span class="k">あやめ / ayame</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5f3f81" data-q="古代紫  kodaimurasaki #5f3f81">
+  <div class="sw" style="background:#5f3f81;color:#fff"><span class="hx">#5f3f81</span></div>
+  <div class="meta"><b>古代紫</b><span class="k">kodaimurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#6e4598" data-q="青紫 あおむらさき aomurasaki #6e4598">
+  <div class="sw" style="background:#6e4598;color:#fff"><span class="hx">#6e4598</span></div>
+  <div class="meta"><b>青紫</b><span class="k">あおむらさき / aomurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#734e95" data-q="江戸紫 えどむらさき edomurasaki #734e95">
+  <div class="sw" style="background:#734e95;color:#fff"><span class="hx">#734e95</span></div>
+  <div class="meta"><b>江戸紫</b><span class="k">えどむらさき / edomurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8b00ff" data-q="紫水晶  murasakisuishou #8b00ff">
+  <div class="sw" style="background:#8b00ff;color:#fff"><span class="hx">#8b00ff</span></div>
+  <div class="meta"><b>紫水晶</b><span class="k">murasakisuishou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#612f85" data-q="本紫 ほんむらさき honmurasaki #612f85">
+  <div class="sw" style="background:#612f85;color:#fff"><span class="hx">#612f85</span></div>
+  <div class="meta"><b>本紫</b><span class="k">ほんむらさき / honmurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0d0015" data-q="漆黒  shikkoku #0d0015">
+  <div class="sw" style="background:#0d0015;color:#fff"><span class="hx">#0d0015</span></div>
+  <div class="meta"><b>漆黒</b><span class="k">shikkoku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#aa89bd" data-q="葵 あおい aoi #aa89bd">
+  <div class="sw" style="background:#aa89bd;color:#111"><span class="hx">#aa89bd</span></div>
+  <div class="meta"><b>葵</b><span class="k">あおい / aoi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4a225d" data-q="深紫  fukamurasaki #4a225d">
+  <div class="sw" style="background:#4a225d;color:#fff"><span class="hx">#4a225d</span></div>
+  <div class="meta"><b>深紫</b><span class="k">fukamurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9400d3" data-q="濃紫  komurasaki #9400d3">
+  <div class="sw" style="background:#9400d3;color:#fff"><span class="hx">#9400d3</span></div>
+  <div class="meta"><b>濃紫</b><span class="k">komurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#3c2f41" data-q="紫紺  shikon #3c2f41">
+  <div class="sw" style="background:#3c2f41;color:#fff"><span class="hx">#3c2f41</span></div>
+  <div class="meta"><b>紫紺</b><span class="k">shikon</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#302833" data-q="黒紅  kurobeni #302833">
+  <div class="sw" style="background:#302833;color:#fff"><span class="hx">#302833</span></div>
+  <div class="meta"><b>黒紅</b><span class="k">kurobeni</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#14001a" data-q="紫黒  shikoku #14001a">
+  <div class="sw" style="background:#14001a;color:#fff"><span class="hx">#14001a</span></div>
+  <div class="meta"><b>紫黒</b><span class="k">shikoku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#884898" data-q="江戸紫  edomurasaki #884898">
+  <div class="sw" style="background:#884898;color:#fff"><span class="hx">#884898</span></div>
+  <div class="meta"><b>江戸紫</b><span class="k">edomurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ba55d3" data-q="菖蒲色  ayameiro #ba55d3">
+  <div class="sw" style="background:#ba55d3;color:#fff"><span class="hx">#ba55d3</span></div>
+  <div class="meta"><b>菖蒲色</b><span class="k">ayameiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#592c63" data-q="紫  murasaki #592c63">
+  <div class="sw" style="background:#592c63;color:#fff"><span class="hx">#592c63</span></div>
+  <div class="meta"><b>紫</b><span class="k">murasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#966f9c" data-q="紫鈍  murasakinibi #966f9c">
+  <div class="sw" style="background:#966f9c;color:#fff"><span class="hx">#966f9c</span></div>
+  <div class="meta"><b>紫鈍</b><span class="k">murasakinibi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#8e4898" data-q="紫 むらさき murasaki #8e4898">
+  <div class="sw" style="background:#8e4898;color:#fff"><span class="hx">#8e4898</span></div>
+  <div class="meta"><b>紫</b><span class="k">むらさき / murasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a26aa9" data-q="菫 すみれ sumire #a26aa9">
+  <div class="sw" style="background:#a26aa9;color:#fff"><span class="hx">#a26aa9</span></div>
+  <div class="meta"><b>菫</b><span class="k">すみれ / sumire</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5e3862" data-q="杜若色  kakitsubatairo #5e3862">
+  <div class="sw" style="background:#5e3862;color:#fff"><span class="hx">#5e3862</span></div>
+  <div class="meta"><b>杜若色</b><span class="k">kakitsubatairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#542658" data-q="桑の実 くわのみ kuwanomi #542658">
+  <div class="sw" style="background:#542658;color:#fff"><span class="hx">#542658</span></div>
+  <div class="meta"><b>桑の実</b><span class="k">くわのみ / kuwanomi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7f1184" data-q="貝紫色  kaimurasakiiro #7f1184">
+  <div class="sw" style="background:#7f1184;color:#fff"><span class="hx">#7f1184</span></div>
+  <div class="meta"><b>貝紫色</b><span class="k">kaimurasakiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#895b8a" data-q="古代紫 こだいむらさき kodaimurasaki #895b8a">
+  <div class="sw" style="background:#895b8a;color:#fff"><span class="hx">#895b8a</span></div>
+  <div class="meta"><b>古代紫</b><span class="k">こだいむらさき / kodaimurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#824880" data-q="茄子紺  nasukon #824880">
+  <div class="sw" style="background:#824880;color:#fff"><span class="hx">#824880</span></div>
+  <div class="meta"><b>茄子紺</b><span class="k">nasukon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#460d43" data-q="紫紺 しこん shikon #460d43">
+  <div class="sw" style="background:#460d43;color:#fff"><span class="hx">#460d43</span></div>
+  <div class="meta"><b>紫紺</b><span class="k">しこん / shikon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4b1a47" data-q="茄子紺 なすこん nasukon #4b1a47">
+  <div class="sw" style="background:#4b1a47;color:#fff"><span class="hx">#4b1a47</span></div>
+  <div class="meta"><b>茄子紺</b><span class="k">なすこん / nasukon</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#be84b8" data-q="若紫 わかむらさき wakamurasaki #be84b8">
+  <div class="sw" style="background:#be84b8;color:#111"><span class="hx">#be84b8</span></div>
+  <div class="meta"><b>若紫</b><span class="k">わかむらさき / wakamurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#4b0d43" data-q="小紫 こむらさき komurasaki #4b0d43">
+  <div class="sw" style="background:#4b0d43;color:#fff"><span class="hx">#4b0d43</span></div>
+  <div class="meta"><b>小紫</b><span class="k">こむらさき / komurasaki</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#7a4171" data-q="葡萄染  ebizome #7a4171">
+  <div class="sw" style="background:#7a4171;color:#fff"><span class="hx">#7a4171</span></div>
+  <div class="meta"><b>葡萄染</b><span class="k">ebizome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#594255" data-q="滅紫  keshimurasaki #594255">
+  <div class="sw" style="background:#594255;color:#fff"><span class="hx">#594255</span></div>
+  <div class="meta"><b>滅紫</b><span class="k">keshimurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#763166" data-q="葡萄 ぶどう budou #763166">
+  <div class="sw" style="background:#763166;color:#fff"><span class="hx">#763166</span></div>
+  <div class="meta"><b>葡萄</b><span class="k">ぶどう / budou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b07da3" data-q="梅鼠 うめねず umenezu #b07da3">
+  <div class="sw" style="background:#b07da3;color:#fff"><span class="hx">#b07da3</span></div>
+  <div class="meta"><b>梅鼠</b><span class="k">うめねず / umenezu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c08fb3" data-q="京藤 きょうふじ kyoufuji #c08fb3">
+  <div class="sw" style="background:#c08fb3;color:#111"><span class="hx">#c08fb3</span></div>
+  <div class="meta"><b>京藤</b><span class="k">きょうふじ / kyoufuji</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9d5b8b" data-q="京紫  kyomurasaki #9d5b8b">
+  <div class="sw" style="background:#9d5b8b;color:#fff"><span class="hx">#9d5b8b</span></div>
+  <div class="meta"><b>京紫</b><span class="k">kyomurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d093bf" data-q="紅藤 べにふじ benifuji #d093bf">
+  <div class="sw" style="background:#d093bf;color:#111"><span class="hx">#d093bf</span></div>
+  <div class="meta"><b>紅藤</b><span class="k">べにふじ / benifuji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#90326d" data-q="紫式部 むらさきしきぶ murasakishikibu #90326d">
+  <div class="sw" style="background:#90326d;color:#fff"><span class="hx">#90326d</span></div>
+  <div class="meta"><b>紫式部</b><span class="k">むらさきしきぶ / murasakishikibu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e761a4" data-q="牡丹色  botaniro #e761a4">
+  <div class="sw" style="background:#e761a4;color:#fff"><span class="hx">#e761a4</span></div>
+  <div class="meta"><b>牡丹色</b><span class="k">botaniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f071ad" data-q="赤紫 あかむらさき akamurasaki #f071ad">
+  <div class="sw" style="background:#f071ad;color:#111"><span class="hx">#f071ad</span></div>
+  <div class="meta"><b>赤紫</b><span class="k">あかむらさき / akamurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e55a9b" data-q="牡丹 ぼたん botan #e55a9b">
+  <div class="sw" style="background:#e55a9b;color:#fff"><span class="hx">#e55a9b</span></div>
+  <div class="meta"><b>牡丹</b><span class="k">ぼたん / botan</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e24f93" data-q="萩 はぎ hagi #e24f93">
+  <div class="sw" style="background:#e24f93;color:#fff"><span class="hx">#e24f93</span></div>
+  <div class="meta"><b>萩</b><span class="k">はぎ / hagi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#513743" data-q="似紫  nisemurasaki #513743">
+  <div class="sw" style="background:#513743;color:#fff"><span class="hx">#513743</span></div>
+  <div class="meta"><b>似紫</b><span class="k">nisemurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e95295" data-q="躑躅 つつじ tsutsuji #e95295">
+  <div class="sw" style="background:#e95295;color:#fff"><span class="hx">#e95295</span></div>
+  <div class="meta"><b>躑躅</b><span class="k">つつじ / tsutsuji</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#df7ea9" data-q="木槿 むくげ mukuge #df7ea9">
+  <div class="sw" style="background:#df7ea9;color:#111"><span class="hx">#df7ea9</span></div>
+  <div class="meta"><b>木槿</b><span class="k">むくげ / mukuge</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ff338d" data-q="韓紅花 からくれない karakurenai #ff338d">
+  <div class="sw" style="background:#ff338d;color:#fff"><span class="hx">#ff338d</span></div>
+  <div class="meta"><b>韓紅花</b><span class="k">からくれない / karakurenai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#eb6ea5" data-q="赤紫  akamurasaki #eb6ea5">
+  <div class="sw" style="background:#eb6ea5;color:#111"><span class="hx">#eb6ea5</span></div>
+  <div class="meta"><b>赤紫</b><span class="k">akamurasaki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e9528e" data-q="紅鶸 べにひわ benihiwa #e9528e">
+  <div class="sw" style="background:#e9528e;color:#fff"><span class="hx">#e9528e</span></div>
+  <div class="meta"><b>紅鶸</b><span class="k">べにひわ / benihiwa</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e73275" data-q="薔薇色  barairo #e73275">
+  <div class="sw" style="background:#e73275;color:#fff"><span class="hx">#e73275</span></div>
+  <div class="meta"><b>薔薇色</b><span class="k">barairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#640125" data-q="葡萄色-海老色  ebiiro #640125">
+  <div class="sw" style="background:#640125;color:#fff"><span class="hx">#640125</span></div>
+  <div class="meta"><b>葡萄色-海老色</b><span class="k">ebiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e60051" data-q="紅 くれない kurenai #e60051">
+  <div class="sw" style="background:#e60051;color:#fff"><span class="hx">#e60051</span></div>
+  <div class="meta"><b>紅</b><span class="k">くれない / kurenai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e597b2" data-q="薄紅梅  usukobai #e597b2">
+  <div class="sw" style="background:#e597b2;color:#111"><span class="hx">#e597b2</span></div>
+  <div class="meta"><b>薄紅梅</b><span class="k">usukobai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#5f414b" data-q="紫鳶  murasakitobi #5f414b">
+  <div class="sw" style="background:#5f414b;color:#fff"><span class="hx">#5f414b</span></div>
+  <div class="meta"><b>紫鳶</b><span class="k">murasakitobi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#eebbcb" data-q="撫子色  nadeshikoiro #eebbcb">
+  <div class="sw" style="background:#eebbcb;color:#111"><span class="hx">#eebbcb</span></div>
+  <div class="meta"><b>撫子色</b><span class="k">nadeshikoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d0104c" data-q="韓紅花  karakurenai #d0104c">
+  <div class="sw" style="background:#d0104c;color:#fff"><span class="hx">#d0104c</span></div>
+  <div class="meta"><b>韓紅花</b><span class="k">karakurenai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f7c8d6" data-q="石竹 せきちく sekichiku #f7c8d6">
+  <div class="sw" style="background:#f7c8d6;color:#111"><span class="hx">#f7c8d6</span></div>
+  <div class="meta"><b>石竹</b><span class="k">せきちく / sekichiku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bf1648" data-q="茜 あかね akane #bf1648">
+  <div class="sw" style="background:#bf1648;color:#fff"><span class="hx">#bf1648</span></div>
+  <div class="meta"><b>茜</b><span class="k">あかね / akane</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e16b8c" data-q="紅梅色  kobaiiro #e16b8c">
+  <div class="sw" style="background:#e16b8c;color:#fff"><span class="hx">#e16b8c</span></div>
+  <div class="meta"><b>紅梅色</b><span class="k">kobaiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d7003a" data-q="紅赤  beniaka #d7003a">
+  <div class="sw" style="background:#d7003a;color:#fff"><span class="hx">#d7003a</span></div>
+  <div class="meta"><b>紅赤</b><span class="k">beniaka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ad002d" data-q="紅蓮色  gureniro #ad002d">
+  <div class="sw" style="background:#ad002d;color:#fff"><span class="hx">#ad002d</span></div>
+  <div class="meta"><b>紅蓮色</b><span class="k">gureniro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f3275c" data-q="珊瑚朱 さんごしゅ sangoshu #f3275c">
+  <div class="sw" style="background:#f3275c;color:#fff"><span class="hx">#f3275c</span></div>
+  <div class="meta"><b>珊瑚朱</b><span class="k">さんごしゅ / sangoshu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c22047" data-q="紅色  kurenaiiro #c22047">
+  <div class="sw" style="background:#c22047;color:#fff"><span class="hx">#c22047</span></div>
+  <div class="meta"><b>紅色</b><span class="k">kurenaiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#8e354a" data-q="蘇芳  suou #8e354a">
+  <div class="sw" style="background:#8e354a;color:#fff"><span class="hx">#8e354a</span></div>
+  <div class="meta"><b>蘇芳</b><span class="k">suou</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c70532" data-q="柘榴 ざくろ zakuro #c70532">
+  <div class="sw" style="background:#c70532;color:#fff"><span class="hx">#c70532</span></div>
+  <div class="meta"><b>柘榴</b><span class="k">ざくろ / zakuro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#cf0030" data-q="洋紅 ようこう youkou #cf0030">
+  <div class="sw" style="background:#cf0030;color:#fff"><span class="hx">#cf0030</span></div>
+  <div class="meta"><b>洋紅</b><span class="k">ようこう / youkou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#db4d6d" data-q="中紅  nakabeni #db4d6d">
+  <div class="sw" style="background:#db4d6d;color:#fff"><span class="hx">#db4d6d</span></div>
+  <div class="meta"><b>中紅</b><span class="k">nakabeni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b80028" data-q="真紅 しんく shinku #b80028">
+  <div class="sw" style="background:#b80028;color:#fff"><span class="hx">#b80028</span></div>
+  <div class="meta"><b>真紅</b><span class="k">しんく / shinku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f596aa" data-q="石竹色  sekichiku #f596aa">
+  <div class="sw" style="background:#f596aa;color:#111"><span class="hx">#f596aa</span></div>
+  <div class="meta"><b>石竹色</b><span class="k">sekichiku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e6002f" data-q="赤 あか aka #e6002f">
+  <div class="sw" style="background:#e6002f;color:#fff"><span class="hx">#e6002f</span></div>
+  <div class="meta"><b>赤</b><span class="k">あか / aka</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b20024" data-q="紅の八塩 くれないのやしお kurenainoyashio #b20024">
+  <div class="sw" style="background:#b20024;color:#fff"><span class="hx">#b20024</span></div>
+  <div class="meta"><b>紅の八塩</b><span class="k">くれないのやしお / kurenainoyashio</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b3364f" data-q="紅樺 べにかば benikaba #b3364f">
+  <div class="sw" style="background:#b3364f;color:#fff"><span class="hx">#b3364f</span></div>
+  <div class="meta"><b>紅樺</b><span class="k">べにかば / benikaba</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#dc143c" data-q="緋色  hiiro #dc143c">
+  <div class="sw" style="background:#dc143c;color:#fff"><span class="hx">#dc143c</span></div>
+  <div class="meta"><b>緋色</b><span class="k">hiiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f8c3cd" data-q="退紅  taikoh #f8c3cd">
+  <div class="sw" style="background:#f8c3cd;color:#111"><span class="hx">#f8c3cd</span></div>
+  <div class="meta"><b>退紅</b><span class="k">taikoh</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7f2334" data-q="海老 えび ebi #7f2334">
+  <div class="sw" style="background:#7f2334;color:#fff"><span class="hx">#7f2334</span></div>
+  <div class="meta"><b>海老</b><span class="k">えび / ebi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f4b3bf" data-q="鴇 とき toki #f4b3bf">
+  <div class="sw" style="background:#f4b3bf;color:#111"><span class="hx">#f4b3bf</span></div>
+  <div class="meta"><b>鴇</b><span class="k">とき / toki</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#db536b" data-q="薔薇 ばら bara #db536b">
+  <div class="sw" style="background:#db536b;color:#fff"><span class="hx">#db536b</span></div>
+  <div class="meta"><b>薔薇</b><span class="k">ばら / bara</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#c5475d" data-q="今様 いまよう imayou #c5475d">
+  <div class="sw" style="background:#c5475d;color:#fff"><span class="hx">#c5475d</span></div>
+  <div class="meta"><b>今様</b><span class="k">いまよう / imayou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d05a6e" data-q="今様色  imayoiro #d05a6e">
+  <div class="sw" style="background:#d05a6e;color:#fff"><span class="hx">#d05a6e</span></div>
+  <div class="meta"><b>今様色</b><span class="k">imayoiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ed1a3d" data-q="赤  aka #ed1a3d">
+  <div class="sw" style="background:#ed1a3d;color:#fff"><span class="hx">#ed1a3d</span></div>
+  <div class="meta"><b>赤</b><span class="k">aka</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#662933" data-q="海老茶 えびちゃ ebicha #662933">
+  <div class="sw" style="background:#662933;color:#fff"><span class="hx">#662933</span></div>
+  <div class="meta"><b>海老茶</b><span class="k">えびちゃ / ebicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e9546b" data-q="梅重 うめがさね umegasane #e9546b">
+  <div class="sw" style="background:#e9546b;color:#fff"><span class="hx">#e9546b</span></div>
+  <div class="meta"><b>梅重</b><span class="k">うめがさね / umegasane</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f2c3ca" data-q="撫子 なでしこ nadeshiko #f2c3ca">
+  <div class="sw" style="background:#f2c3ca;color:#111"><span class="hx">#f2c3ca</span></div>
+  <div class="meta"><b>撫子</b><span class="k">なでしこ / nadeshiko</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c91f37" data-q="茜  akane #c91f37">
+  <div class="sw" style="background:#c91f37;color:#fff"><span class="hx">#c91f37</span></div>
+  <div class="meta"><b>茜</b><span class="k">akane</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#64363c" data-q="桑染  kuwazome #64363c">
+  <div class="sw" style="background:#64363c;color:#fff"><span class="hx">#64363c</span></div>
+  <div class="meta"><b>桑染</b><span class="k">kuwazome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f19ca7" data-q="桃花  touka #f19ca7">
+  <div class="sw" style="background:#f19ca7;color:#111"><span class="hx">#f19ca7</span></div>
+  <div class="meta"><b>桃花</b><span class="k">touka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d93448" data-q="唐紅  karakurenai #d93448">
+  <div class="sw" style="background:#d93448;color:#fff"><span class="hx">#d93448</span></div>
+  <div class="meta"><b>唐紅</b><span class="k">karakurenai</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bb5561" data-q="苺 いちご ichigo #bb5561">
+  <div class="sw" style="background:#bb5561;color:#fff"><span class="hx">#bb5561</span></div>
+  <div class="meta"><b>苺</b><span class="k">いちご / ichigo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b3535e" data-q="薄紅 うすべに usubeni #b3535e">
+  <div class="sw" style="background:#b3535e;color:#fff"><span class="hx">#b3535e</span></div>
+  <div class="meta"><b>薄紅</b><span class="k">うすべに / usubeni</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#e2041b" data-q="猩々緋  shojohi #e2041b">
+  <div class="sw" style="background:#e2041b;color:#fff"><span class="hx">#e2041b</span></div>
+  <div class="meta"><b>猩々緋</b><span class="k">shojohi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f58f98" data-q="桃色  momoiro #f58f98">
+  <div class="sw" style="background:#f58f98;color:#111"><span class="hx">#f58f98</span></div>
+  <div class="meta"><b>桃色</b><span class="k">momoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f09199" data-q="桃色 ももいろ momoiro #f09199">
+  <div class="sw" style="background:#f09199;color:#111"><span class="hx">#f09199</span></div>
+  <div class="meta"><b>桃色</b><span class="k">ももいろ / momoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b3000d" data-q="深緋 こきあけ kokiake #b3000d">
+  <div class="sw" style="background:#b3000d;color:#fff"><span class="hx">#b3000d</span></div>
+  <div class="meta"><b>深緋</b><span class="k">こきあけ / kokiake</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d9333f" data-q="紅赤 べにあか beniaka #d9333f">
+  <div class="sw" style="background:#d9333f;color:#fff"><span class="hx">#d9333f</span></div>
+  <div class="meta"><b>紅赤</b><span class="k">べにあか / beniaka</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#b3424a" data-q="臙脂色  enjiiro #b3424a">
+  <div class="sw" style="background:#b3424a;color:#fff"><span class="hx">#b3424a</span></div>
+  <div class="meta"><b>臙脂色</b><span class="k">enjiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b94047" data-q="臙脂色 えんじいろ enjiiro #b94047">
+  <div class="sw" style="background:#b94047;color:#fff"><span class="hx">#b94047</span></div>
+  <div class="meta"><b>臙脂色</b><span class="k">えんじいろ / enjiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f6bdc0" data-q="一重梅 ひとえうめ hitoeume #f6bdc0">
+  <div class="sw" style="background:#f6bdc0;color:#111"><span class="hx">#f6bdc0</span></div>
+  <div class="meta"><b>一重梅</b><span class="k">ひとえうめ / hitoeume</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6c2c2f" data-q="葡萄茶  ebicha #6c2c2f">
+  <div class="sw" style="background:#6c2c2f;color:#fff"><span class="hx">#6c2c2f</span></div>
+  <div class="meta"><b>葡萄茶</b><span class="k">ebicha</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#ef454a" data-q="朱色  shuiro #ef454a">
+  <div class="sw" style="background:#ef454a;color:#fff"><span class="hx">#ef454a</span></div>
+  <div class="meta"><b>朱色</b><span class="k">shuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#922628" data-q="緋褪  hisame #922628">
+  <div class="sw" style="background:#922628;color:#fff"><span class="hx">#922628</span></div>
+  <div class="meta"><b>緋褪</b><span class="k">hisame</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#cb4042" data-q="赤紅  akabeni #cb4042">
+  <div class="sw" style="background:#cb4042;color:#fff"><span class="hx">#cb4042</span></div>
+  <div class="meta"><b>赤紅</b><span class="k">akabeni</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f2a0a1" data-q="紅梅 こうばいいろ koubaiiro #f2a0a1">
+  <div class="sw" style="background:#f2a0a1;color:#111"><span class="hx">#f2a0a1</span></div>
+  <div class="meta"><b>紅梅</b><span class="k">こうばいいろ / koubaiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9e3d3e" data-q="蘇芳 すおう suou #9e3d3e">
+  <div class="sw" style="background:#9e3d3e;color:#fff"><span class="hx">#9e3d3e</span></div>
+  <div class="meta"><b>蘇芳</b><span class="k">すおう / suou</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f08f90" data-q="薄紅  usubeni #f08f90">
+  <div class="sw" style="background:#f08f90;color:#111"><span class="hx">#f08f90</span></div>
+  <div class="meta"><b>薄紅</b><span class="k">usubeni</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#d75455" data-q="鉛丹  entan #d75455">
+  <div class="sw" style="background:#d75455;color:#fff"><span class="hx">#d75455</span></div>
+  <div class="meta"><b>鉛丹</b><span class="k">entan</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d23f40" data-q="甚三紅 じんざもみ jinzamomi #d23f40">
+  <div class="sw" style="background:#d23f40;color:#fff"><span class="hx">#d23f40</span></div>
+  <div class="meta"><b>甚三紅</b><span class="k">じんざもみ / jinzamomi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#ffffff" data-q="純白 じゅんぱく junpaku #ffffff">
+  <div class="sw" style="background:#ffffff;color:#111"><span class="hx">#ffffff</span></div>
+  <div class="meta"><b>純白</b><span class="k">じゅんぱく / junpaku</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#f6f6f6" data-q="銀白色 ぎんはくしょく ginhakushoku #f6f6f6">
+  <div class="sw" style="background:#f6f6f6;color:#111"><span class="hx">#f6f6f6</span></div>
+  <div class="meta"><b>銀白色</b><span class="k">ぎんはくしょく / ginhakushoku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f5f5f5" data-q="白練  shironeri #f5f5f5">
+  <div class="sw" style="background:#f5f5f5;color:#111"><span class="hx">#f5f5f5</span></div>
+  <div class="meta"><b>白練</b><span class="k">shironeri</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f3f3f3" data-q="胡粉  gofun #f3f3f3">
+  <div class="sw" style="background:#f3f3f3;color:#111"><span class="hx">#f3f3f3</span></div>
+  <div class="meta"><b>胡粉</b><span class="k">gofun</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#f2f1f3" data-q="白萩  shirahagi #f2f1f3">
+  <div class="sw" style="background:#f2f1f3;color:#111"><span class="hx">#f2f1f3</span></div>
+  <div class="meta"><b>白萩</b><span class="k">shirahagi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e4e5e6" data-q="白金 はっきん hakkin #e4e5e6">
+  <div class="sw" style="background:#e4e5e6;color:#111"><span class="hx">#e4e5e6</span></div>
+  <div class="meta"><b>白金</b><span class="k">はっきん / hakkin</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#e1e5e4" data-q="蕎麦切 そばきり sobakiri #e1e5e4">
+  <div class="sw" style="background:#e1e5e4;color:#111"><span class="hx">#e1e5e4</span></div>
+  <div class="meta"><b>蕎麦切</b><span class="k">そばきり / sobakiri</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#dddcd6" data-q="絹鼠  kinunezumi #dddcd6">
+  <div class="sw" style="background:#dddcd6;color:#111"><span class="hx">#dddcd6</span></div>
+  <div class="meta"><b>絹鼠</b><span class="k">kinunezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#d8d6d7" data-q="霞 かすみ kasumi #d8d6d7">
+  <div class="sw" style="background:#d8d6d7;color:#111"><span class="hx">#d8d6d7</span></div>
+  <div class="meta"><b>霞</b><span class="k">かすみ / kasumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#c0c0c0" data-q="銀  gin #c0c0c0">
+  <div class="sw" style="background:#c0c0c0;color:#111"><span class="hx">#c0c0c0</span></div>
+  <div class="meta"><b>銀</b><span class="k">gin</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#bdbebe" data-q="薄墨 うすずみ usuzumi #bdbebe">
+  <div class="sw" style="background:#bdbebe;color:#111"><span class="hx">#bdbebe</span></div>
+  <div class="meta"><b>薄墨</b><span class="k">うすずみ / usuzumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#bdc0ba" data-q="白鼠  shironezumi #bdc0ba">
+  <div class="sw" style="background:#bdc0ba;color:#111"><span class="hx">#bdc0ba</span></div>
+  <div class="meta"><b>白鼠</b><span class="k">shironezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b9bbbd" data-q="錫 すず suzu #b9bbbd">
+  <div class="sw" style="background:#b9bbbd;color:#111"><span class="hx">#b9bbbd</span></div>
+  <div class="meta"><b>錫</b><span class="k">すず / suzu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#b9b9b9" data-q="銀鼠 ぎんねず ginnezu #b9b9b9">
+  <div class="sw" style="background:#b9b9b9;color:#111"><span class="hx">#b9b9b9</span></div>
+  <div class="meta"><b>銀鼠</b><span class="k">ぎんねず / ginnezu</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#baafbf" data-q="半色 はしたいろ hashitairo #baafbf">
+  <div class="sw" style="background:#baafbf;color:#111"><span class="hx">#baafbf</span></div>
+  <div class="meta"><b>半色</b><span class="k">はしたいろ / hashitairo</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#adadad" data-q="薄鈍  usunibi #adadad">
+  <div class="sw" style="background:#adadad;color:#111"><span class="hx">#adadad</span></div>
+  <div class="meta"><b>薄鈍</b><span class="k">usunibi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a9a9a9" data-q="薄墨  usuzumi #a9a9a9">
+  <div class="sw" style="background:#a9a9a9;color:#111"><span class="hx">#a9a9a9</span></div>
+  <div class="meta"><b>薄墨</b><span class="k">usuzumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a89dac" data-q="薄色  usuiro #a89dac">
+  <div class="sw" style="background:#a89dac;color:#111"><span class="hx">#a89dac</span></div>
+  <div class="meta"><b>薄色</b><span class="k">usuiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#a5a0a0" data-q="源氏鼠 げんじねず genjinezu #a5a0a0">
+  <div class="sw" style="background:#a5a0a0;color:#111"><span class="hx">#a5a0a0</span></div>
+  <div class="meta"><b>源氏鼠</b><span class="k">げんじねず / genjinezu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#a99e93" data-q="茶鼠  chanezumi #a99e93">
+  <div class="sw" style="background:#a99e93;color:#111"><span class="hx">#a99e93</span></div>
+  <div class="meta"><b>茶鼠</b><span class="k">chanezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9e93a3" data-q="錫色  suzuiro #9e93a3">
+  <div class="sw" style="background:#9e93a3;color:#111"><span class="hx">#9e93a3</span></div>
+  <div class="meta"><b>錫色</b><span class="k">suzuiro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#9790a4" data-q="藤納戸  fujinando #9790a4">
+  <div class="sw" style="background:#9790a4;color:#111"><span class="hx">#9790a4</span></div>
+  <div class="meta"><b>藤納戸</b><span class="k">fujinando</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#91989f" data-q="銀灰色  ginkaiiro #91989f">
+  <div class="sw" style="background:#91989f;color:#111"><span class="hx">#91989f</span></div>
+  <div class="meta"><b>銀灰色</b><span class="k">ginkaiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#949495" data-q="鼠 ねずみ nezumi #949495">
+  <div class="sw" style="background:#949495;color:#111"><span class="hx">#949495</span></div>
+  <div class="meta"><b>鼠</b><span class="k">ねずみ / nezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#95859c" data-q="鳩羽色  hatobairo #95859c">
+  <div class="sw" style="background:#95859c;color:#fff"><span class="hx">#95859c</span></div>
+  <div class="meta"><b>鳩羽色</b><span class="k">hatobairo</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#9b8e82" data-q="鼯鼠 むささび musasabi #9b8e82">
+  <div class="sw" style="background:#9b8e82;color:#111"><span class="hx">#9b8e82</span></div>
+  <div class="meta"><b>鼯鼠</b><span class="k">むささび / musasabi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#80989b" data-q="湊鼠  minatonezumi #80989b">
+  <div class="sw" style="background:#80989b;color:#111"><span class="hx">#80989b</span></div>
+  <div class="meta"><b>湊鼠</b><span class="k">minatonezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7f9698" data-q="深川鼠 ふかがわねず fukagawanezu #7f9698">
+  <div class="sw" style="background:#7f9698;color:#111"><span class="hx">#7f9698</span></div>
+  <div class="meta"><b>深川鼠</b><span class="k">ふかがわねず / fukagawanezu</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#808f7c" data-q="柳鼠  yanaginezumi #808f7c">
+  <div class="sw" style="background:#808f7c;color:#fff"><span class="hx">#808f7c</span></div>
+  <div class="meta"><b>柳鼠</b><span class="k">yanaginezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#847b89" data-q="源氏鼠  genjinezumi #847b89">
+  <div class="sw" style="background:#847b89;color:#fff"><span class="hx">#847b89</span></div>
+  <div class="meta"><b>源氏鼠</b><span class="k">genjinezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#808080" data-q="灰色  haiiro #808080">
+  <div class="sw" style="background:#808080;color:#fff"><span class="hx">#808080</span></div>
+  <div class="meta"><b>灰色</b><span class="k">haiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#7a7c7d" data-q="鉛 なまり namari #7a7c7d">
+  <div class="sw" style="background:#7a7c7d;color:#fff"><span class="hx">#7a7c7d</span></div>
+  <div class="meta"><b>鉛</b><span class="k">なまり / namari</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#787d7b" data-q="素鼠  sunezumi #787d7b">
+  <div class="sw" style="background:#787d7b;color:#fff"><span class="hx">#787d7b</span></div>
+  <div class="meta"><b>素鼠</b><span class="k">sunezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#80876d" data-q="山鳩 やまばと yamabato #80876d">
+  <div class="sw" style="background:#80876d;color:#fff"><span class="hx">#80876d</span></div>
+  <div class="meta"><b>山鳩</b><span class="k">やまばと / yamabato</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#787878" data-q="鉛  namari #787878">
+  <div class="sw" style="background:#787878;color:#fff"><span class="hx">#787878</span></div>
+  <div class="meta"><b>鉛</b><span class="k">namari</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#767676" data-q="灰 はい hai #767676">
+  <div class="sw" style="background:#767676;color:#fff"><span class="hx">#767676</span></div>
+  <div class="meta"><b>灰</b><span class="k">はい / hai</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#707c74" data-q="利休鼠  rikyunezumi #707c74">
+  <div class="sw" style="background:#707c74;color:#fff"><span class="hx">#707c74</span></div>
+  <div class="meta"><b>利休鼠</b><span class="k">rikyunezumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#767c6b" data-q="山鳩色  yamabatoiro #767c6b">
+  <div class="sw" style="background:#767c6b;color:#fff"><span class="hx">#767c6b</span></div>
+  <div class="meta"><b>山鳩色</b><span class="k">yamabatoiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#76726f" data-q="消炭 けしずみ keshizumi #76726f">
+  <div class="sw" style="background:#76726f;color:#fff"><span class="hx">#76726f</span></div>
+  <div class="meta"><b>消炭</b><span class="k">けしずみ / keshizumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#727171" data-q="鈍色  nibiiro #727171">
+  <div class="sw" style="background:#727171;color:#fff"><span class="hx">#727171</span></div>
+  <div class="meta"><b>鈍色</b><span class="k">nibiiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#687961" data-q="蜥蜴 とかげ tokage #687961">
+  <div class="sw" style="background:#687961;color:#fff"><span class="hx">#687961</span></div>
+  <div class="meta"><b>蜥蜴</b><span class="k">とかげ / tokage</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#696969" data-q="濃鼠  konezumi #696969">
+  <div class="sw" style="background:#696969;color:#fff"><span class="hx">#696969</span></div>
+  <div class="meta"><b>濃鼠</b><span class="k">konezumi</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#666464" data-q="鈍 にび nibi #666464">
+  <div class="sw" style="background:#666464;color:#fff"><span class="hx">#666464</span></div>
+  <div class="meta"><b>鈍</b><span class="k">にび / nibi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#6b6f59" data-q="岩井茶  iwaicha #6b6f59">
+  <div class="sw" style="background:#6b6f59;color:#fff"><span class="hx">#6b6f59</span></div>
+  <div class="meta"><b>岩井茶</b><span class="k">iwaicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#646364" data-q="燻銀 いぶしぎん ibushigin #646364">
+  <div class="sw" style="background:#646364;color:#fff"><span class="hx">#646364</span></div>
+  <div class="meta"><b>燻銀</b><span class="k">いぶしぎん / ibushigin</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#60564f" data-q="橡色 つるばみ tsurubami #60564f">
+  <div class="sw" style="background:#60564f;color:#fff"><span class="hx">#60564f</span></div>
+  <div class="meta"><b>橡色</b><span class="k">つるばみ / tsurubami</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#485859" data-q="錆鉄御納戸  sabitetsuonando #485859">
+  <div class="sw" style="background:#485859;color:#fff"><span class="hx">#485859</span></div>
+  <div class="meta"><b>錆鉄御納戸</b><span class="k">sabitetsuonando</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#4f4f48" data-q="墨染  sumizome #4f4f48">
+  <div class="sw" style="background:#4f4f48;color:#fff"><span class="hx">#4f4f48</span></div>
+  <div class="meta"><b>墨染</b><span class="k">sumizome</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#474b42" data-q="仙斎茶  sensaicha #474b42">
+  <div class="sw" style="background:#474b42;color:#fff"><span class="hx">#474b42</span></div>
+  <div class="meta"><b>仙斎茶</b><span class="k">sensaicha</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#373737" data-q="墨 すみ sumi #373737">
+  <div class="sw" style="background:#373737;color:#fff"><span class="hx">#373737</span></div>
+  <div class="meta"><b>墨</b><span class="k">すみ / sumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#2b2b2b" data-q="蝋色  roiro #2b2b2b">
+  <div class="sw" style="background:#2b2b2b;color:#fff"><span class="hx">#2b2b2b</span></div>
+  <div class="meta"><b>蝋色</b><span class="k">roiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#232323" data-q="鉄黒 てつぐろ tetsuguro #232323">
+  <div class="sw" style="background:#232323;color:#fff"><span class="hx">#232323</span></div>
+  <div class="meta"><b>鉄黒</b><span class="k">てつぐろ / tetsuguro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#212121" data-q="漆黒 しっこく shikkoku #212121">
+  <div class="sw" style="background:#212121;color:#fff"><span class="hx">#212121</span></div>
+  <div class="meta"><b>漆黒</b><span class="k">しっこく / shikkoku</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#1c1c1c" data-q="墨  sumi #1c1c1c">
+  <div class="sw" style="background:#1c1c1c;color:#fff"><span class="hx">#1c1c1c</span></div>
+  <div class="meta"><b>墨</b><span class="k">sumi</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#0c0c0c" data-q="呂色  roiro #0c0c0c">
+  <div class="sw" style="background:#0c0c0c;color:#fff"><span class="hx">#0c0c0c</span></div>
+  <div class="meta"><b>呂色</b><span class="k">roiro</span></div>
+</article>
+<article class="c" data-src="wa-iro" data-hex="#080808" data-q="黒 くろ kuro #080808">
+  <div class="sw" style="background:#080808;color:#fff"><span class="hx">#080808</span></div>
+  <div class="meta"><b>黒</b><span class="k">くろ / kuro</span></div>
+</article>
+<article class="c" data-src="iro-code" data-hex="#000000" data-q="黒  kuro #000000">
+  <div class="sw" style="background:#000000;color:#fff"><span class="hx">#000000</span></div>
+  <div class="meta"><b>黒</b><span class="k">kuro</span></div>
+</article>
+</main>
+<script>
+const grid=document.getElementById('grid'),q=document.getElementById('q'),count=document.getElementById('count');
+const cards=[...grid.children];
+function apply(){
+  const t=q.value.trim().toLowerCase();let n=0;
+  for(const c of cards){
+    const ok=!t||c.dataset.q.includes(t);
+    c.hidden=!ok;if(ok)n++;
+  }
+  count.textContent=n+' / '+cards.length+' 色';
+}
+q.addEventListener('input',apply);
+grid.addEventListener('click',e=>{
+  const c=e.target.closest('.c');if(!c)return;
+  navigator.clipboard?.writeText(c.dataset.hex).then(()=>{
+    c.classList.add('copied');setTimeout(()=>c.classList.remove('copied'),600);
+  }).catch(()=>{});
+});
+apply();
+</script></body></html>

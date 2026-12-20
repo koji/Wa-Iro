@@ -1,0 +1,189 @@
+import csv, colorsys, math, json
+
+rows = list(csv.DictReader(open('wairo-colors.csv', encoding='utf-8')))
+data = []
+for r in rows:
+    hx = r['hex'].lstrip('#')
+    R, G, B = (int(hx[i:i+2], 16) for i in (0, 2, 4))
+    H, L, S = colorsys.rgb_to_hls(R/255, G/255, B/255)
+    data.append(dict(n=r['name'], k=r['kana'], rm=r['romaji'], h=r['hex'], rgb=[R, G, B],
+                     hue=H, L=L, S=S))
+
+R_IN, R_OUT, N = 54.0, 380.0, 12
+t = (R_OUT - R_IN) / N
+rings = []
+for i in range(1, N + 1):
+    r0 = R_IN + (i - 1) * t
+    r1 = R_IN + i * t
+    rm = (r0 + r1) / 2
+    S = max(6, round(2 * math.pi * rm / 25))
+    rings.append(dict(i=i, r0=r0, r1=r1, S=S))
+
+order = sorted(data, key=lambda c: -c['L'])   # 明るい色が中心
+caps = [r['S'] for r in rings]
+assert sum(caps) >= len(order), sum(caps)
+# 外周リングをぴったり埋める（余りを最終リングの枚数に合わせる）
+rest = len(order) - sum(caps[:-1])
+if 0 < rest < caps[-1]:
+    rings[-1]['S'] = rest
+    caps[-1] = rest
+
+cells = []           # dict(ring, sector, color)
+pos = 0
+for ring in rings:
+    k = ring['S']
+    group = order[pos:pos + k]
+    pos += k
+    if not group:
+        break
+    chrom = sorted([c for c in group if c['S'] >= 0.12], key=lambda c: c['hue'])
+    gray = [c for c in group if c['S'] < 0.12]
+    free = [True] * k
+    placed = {}
+    def place(c, pref):
+        for off in range(0, k):
+            for s in ((pref + off) % k, (pref - off) % k):
+                if free[s]:
+                    free[s] = False
+                    placed[s] = c
+                    return
+    for c in chrom:
+        place(c, int(round(c['hue'] * k)) % k)
+    # 無彩色は空きセクターへ均等に
+    for j, c in enumerate(gray):
+        if not any(free):
+            break
+        target = int((j + 0.5) * k / max(1, len(gray))) % k
+        place(c, target)
+    for s, c in placed.items():
+        cells.append(dict(ring=ring, sector=s, c=c))
+print('placed', len(cells), 'of', len(order), 'capacity', sum(caps))
+
+CX = CY = 400.0
+def pt(r, a_deg):
+    a = math.radians(a_deg)
+    return CX + r * math.cos(a), CY + r * math.sin(a)
+
+def path(r0, r1, a0, a1):
+    x0, y0 = pt(r0, a0); x1, y1 = pt(r1, a0)
+    x2, y2 = pt(r1, a1); x3, y3 = pt(r0, a1)
+    return f"M{x0:.2f} {y0:.2f}L{x1:.2f} {y1:.2f}A{r1:.2f} {r1:.2f} 0 0 1 {x2:.2f} {y2:.2f}L{x3:.2f} {y3:.2f}A{r0:.2f} {r0:.2f} 0 0 0 {x0:.2f} {y0:.2f}Z"
+
+GAP_A = 0.3
+paths = []
+for idx, cell in enumerate(cells):
+    ring, s, c = cell['ring'], cell['sector'], cell['c']
+    k = ring['S']
+    step = 360.0 / k
+    center = 210.0 + (s + 0.5) * step      # セクター番号で均等に並べる（色相はセクター順）
+    a1 = center - step / 2 + GAP_A
+    a2 = center + step / 2 - GAP_A
+    r0 = ring['r0'] + 0.5
+    r1 = ring['r1'] - 0.5
+    paths.append(f'<path class="tile" data-i="{idx}" d="{path(r0, r1, a1, a2)}" fill="{c["h"]}"/>')
+
+payload = [dict(n=c['c']['n'], k=c['c']['k'], rm=c['c']['rm'], h=c['c']['h'], rgb=c['c']['rgb']) for c in cells]
+doc = f'''<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wa-iro Color Wheel</title>
+<style>
+:root{{color-scheme:light dark}}
+*{{box-sizing:border-box}}
+body{{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:#f6f6f6;color:#111;min-height:100vh}}
+@media (prefers-color-scheme:dark){{body{{background:#161616;color:#eee}}}}
+.wrap{{display:flex;gap:24px;align-items:flex-start;padding:20px;min-height:100vh}}
+.stage{{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}}
+.bar{{width:100%;max-width:760px;display:flex;gap:10px;align-items:center}}
+h1{{font-size:15px;margin:0;font-weight:600;white-space:nowrap}}
+input[type=search]{{flex:1;min-width:140px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}}
+#count{{font-size:12px;opacity:.6;white-space:nowrap}}
+#wheel{{width:100%;max-width:760px;height:auto;filter:drop-shadow(0 6px 18px #0002)}}
+.tile{{cursor:pointer;transition:opacity .12s}}
+.tile:hover{{stroke:#fff;stroke-width:1.2}}
+.tile.sel{{stroke:#111;stroke-width:2.4}}
+@media (prefers-color-scheme:dark){{.tile:hover{{stroke:#eee}}.tile.sel{{stroke:#fff}}}}
+.tile.dim{{opacity:.1;pointer-events:none}}
+aside{{flex:0 0 300px;position:sticky;top:20px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 10px #0001}}
+@media (prefers-color-scheme:dark){{aside{{background:#222}}}}
+.chip{{height:150px;border-radius:12px;border:1px solid #0002;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px}}
+.chip span{{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.85}}
+.name{{font-size:22px;font-weight:700;margin:14px 0 2px}}
+.sub{{font-size:13px;opacity:.7;min-height:1.5em}}
+.rows{{margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:13px}}
+.row{{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #8883;padding-top:8px}}
+.row b{{font-weight:500;opacity:.6}}
+.row span{{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}}
+.hint{{opacity:.55;font-size:13px}}
+@media (max-width:900px){{.wrap{{flex-direction:column}}aside{{flex:1 1 auto;width:100%;position:static}}}}
+</style></head><body>
+<div class="wrap">
+  <div class="stage">
+    <div class="bar">
+      <h1>Wa-iro Color Wheel</h1>
+      <input id="q" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search">
+      <span id="count"></span>
+    </div>
+    <svg id="wheel" viewBox="0 0 800 800" role="img" aria-label="Color wheel">
+      {''.join(paths)}
+    </svg>
+  </div>
+  <aside>
+    <div class="chip" id="chip" style="background:#ddd"><span></span></div>
+    <div class="name" id="name">Pick a color</div>
+    <div class="sub" id="sub">Click a tile to see its details</div>
+    <div class="rows" id="rows" hidden>
+      <div class="row"><b>HEX</b><span id="hex">—</span></div>
+      <div class="row"><b>RGB</b><span id="rgb">—</span></div>
+      <div class="row"><b>HSL</b><span id="hsl">—</span></div>
+    </div>
+  </aside>
+</div>
+<script>
+const DATA={json.dumps(payload, ensure_ascii=False)};
+const wheel=document.getElementById('wheel'), q=document.getElementById('q'), count=document.getElementById('count');
+const chip=document.getElementById('chip'), chipText=chip.querySelector('span');
+const elName=document.getElementById('name'), elSub=document.getElementById('sub'), rows=document.getElementById('rows');
+const elHex=document.getElementById('hex'), elRgb=document.getElementById('rgb'), elHsl=document.getElementById('hsl');
+const tiles=[...wheel.querySelectorAll('.tile')];
+let sel=null;
+const lum=({{rgb:[r,g,b]}})=>(0.2126*r+0.7152*g+0.0722*b)/255;
+function show(i){{
+  const d=DATA[i];
+  if(sel) sel.classList.remove('sel');
+  sel=tiles[i]; sel.classList.add('sel');
+  chip.style.background=d.h; chipText.textContent=d.h;
+  chipText.style.color=lum(d)<0.55?'#fff':'#111';
+  elName.textContent=d.n;
+  elSub.textContent=[d.k,d.rm].filter(Boolean).join(' / ');
+  const [r,g,b]=d.rgb;
+  elHex.textContent=d.h.toUpperCase();
+  elRgb.textContent=r+', '+g+', '+b;
+  const mx=Math.max(r,g,b)/255, mn=Math.min(r,g,b)/255, l=(mx+mn)/2;
+  let h=0,s=0;
+  if(mx!==mn){{
+    const dl=mx-mn;
+    s=l>0.5?dl/(2-mx-mn):dl/(mx+mn);
+    h=mx===r/255?(g/255-b/255)/dl+(g<b?6:0):mx===g/255?(b/255-r/255)/dl+2:(r/255-g/255)/dl+4;
+    h*=60;
+  }}
+  elHsl.textContent='H '+Math.round(h)+'° / S '+Math.round(s*100)+'% / L '+Math.round(l*100)+'%';
+  rows.hidden=false;
+}}
+const byIndex=new Map(tiles.map(t=>[+t.dataset.i,t]));
+wheel.addEventListener('click',e=>{{
+  const t=e.target.closest('.tile'); if(!t) return; show(+t.dataset.i);
+}});
+q.addEventListener('input',()=>{{
+  const s=q.value.trim().toLowerCase(); let n=0;
+  for(const t of tiles){{
+    const d=DATA[+t.dataset.i];
+    const hay=(d.n+' '+d.k+' '+d.rm+' '+d.h).toLowerCase();
+    const ok=!s||hay.includes(s);
+    t.classList.toggle('dim',!ok); if(ok) n++;
+  }}
+  count.textContent=n+' / '+tiles.length+' colors';
+}});
+count.textContent=tiles.length+' / '+tiles.length+' colors';
+</script></body></html>'''
+open('index.html', 'w', encoding='utf-8').write(doc)
+print('ok')
