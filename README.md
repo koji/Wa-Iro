@@ -1,7 +1,6 @@
 # Wa-Iro Color Wheel
 
-A color wheel of 630 traditional Japanese colors (和色), collected from
-[wa-iro.com](https://wa-iro.com/) and [iro-code.com](https://iro-code.com/).
+A color wheel of 630 traditional Japanese colors (和色).
 Colors that share a HEX code are kept once.
 
 ## Files
