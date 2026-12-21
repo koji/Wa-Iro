@@ -1,4 +1,4 @@
-# Wa-Iro Color Wheel
+# 和色(Wa-Iro)
 
 A color wheel of 630 traditional Japanese colors (和色).
 Colors that share a HEX code are kept once.
