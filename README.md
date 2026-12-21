@@ -14,7 +14,7 @@ Colors that share a HEX code are kept once.
   630 colors), a palette size (3, 4 or 5) and a harmony type (Auto, Analogous,
   Contrast, Split, Triad, Tones) to build a palette. Click a swatch to copy its
   HEX, or copy all HEX codes at once.
-- `wairo-colors.csv` — color data (`kana,romaji,name,hex,source,url`).
+- `wairo-colors.csv` — color data (`kana,romaji,name,hex`).
 - `wairo-colors.md` — color data as a Markdown table.
 - `build_wheel.py` — builds `index.html` from `wairo-colors.csv`.
 - `build_palette.py` — builds `palette.html` from `wairo-colors.csv`.
