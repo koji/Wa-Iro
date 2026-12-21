@@ -1,7 +1,9 @@
 # 和色(Wa-Iro)
 
-A color wheel of 630 traditional Japanese colors (和色).
-Colors that share a HEX code are kept once.
+630 traditional Japanese colors (和色), with ways to browse and use them:
+an interactive color wheel (`index.html`), a swatch list (`list.html`), a palette
+maker for 3, 4 and 5 color combinations (`palette.html`), and every color as a
+CSS variable (`color.css`). Colors that share a HEX code are kept once.
 
 ## Files
 
