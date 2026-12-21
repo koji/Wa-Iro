@@ -2,48 +2,58 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wa-iro Palette Maker</title>
 <style>
-:root{color-scheme:light dark}
+:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--bg:#f6f6f6;--panel:#fff;--ink:#111;--line:#8886}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--panel:#222;--ink:#eee}}
 *{box-sizing:border-box}
-body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:#f6f6f6;color:#111}
-@media (prefers-color-scheme:dark){body{background:#161616;color:#eee}}
-header{position:sticky;top:0;z-index:6;display:flex;gap:12px;align-items:center;padding:14px 20px;background:inherit;border-bottom:1px solid #8884;flex-wrap:wrap}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:9;display:flex;gap:12px;align-items:center;padding:14px 20px;background:var(--bg);border-bottom:1px solid #8884;flex-wrap:wrap}
 h1{font-size:16px;margin:0;font-weight:600}
 nav{margin-left:auto;display:flex;gap:8px}
-nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #8886;border-radius:999px}
+nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
+nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 main{max-width:1120px;margin:0 auto;padding:20px;display:flex;flex-direction:column;gap:18px}
-.panel{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 10px #0001;display:flex;flex-direction:column;gap:14px}
-@media (prefers-color-scheme:dark){.panel{background:#222}}
+.panel{background:var(--panel);border-radius:16px;padding:16px;box-shadow:0 2px 10px #0001;display:flex;flex-direction:column;gap:14px}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .label{font-size:12px;opacity:.6;min-width:52px}
-.btn{padding:8px 14px;border:1px solid #8886;border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer;font-family:inherit}
-.btn:hover{border-color:#888c}
+.btn{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer;font-family:inherit;transition:transform 140ms var(--ease-out),background-color 140ms var(--ease-out),border-color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.btn:hover{border-color:#888c}}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 .btn[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
 @media (prefers-color-scheme:dark){.btn[aria-pressed=true]{background:#eee;color:#111;border-color:#eee}}
 .btn.primary{background:#111;color:#fff;border-color:#111}
 @media (prefers-color-scheme:dark){.btn.primary{background:#eee;color:#111;border-color:#eee}}
+.baseWrap{position:relative}
 #baseBtn{display:flex;align-items:center;gap:10px;padding:5px 14px 5px 5px}
 #baseBtn i{width:34px;height:34px;border-radius:999px;display:block;border:1px solid #0002}
 #baseBtn b{font-weight:600}
 #baseBtn small{opacity:.6;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-#picker[hidden]{display:none}
-#pkq{flex:1;min-width:160px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}
+#picker{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:8;background:var(--panel);border:1px solid #8883;border-radius:16px;box-shadow:0 12px 32px #0003;padding:14px;transform-origin:top left;opacity:0;visibility:hidden;pointer-events:none;transform:scale(.97) translateY(-4px);transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out),visibility 0s linear 140ms}
+#picker.open{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),visibility 0s}
+#pkq{flex:1;min-width:160px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
 #pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(26px,1fr));gap:4px;max-height:260px;overflow:auto;margin-top:10px}
 #pk button{aspect-ratio:1;border:0;border-radius:6px;cursor:pointer;padding:0}
-#pk button:hover{outline:2px solid #111;outline-offset:-2px}
-@media (prefers-color-scheme:dark){#pk button:hover{outline-color:#eee}}
+@media (hover:hover) and (pointer:fine){#pk button:hover{outline:2px solid #111;outline-offset:-2px}}
+@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){#pk button:hover{outline-color:#eee}}
+#pk button:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 #palette{display:flex;gap:12px;flex-wrap:wrap}
-.card{flex:1 1 170px;min-width:150px;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 10px #0001;cursor:copy}
-@media (prefers-color-scheme:dark){.card{background:#222}}
+.card{flex:1 1 170px;min-width:150px;border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:0 2px 10px #0001;cursor:copy;animation:cardIn 200ms var(--ease-out) backwards;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #0002}}
+.card:active{transform:scale(.985)}
+.card:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+@keyframes cardIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .card .block{height:220px;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;border:1px solid #0002;border-radius:16px 16px 0 0}
-.card .block span{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.9}
+.card .block span{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
 .card .info{padding:10px 12px 12px}
 .card .info b{display:block;font-size:17px;font-weight:700}
 .card .info small{display:block;font-size:12px;opacity:.65;min-height:1.4em}
-.card.copied{outline:2px solid #0a84ff;outline-offset:-2px}
+.card.copied{box-shadow:0 0 0 2px #0a84ff,0 4px 14px #0002}
 #msg{font-size:12px;opacity:.6}
-#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:12}
+#toast.on{opacity:1;transform:translate(-50%,0);transition-duration:200ms}
 @media (prefers-color-scheme:dark){#toast{background:#eee;color:#111}}
-#toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.card{animation:none}.btn,.card{transition:opacity 120ms ease}}
 </style></head><body>
 <header>
   <h1>Wa-iro Palette Maker</h1>
@@ -51,15 +61,17 @@ main{max-width:1120px;margin:0 auto;padding:20px;display:flex;flex-direction:col
 </header>
 <main>
   <section class="panel">
-    <div class="row">
-      <span class="label">Base</span>
-      <button id="baseBtn" class="btn" title="Pick a base color"><i></i><b></b><small></small></button>
-      <button id="randBtn" class="btn">Random base</button>
-      <button id="pickBtn" class="btn">Pick from 630 colors</button>
-    </div>
-    <div id="picker" hidden>
-      <div class="row"><input id="pkq" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search base color"></div>
-      <div id="pk"></div>
+    <div class="baseWrap">
+      <div class="row">
+        <span class="label">Base</span>
+        <button id="baseBtn" class="btn" title="Pick a base color" aria-expanded="false" aria-controls="picker"><i></i><b></b><small></small></button>
+        <button id="randBtn" class="btn">Random base</button>
+        <button id="pickBtn" class="btn" aria-expanded="false" aria-controls="picker">Pick from 630 colors</button>
+      </div>
+      <div id="picker">
+        <div class="row"><input id="pkq" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search base color"></div>
+        <div id="pk"></div>
+      </div>
     </div>
     <div class="row">
       <span class="label">Colors</span>
@@ -88,13 +100,12 @@ const RAW=[["赤", "あか", "aka", "#e6002f", [230, 0, 47], 347.7, 0.451, 1.0],
 const C=RAW.map(a=>({n:a[0],k:a[1],rm:a[2],h:a[3],rgb:a[4],hue:a[5],L:a[6],S:a[7]}));
 const NAMES={auto:'Auto',analogous:'Analogous',contrast:'Contrast',split:'Split',triad:'Triad',tone:'Tones'};
 const AUTO=['analogous','contrast','split','triad','tone'];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const $=id=>document.getElementById(id);
 const elPal=$('palette'), elMsg=$('msg'), baseBtn=$('baseBtn'), picker=$('picker'), pk=$('pk'), pkq=$('pkq'), toast=$('toast');
 let base=null, size=3, type='auto', pal=[];
 
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-const lum=rgb=>(0.2126*rgb[0]+0.7152*rgb[1]+0.0722*rgb[2])/255;
-const fg=rgb=>lum(rgb)<0.55?'#fff':'#111';
 const hd=(a,b)=>{let d=Math.abs(a-b)%360;return d>180?360-d:d};
 const rd=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
 const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -162,17 +173,27 @@ function generate(){
   pal=chosen;render(kind);
 }
 
+function copyHex(c,card){
+  navigator.clipboard?.writeText(c.h).then(()=>{
+    card.classList.add('copied');setTimeout(()=>card.classList.remove('copied'),600);
+    say('Copied '+c.h);
+  }).catch(()=>{});
+}
+
 function render(kind){
   elMsg.textContent=NAMES[kind]+' · '+size+' colors';
   elPal.innerHTML='';
-  pal.forEach(c=>{
+  pal.forEach((c,i)=>{
     const card=document.createElement('article');
     card.className='card';
     card.tabIndex=0;
+    card.setAttribute('role','button');
     card.title='Copy '+c.h;
+    card.setAttribute('aria-label','Copy '+c.n+' '+c.h);
+    if(!reduce.matches) card.style.animationDelay=(i*45)+'ms';
     const block=document.createElement('div');
     block.className='block';
-    block.style.background=c.h; block.style.color=fg(c.rgb);
+    block.style.background=c.h;
     const hx=document.createElement('span'); hx.textContent=c.h.toUpperCase();
     block.appendChild(hx);
     const info=document.createElement('div');
@@ -181,14 +202,8 @@ function render(kind){
     const sub=document.createElement('small'); sub.textContent=c.rm||c.k||'';
     info.append(nm,sub);
     card.append(block,info);
-    const copy=()=>{
-      navigator.clipboard?.writeText(c.h).then(()=>{
-        card.classList.add('copied');setTimeout(()=>card.classList.remove('copied'),600);
-        say('Copied '+c.h);
-      }).catch(()=>{});
-    };
-    card.addEventListener('click',copy);
-    card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();copy();}});
+    card.addEventListener('click',()=>copyHex(c,card));
+    card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();copyHex(c,card);}});
     elPal.appendChild(card);
   });
 }
@@ -205,14 +220,22 @@ function randomBase(){
   return chrom[Math.floor(Math.random()*chrom.length)];
 }
 
+function setPicker(open){
+  picker.classList.toggle('open',open);
+  baseBtn.setAttribute('aria-expanded',open);
+  $('pickBtn').setAttribute('aria-expanded',open);
+  if(open) pkq.focus();
+}
+
 /* 630色ピッカー */
 C.forEach(c=>{
   const b=document.createElement('button');
   b.type='button';
   b.style.background=c.h;
   b.title=c.n+' '+c.h;
+  b.setAttribute('aria-label',c.n+' '+c.h);
   b.dataset.q=(c.n+' '+(c.k||'')+' '+(c.rm||'')+' '+c.h).toLowerCase();
-  b.addEventListener('click',()=>{setBase(c);picker.hidden=true;generate();});
+  b.addEventListener('click',()=>{setBase(c);setPicker(false);generate();});
   pk.appendChild(b);
 });
 pkq.addEventListener('input',()=>{
@@ -220,8 +243,12 @@ pkq.addEventListener('input',()=>{
   for(const b of pk.children) b.hidden=!!s&&!b.dataset.q.includes(s);
 });
 
-baseBtn.addEventListener('click',()=>{picker.hidden=!picker.hidden;if(!picker.hidden)pkq.focus();});
-$('pickBtn').addEventListener('click',()=>{picker.hidden=!picker.hidden;if(!picker.hidden){picker.scrollIntoView({block:'nearest'});pkq.focus();}});
+baseBtn.addEventListener('click',()=>setPicker(!picker.classList.contains('open')));
+$('pickBtn').addEventListener('click',()=>setPicker(!picker.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&picker.classList.contains('open')){setPicker(false);baseBtn.focus();}});
+document.addEventListener('pointerdown',e=>{
+  if(picker.classList.contains('open')&&!e.target.closest('.baseWrap')) setPicker(false);
+});
 $('randBtn').addEventListener('click',()=>{setBase(randomBase());generate();});
 $('genBtn').addEventListener('click',generate);
 $('copyAll').addEventListener('click',()=>{

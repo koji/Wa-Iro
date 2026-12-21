@@ -80,58 +80,70 @@ for idx, cell in enumerate(cells):
     a2 = center + step / 2 - GAP_A
     r0 = ring['r0'] + 0.5
     r1 = ring['r1'] - 0.5
-    paths.append(f'<path class="tile" data-i="{idx}" d="{path(r0, r1, a1, a2)}" fill="{c["h"]}"/>')
+    paths.append(f'<path class="tile" data-i="{idx}" tabindex="-1" role="button" '
+                 f'aria-label="{c["n"]} {c["h"]}" d="{path(r0, r1, a1, a2)}" fill="{c["h"]}"/>')
 
-payload = [dict(n=c['c']['n'], k=c['c']['k'], rm=c['c']['rm'], h=c['c']['h'], rgb=c['c']['rgb']) for c in cells]
-doc = f'''<!DOCTYPE html>
+payload = [dict(n=c['c']['n'], k=c['c']['k'], rm=c['c']['rm'], h=c['c']['h'], rgb=c['c']['rgb'])
+            for c in cells]
+
+TEMPLATE = r'''<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wa-iro Color Wheel</title>
 <style>
-:root{{color-scheme:light dark}}
-*{{box-sizing:border-box}}
-body{{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:#f6f6f6;color:#111;min-height:100vh}}
-@media (prefers-color-scheme:dark){{body{{background:#161616;color:#eee}}}}
-.wrap{{display:flex;gap:24px;align-items:flex-start;padding:20px;min-height:100vh}}
-.stage{{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}}
-.bar{{width:100%;max-width:760px;display:flex;gap:10px;align-items:center}}
-h1{{font-size:15px;margin:0;font-weight:600;white-space:nowrap}}
-input[type=search]{{flex:1;min-width:140px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}}
-#count{{font-size:12px;opacity:.6;white-space:nowrap}}
-nav{{display:flex;gap:8px}}
-nav a{{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #8886;border-radius:999px}}
-#wheel{{width:100%;max-width:760px;height:auto;filter:drop-shadow(0 6px 18px #0002)}}
-.tile{{cursor:pointer;transition:opacity .12s}}
-.tile:hover{{stroke:#fff;stroke-width:1.2}}
-.tile.sel{{stroke:#111;stroke-width:2.4}}
-@media (prefers-color-scheme:dark){{.tile:hover{{stroke:#eee}}.tile.sel{{stroke:#fff}}}}
-.tile.dim{{opacity:.1;pointer-events:none}}
-aside{{flex:0 0 300px;position:sticky;top:20px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 10px #0001}}
-@media (prefers-color-scheme:dark){{aside{{background:#222}}}}
-.chip{{height:150px;border-radius:12px;border:1px solid #0002;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px}}
-.chip span{{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.85}}
-.name{{font-size:22px;font-weight:700;margin:14px 0 2px}}
-.sub{{font-size:13px;opacity:.7;min-height:1.5em}}
-.rows{{margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:13px}}
-.row{{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #8883;padding-top:8px}}
-.row b{{font-weight:500;opacity:.6}}
-.row span{{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}}
-.hint{{opacity:.55;font-size:13px}}
-@media (max-width:900px){{.wrap{{flex-direction:column}}aside{{flex:1 1 auto;width:100%;position:static}}}}
+:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--bg:#f6f6f6;--panel:#fff;--ink:#111;--line:#8886}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--panel:#222;--ink:#eee;--line:#8886}}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+header{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid #8884}
+.bar{max-width:1120px;margin:0 auto;display:flex;gap:10px;align-items:center;padding:14px 20px;flex-wrap:wrap}
+h1{font-size:15px;margin:0;font-weight:600;white-space:nowrap}
+input[type=search]{flex:1;min-width:140px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
+#count{font-size:12px;opacity:.65;white-space:nowrap}
+nav{display:flex;gap:8px;margin-left:auto}
+nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
+nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+.wrap{display:flex;gap:24px;align-items:flex-start;padding:20px;max-width:1120px;margin:0 auto}
+.stage{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+#wheel{width:100%;max-width:min(100%,700px);height:auto;filter:drop-shadow(0 6px 18px #0002)}
+.tile{cursor:pointer;transition:opacity 120ms var(--ease-out),stroke 120ms var(--ease-out)}
+.tile:focus{outline:none}
+@media (hover:hover) and (pointer:fine){.tile:hover{stroke:rgba(0,0,0,.6);stroke-width:1.4}}
+@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){.tile:hover{stroke:rgba(255,255,255,.8)}}
+.tile.sel{stroke:var(--ink);stroke-width:2.2}
+.tile:focus-visible{stroke:#0a84ff;stroke-width:2.4}
+.tile.dim{opacity:.1;pointer-events:none}
+aside{flex:0 0 300px;position:sticky;top:84px;background:var(--panel);border-radius:16px;padding:16px;box-shadow:0 2px 10px #0001}
+.chip{height:150px;border-radius:12px;border:1px solid #0002;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;transition:background-color 180ms var(--ease-out)}
+.hx{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
+.name{font-size:22px;font-weight:700;margin:14px 0 2px}
+.sub{font-size:13px;opacity:.7;min-height:1.5em}
+.rows{margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:13px}
+.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #8883;padding-top:8px}
+.row b{font-weight:500;opacity:.6}
+.row span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:9}
+#toast.on{opacity:1;transform:translate(-50%,0);transition-duration:200ms}
+@media (prefers-color-scheme:dark){#toast{background:#eee;color:#111}}
+@media (prefers-reduced-motion:reduce){.tile,.chip{transition:opacity 120ms ease}}
+@media (max-width:900px){.wrap{flex-direction:column;padding:14px}aside{flex:1 1 auto;width:100%;position:static}}
 </style></head><body>
+<header>
+  <div class="bar">
+    <h1>Wa-iro Color Wheel</h1>
+    <input id="q" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search">
+    <span id="count"></span>
+    <nav><a href="list.html">List</a><a href="palette.html">Palette</a></nav>
+  </div>
+</header>
 <div class="wrap">
   <div class="stage">
-    <div class="bar">
-      <h1>Wa-iro Color Wheel</h1>
-      <input id="q" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search">
-      <span id="count"></span>
-      <nav><a href="list.html">List</a><a href="palette.html">Palette</a></nav>
-    </div>
-    <svg id="wheel" viewBox="0 0 800 800" role="img" aria-label="Color wheel">
-      {''.join(paths)}
+    <svg id="wheel" viewBox="0 0 800 800" role="group" aria-label="Color wheel — use arrow keys to move, Enter to copy HEX">
+      __PATHS__
     </svg>
   </div>
   <aside>
-    <div class="chip" id="chip" style="background:#ddd"><span></span></div>
+    <div class="chip" id="chip" style="background:#ddd"><span class="hx" id="chipHex"></span></div>
     <div class="name" id="name">Pick a color</div>
     <div class="sub" id="sub">Click a tile to see its details</div>
     <div class="rows" id="rows" hidden>
@@ -141,52 +153,96 @@ aside{{flex:0 0 300px;position:sticky;top:20px;background:#fff;border-radius:16p
     </div>
   </aside>
 </div>
+<div id="toast"></div>
 <script>
-const DATA={json.dumps(payload, ensure_ascii=False)};
+const DATA=__DATA__;
+const EASE='cubic-bezier(.23,1,.32,1)';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const wheel=document.getElementById('wheel'), q=document.getElementById('q'), count=document.getElementById('count');
-const chip=document.getElementById('chip'), chipText=chip.querySelector('span');
+const chip=document.getElementById('chip'), chipHex=document.getElementById('chipHex');
 const elName=document.getElementById('name'), elSub=document.getElementById('sub'), rows=document.getElementById('rows');
 const elHex=document.getElementById('hex'), elRgb=document.getElementById('rgb'), elHsl=document.getElementById('hsl');
+const toast=document.getElementById('toast');
 const tiles=[...wheel.querySelectorAll('.tile')];
-let sel=null;
-const lum=({{rgb:[r,g,b]}})=>(0.2126*r+0.7152*g+0.0722*b)/255;
-function show(i){{
+let sel=-1;
+
+function say(t){
+  toast.textContent=t; toast.classList.add('on');
+  clearTimeout(say.t); say.t=setTimeout(()=>toast.classList.remove('on'),1300);
+}
+
+function hslOf([r,g,b]){
+  const mx=Math.max(r,g,b)/255, mn=Math.min(r,g,b)/255, l=(mx+mn)/2;
+  let h=0,s=0;
+  if(mx!==mn){
+    const dl=mx-mn;
+    s=l>0.5?dl/(2-mx-mn):dl/(mx+mn);
+    h=mx===r/255?(g/255-b/255)/dl+(g<b?6:0):mx===g/255?(b/255-r/255)/dl+2:(r/255-g/255)/dl+4;
+    h*=60;
+  }
+  return [h,s,l];
+}
+
+function show(i,focus){
   const d=DATA[i];
-  if(sel) sel.classList.remove('sel');
-  sel=tiles[i]; sel.classList.add('sel');
-  chip.style.background=d.h; chipText.textContent=d.h;
-  chipText.style.color=lum(d)<0.55?'#fff':'#111';
+  if(sel>=0) tiles[sel].classList.remove('sel');
+  sel=i;
+  tiles.forEach((t,j)=>{
+    t.classList.toggle('sel',j===i);
+    t.tabIndex=j===i?0:-1;
+  });
+  chip.style.background=d.h; chipHex.textContent=d.h.toUpperCase();
   elName.textContent=d.n;
   elSub.textContent=[d.k,d.rm].filter(Boolean).join(' / ');
   const [r,g,b]=d.rgb;
   elHex.textContent=d.h.toUpperCase();
   elRgb.textContent=r+', '+g+', '+b;
-  const mx=Math.max(r,g,b)/255, mn=Math.min(r,g,b)/255, l=(mx+mn)/2;
-  let h=0,s=0;
-  if(mx!==mn){{
-    const dl=mx-mn;
-    s=l>0.5?dl/(2-mx-mn):dl/(mx+mn);
-    h=mx===r/255?(g/255-b/255)/dl+(g<b?6:0):mx===g/255?(b/255-r/255)/dl+2:(r/255-g/255)/dl+4;
-    h*=60;
-  }}
+  const [h,s,l]=hslOf(d.rgb);
   elHsl.textContent='H '+Math.round(h)+'° / S '+Math.round(s*100)+'% / L '+Math.round(l*100)+'%';
   rows.hidden=false;
-}}
-const byIndex=new Map(tiles.map(t=>[+t.dataset.i,t]));
-wheel.addEventListener('click',e=>{{
+  if(!reduce.matches){
+    chip.animate([{transform:'scale(.98)',opacity:.7},{transform:'scale(1)',opacity:1}],
+                 {duration:180,easing:EASE});
+  }
+  if(focus) tiles[i].focus();
+}
+
+function copyHex(){
+  if(sel<0) return;
+  const d=DATA[sel];
+  navigator.clipboard?.writeText(d.h).then(()=>say('Copied '+d.h)).catch(()=>{});
+}
+
+wheel.addEventListener('click',e=>{
   const t=e.target.closest('.tile'); if(!t) return; show(+t.dataset.i);
-}});
-q.addEventListener('input',()=>{{
+});
+wheel.addEventListener('focusin',e=>{
+  const t=e.target.closest('.tile'); if(t && +t.dataset.i!==sel) show(+t.dataset.i);
+});
+wheel.addEventListener('keydown',e=>{
+  if(sel<0) return;
+  const k=e.key;
+  if(k==='ArrowRight'||k==='ArrowDown'){e.preventDefault();show((sel+1)%tiles.length,true);}
+  else if(k==='ArrowLeft'||k==='ArrowUp'){e.preventDefault();show((sel-1+tiles.length)%tiles.length,true);}
+  else if(k==='Home'){e.preventDefault();show(0,true);}
+  else if(k==='End'){e.preventDefault();show(tiles.length-1,true);}
+  else if(k==='Enter'||k===' '){e.preventDefault();copyHex();}
+});
+chip.addEventListener('click',copyHex);
+q.addEventListener('input',()=>{
   const s=q.value.trim().toLowerCase(); let n=0;
-  for(const t of tiles){{
+  for(const t of tiles){
     const d=DATA[+t.dataset.i];
     const hay=(d.n+' '+d.k+' '+d.rm+' '+d.h).toLowerCase();
     const ok=!s||hay.includes(s);
     t.classList.toggle('dim',!ok); if(ok) n++;
-  }}
+  }
   count.textContent=n+' / '+tiles.length+' colors';
-}});
+});
 count.textContent=tiles.length+' / '+tiles.length+' colors';
-</script></body></html>'''
+if(tiles.length) tiles[0].tabIndex=0;
+</script></body></html>
+'''
+doc = TEMPLATE.replace('__PATHS__', '\n      '.join(paths)).replace('__DATA__', json.dumps(payload, ensure_ascii=False))
 open('index.html', 'w', encoding='utf-8').write(doc)
 print('ok')

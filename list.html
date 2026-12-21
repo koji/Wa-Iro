@@ -1,33 +1,38 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>和色 一覧（色見本）</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wa-iro Color List</title>
 <style>
-:root{color-scheme:light dark}
+:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--bg:#f4f4f4;--panel:#fff;--ink:#111;--line:#8886}
+@media (prefers-color-scheme:dark){:root{--bg:#181818;--panel:#222;--ink:#eee}}
 *{box-sizing:border-box}
-body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:#f4f4f4;color:#111}
-@media (prefers-color-scheme:dark){body{background:#181818;color:#eee}}
-header{position:sticky;top:0;z-index:5;padding:12px 16px;background:inherit;border-bottom:1px solid #8884;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;padding:12px 16px;background:var(--bg);border-bottom:1px solid #8884;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 h1{font-size:16px;margin:0 10px 0 0}
-input[type=search]{flex:1;min-width:200px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}
-button{padding:7px 12px;border:1px solid #8886;border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer}
-button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
-@media (prefers-color-scheme:dark){button[aria-pressed=true]{background:#eee;color:#111;border-color:#eee}}
-#count{font-size:12px;opacity:.65;margin-left:auto;white-space:nowrap}
-nav{display:flex;gap:8px}
-nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #8886;border-radius:999px}
+input[type=search]{flex:1;min-width:200px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
+#count{font-size:12px;opacity:.65;white-space:nowrap}
+nav{display:flex;gap:8px;margin-left:auto}
+nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
+nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:12px;padding:16px}
-.c{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 1px 3px #0002;cursor:copy}
-@media (prefers-color-scheme:dark){.c{background:#222}}
+.c{border-radius:12px;overflow:hidden;background:var(--panel);box-shadow:0 1px 3px #0002;cursor:copy;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.c:hover{transform:translateY(-2px);box-shadow:0 6px 18px #0002}}
+.c:active{transform:scale(.985)}
+.c:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 .sw{height:108px;display:flex;align-items:flex-end;justify-content:flex-end;padding:6px 8px;border:1px solid #0002}
-.hx{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.9}
+.hx{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
 .meta{padding:8px 10px 10px;display:flex;flex-direction:column;gap:1px}
 .meta b{font-size:14px;font-weight:600}
 .k{font-size:11px;opacity:.7}
-.c.copied{outline:2px solid #0a84ff;outline-offset:-2px}
+.c.copied{box-shadow:0 0 0 2px #0a84ff,0 4px 14px #0002}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:9}
+#toast.on{opacity:1;transform:translate(-50%,0);transition-duration:200ms}
+@media (prefers-color-scheme:dark){#toast{background:#eee;color:#111}}
+@media (prefers-reduced-motion:reduce){.c{transition:opacity 120ms ease}}
 </style></head><body>
 <header>
-  <h1>和色 一覧 <small style="font-weight:400;opacity:.6">630色</small></h1>
-  <input id="q" type="search" placeholder="色名・読み・ローマ字・HEXで絞り込み" aria-label="絞り込み">
+  <h1>Wa-iro Color List <small style="font-weight:400;opacity:.6">630 colors</small></h1>
+  <input id="q" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search">
   <span id="count"></span>
   <nav><a href="index.html">Wheel</a><a href="palette.html">Palette</a></nav>
 </header>
@@ -2553,23 +2558,35 @@ nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #888
   <div class="meta"><b>黒</b><span class="k">kuro</span></div>
 </article>
 </main>
+<div id="toast"></div>
 <script>
-const grid=document.getElementById('grid'),q=document.getElementById('q'),count=document.getElementById('count');
+const grid=document.getElementById('grid'),q=document.getElementById('q'),count=document.getElementById('count'),toast=document.getElementById('toast');
 const cards=[...grid.children];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('on'),1300);}
+function copy(c){
+  navigator.clipboard?.writeText(c.dataset.hex).then(()=>{
+    c.classList.add('copied');setTimeout(()=>c.classList.remove('copied'),600);
+    say('Copied '+c.dataset.hex);
+  }).catch(()=>{});
+}
+cards.forEach(c=>{
+  const name=c.querySelector('.meta b')?.textContent||'';
+  c.tabIndex=0; c.setAttribute('role','button');
+  c.setAttribute('aria-label','Copy '+name+' '+c.dataset.hex);
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();copy(c);}});
+});
 function apply(){
   const t=q.value.trim().toLowerCase();let n=0;
   for(const c of cards){
     const ok=!t||c.dataset.q.includes(t);
     c.hidden=!ok;if(ok)n++;
   }
-  count.textContent=n+' / '+cards.length+' 色';
+  count.textContent=n+' / '+cards.length+' colors';
 }
 q.addEventListener('input',apply);
 grid.addEventListener('click',e=>{
-  const c=e.target.closest('.c');if(!c)return;
-  navigator.clipboard?.writeText(c.dataset.hex).then(()=>{
-    c.classList.add('copied');setTimeout(()=>c.classList.remove('copied'),600);
-  }).catch(()=>{});
+  const c=e.target.closest('.c');if(!c)return;copy(c);
 });
 apply();
 </script></body></html>
