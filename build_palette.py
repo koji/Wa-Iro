@@ -45,7 +45,7 @@ main{max-width:1120px;margin:0 auto;padding:28px 24px;display:flex;flex-directio
 #pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(26px,1fr));gap:4px;max-height:260px;overflow:auto;margin-top:10px}
 #pk button{aspect-ratio:1;border:0;border-radius:6px;cursor:pointer;padding:0}
 @media (hover:hover) and (pointer:fine){#pk button:hover{outline:2px solid var(--ink);outline-offset:-2px}}
-@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){#pk button:hover{outline-color:var(--washi)}}
+@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){#pk button:hover{outline-color:var(--ink)}}
 #pk button:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
 #palette{display:flex;gap:16px;flex-wrap:wrap}
 .card{flex:1 1 180px;min-width:160px;border-radius:10px;overflow:hidden;background:var(--panel);box-shadow:0 1px 4px var(--shadow);cursor:copy;animation:cardIn 200ms var(--ease-out) backwards;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
