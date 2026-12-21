@@ -13,6 +13,8 @@ button{padding:7px 12px;border:1px solid #8886;border-radius:999px;background:tr
 button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
 @media (prefers-color-scheme:dark){button[aria-pressed=true]{background:#eee;color:#111;border-color:#eee}}
 #count{font-size:12px;opacity:.65;margin-left:auto;white-space:nowrap}
+nav{display:flex;gap:8px}
+nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #8886;border-radius:999px}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:12px;padding:16px}
 .c{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 1px 3px #0002;cursor:copy}
 @media (prefers-color-scheme:dark){.c{background:#222}}
@@ -27,6 +29,7 @@ button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
   <h1>和色 一覧 <small style="font-weight:400;opacity:.6">630色</small></h1>
   <input id="q" type="search" placeholder="色名・読み・ローマ字・HEXで絞り込み" aria-label="絞り込み">
   <span id="count"></span>
+  <nav><a href="index.html">Wheel</a><a href="palette.html">Palette</a></nav>
 </header>
 <main id="grid">
 <article class="c" data-src="iro-code" data-hex="#8b0000" data-q="真紅  shinku #8b0000">

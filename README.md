@@ -10,9 +10,14 @@ Colors that share a HEX code are kept once.
   to see its name, reading, romaji, HEX, RGB and HSL; use the search box to
   filter.
 - `list.html` — the same 630 colors as a swatch grid.
+- `palette.html` — palette maker. Choose a base color (or pick one from the
+  630 colors), a palette size (3, 4 or 5) and a harmony type (Auto, Analogous,
+  Contrast, Split, Triad, Tones) to build a palette. Click a swatch to copy its
+  HEX, or copy all HEX codes at once.
 - `wairo-colors.csv` — color data (`kana,romaji,name,hex,source,url`).
 - `wairo-colors.md` — color data as a Markdown table.
 - `build_wheel.py` — builds `index.html` from `wairo-colors.csv`.
+- `build_palette.py` — builds `palette.html` from `wairo-colors.csv`.
 
 ## Notes
 
@@ -25,4 +30,5 @@ Colors that share a HEX code are kept once.
 
 ```sh
 python3 build_wheel.py
+python3 build_palette.py
 ```

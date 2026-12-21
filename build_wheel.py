@@ -97,6 +97,8 @@ body{{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background
 h1{{font-size:15px;margin:0;font-weight:600;white-space:nowrap}}
 input[type=search]{{flex:1;min-width:140px;padding:8px 10px;border:1px solid #8886;border-radius:8px;background:transparent;color:inherit;font-size:14px}}
 #count{{font-size:12px;opacity:.6;white-space:nowrap}}
+nav{{display:flex;gap:8px}}
+nav a{{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid #8886;border-radius:999px}}
 #wheel{{width:100%;max-width:760px;height:auto;filter:drop-shadow(0 6px 18px #0002)}}
 .tile{{cursor:pointer;transition:opacity .12s}}
 .tile:hover{{stroke:#fff;stroke-width:1.2}}
@@ -122,6 +124,7 @@ aside{{flex:0 0 300px;position:sticky;top:20px;background:#fff;border-radius:16p
       <h1>Wa-iro Color Wheel</h1>
       <input id="q" type="search" placeholder="Search by name, reading, romaji or HEX" aria-label="Search">
       <span id="count"></span>
+      <nav><a href="list.html">List</a><a href="palette.html">Palette</a></nav>
     </div>
     <svg id="wheel" viewBox="0 0 800 800" role="img" aria-label="Color wheel">
       {''.join(paths)}
