@@ -14,10 +14,14 @@ Colors that share a HEX code are kept once.
   630 colors), a palette size (3, 4 or 5) and a harmony type (Auto, Analogous,
   Contrast, Split, Triad, Tones) to build a palette. Click a swatch to copy its
   HEX, or copy all HEX codes at once.
+- `color.css` — all 630 colors as CSS custom properties (`--aka: #e6002f;`).
+  Names are the romaji readings; colors that share a reading get a numeric
+  suffix (`--aka`, `--aka-2`). Use them like `background: var(--sakura)`.
 - `wairo-colors.csv` — color data (`kana,romaji,name,hex`).
 - `wairo-colors.md` — color data as a Markdown table.
 - `build_wheel.py` — builds `index.html` from `wairo-colors.csv`.
 - `build_palette.py` — builds `palette.html` from `wairo-colors.csv`.
+- `build_css.py` — builds `color.css` from `wairo-colors.csv`.
 
 ## Notes
 
@@ -31,4 +35,5 @@ Colors that share a HEX code are kept once.
 ```sh
 python3 build_wheel.py
 python3 build_palette.py
+python3 build_css.py
 ```
