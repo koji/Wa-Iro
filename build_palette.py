@@ -14,60 +14,84 @@ TEMPLATE = r'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wa-iro Palette Maker</title>
 <style>
-:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--bg:#f6f6f6;--panel:#fff;--ink:#111;--line:#8886}
-@media (prefers-color-scheme:dark){:root{--bg:#161616;--panel:#222;--ink:#eee}}
+:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--washi:#fcfaf2;--panel:#fffbeb;--ink:#373737;--ink-2:#6f4d3e;--shu:#e94709;--ai:#1e50a2;--line:rgba(55,55,55,.15);--shadow:rgba(55,55,55,.10);--chip:#efe6d2}
+@media (prefers-color-scheme:dark){:root{--washi:#1c1c1c;--panel:#26231f;--ink:#fffbeb;--ink-2:#d9cbb8;--shu:#f08300;--ai:#89c3eb;--line:rgba(255,251,235,.15);--shadow:rgba(0,0,0,.45);--chip:#2c2823}}
 *{box-sizing:border-box}
-body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink)}
-header{position:sticky;top:0;z-index:9;display:flex;gap:12px;align-items:center;padding:14px 20px;background:var(--bg);border-bottom:1px solid #8884;flex-wrap:wrap}
-h1{font-size:16px;margin:0;font-weight:600}
-nav{margin-left:auto;display:flex;gap:8px}
-nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
-nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background-color:var(--washi);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");color:var(--ink);padding-left:72px}
+header{position:sticky;top:0;z-index:9;display:flex;gap:12px;align-items:center;padding:16px 24px;background:var(--washi);border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:600;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.06em}
+header nav{display:none}
 main{max-width:1120px;margin:0 auto;padding:28px 24px;display:flex;flex-direction:column;gap:24px}
-.panel{background:var(--panel);border-radius:16px;padding:24px;box-shadow:0 2px 10px #0001;display:flex;flex-direction:column;gap:20px}
+.panel{background:var(--panel);border-radius:12px;padding:24px;box-shadow:0 2px 12px var(--shadow);display:flex;flex-direction:column;gap:20px}
 .row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .grp{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.label{font-size:12px;opacity:.6;min-width:60px}
-.btn{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer;font-family:inherit;transition:transform 140ms var(--ease-out),background-color 140ms var(--ease-out),border-color 140ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){.btn:hover{border-color:#888c}}
+.label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);display:inline-flex;align-items:center;gap:8px;min-width:76px}
+.label::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--shu);flex:none}
+.btn{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:13px;cursor:pointer;font-family:inherit;transition:transform 140ms var(--ease-out),background-color 140ms var(--ease-out),border-color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.btn:hover{border-color:var(--ink-2)}}
 .btn:active{transform:scale(.97)}
-.btn:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
-.btn[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
-@media (prefers-color-scheme:dark){.btn[aria-pressed=true]{background:#eee;color:#111;border-color:#eee}}
-.btn.primary{background:#111;color:#fff;border-color:#111}
-@media (prefers-color-scheme:dark){.btn.primary{background:#eee;color:#111;border-color:#eee}}
+.btn:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--washi);border-color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--washi);border-color:var(--ink)}
 .baseWrap{position:relative}
 #baseBtn{display:flex;align-items:center;gap:10px;padding:5px 14px 5px 5px}
-#baseBtn i{width:34px;height:34px;border-radius:999px;display:block;border:1px solid #0002}
-#baseBtn b{font-weight:600}
-#baseBtn small{opacity:.6;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-#picker{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:8;background:var(--panel);border:1px solid #8883;border-radius:16px;box-shadow:0 12px 32px #0003;padding:14px;transform-origin:top left;opacity:0;visibility:hidden;pointer-events:none;transform:scale(.97) translateY(-4px);transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out),visibility 0s linear 140ms}
+#baseBtn i{width:34px;height:34px;border-radius:999px;display:block;border:1px solid var(--line)}
+#baseBtn b{font-weight:600;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+#baseBtn small{color:var(--ink-2);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+#picker{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:8;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px var(--shadow);padding:14px;transform-origin:top left;opacity:0;visibility:hidden;pointer-events:none;transform:scale(.97) translateY(-4px);transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out),visibility 0s linear 140ms}
 #picker.open{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:opacity 180ms var(--ease-out),transform 180ms var(--ease-out),visibility 0s}
 #pkq{flex:1;min-width:160px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
+#pkq:focus-visible{outline:2px solid var(--ai);outline-offset:1px}
 #pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(26px,1fr));gap:4px;max-height:260px;overflow:auto;margin-top:10px}
 #pk button{aspect-ratio:1;border:0;border-radius:6px;cursor:pointer;padding:0}
-@media (hover:hover) and (pointer:fine){#pk button:hover{outline:2px solid #111;outline-offset:-2px}}
-@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){#pk button:hover{outline-color:#eee}}
-#pk button:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+@media (hover:hover) and (pointer:fine){#pk button:hover{outline:2px solid var(--ink);outline-offset:-2px}}
+@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){#pk button:hover{outline-color:var(--ink)}}
+#pk button:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
 #palette{display:flex;gap:16px;flex-wrap:wrap}
-.card{flex:1 1 180px;min-width:160px;border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:0 2px 10px #0001;cursor:copy;animation:cardIn 200ms var(--ease-out) backwards;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #0002}}
+.card{flex:1 1 180px;min-width:160px;border-radius:10px;overflow:hidden;background:var(--panel);box-shadow:0 1px 4px var(--shadow);cursor:copy;animation:cardIn 200ms var(--ease-out) backwards;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px var(--shadow)}}
 .card:active{transform:scale(.985)}
-.card:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+.card:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
 @keyframes cardIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.card .block{height:240px;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;border:1px solid #0002;border-radius:16px 16px 0 0}
-.card .block span{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
+.card .block{height:240px;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;border:1px solid var(--line);border-radius:10px 10px 0 0}
+.card .block span{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:4px}
 .card .info{padding:14px 16px 16px}
-.card .info b{display:block;font-size:18px;font-weight:700;margin-bottom:3px}
-.card .info small{display:block;font-size:12px;opacity:.65;min-height:1.4em}
-.card.copied{box-shadow:0 0 0 2px #0a84ff,0 4px 14px #0002}
-#msg{font-size:12px;opacity:.6}
-#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:12}
+.card .info b{display:block;font-size:18px;font-weight:600;margin-bottom:3px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.card .info small{display:block;font-size:12px;color:var(--ink-2);min-height:1.4em}
+.card.copied{box-shadow:0 0 0 2px var(--ai),0 4px 14px var(--shadow)}
+#msg{font-size:12px;color:var(--ink-2)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:var(--ink);color:var(--washi);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:12}
 #toast.on{opacity:1;transform:translate(-50%,0);transition-duration:200ms}
-@media (prefers-color-scheme:dark){#toast{background:#eee;color:#111}}
+.rail{position:fixed;left:0;top:0;bottom:0;width:72px;z-index:10;display:flex;flex-direction:column;align-items:center;gap:16px;padding:16px 0 22px;background:var(--panel);border-right:1px solid var(--line)}
+.rail .seal{width:24px;height:24px;border-radius:4px;background:var(--shu);color:#fff;font:600 13px/24px "Hiragino Mincho ProN","Yu Mincho",serif;text-align:center;flex:none}
+.rail .rt{writing-mode:vertical-rl;font:600 26px/1 "Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.18em;margin-top:8px}
+.rail nav{display:flex;flex-direction:column;align-items:center;gap:18px;margin:auto 0 0}
+.rail nav a{display:inline-block;writing-mode:vertical-rl;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:14px;letter-spacing:.14em;text-decoration:none;padding:4px 3px;border:0;border-radius:0;background:none;color:var(--ink-2);transition:color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.rail nav a:hover{background:none;color:var(--ink)}}
+.rail nav a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset -2px 0 0 var(--shu)}
+.rail nav a:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+@media (max-width:900px){
+  body{padding-left:0;padding-top:56px}
+  .rail{width:100%;height:56px;bottom:auto;flex-direction:row;gap:12px;padding:0 16px;border-right:0;border-bottom:1px solid var(--line)}
+  .rail .rt{writing-mode:horizontal-tb;font-size:15px;letter-spacing:.08em;margin:0}
+  .rail .seal{width:22px;height:22px;font-size:12px;line-height:22px}
+  .rail nav{flex-direction:row;margin:0 0 0 auto;gap:6px}
+  .rail nav a{writing-mode:horizontal-tb;font-size:13px;letter-spacing:.02em;padding:6px 8px;border-radius:6px}
+  .rail nav a[aria-current=page]{box-shadow:none;border-bottom:2px solid var(--shu)}
+  header{top:56px}
+}
 @media (prefers-reduced-motion:reduce){.card{animation:none}.btn,.card{transition:opacity 120ms ease}}
 </style></head><body>
+<aside class="rail" aria-label="Pages">
+  <span class="seal" aria-hidden="true">和</span>
+  <div class="rt">配色</div>
+  <nav aria-label="Pages">
+  <a href="index.html">色相環</a>
+  <a href="list.html">一覧</a>
+  <a href="palette.html" aria-current="page">配色</a>
+  </nav>
+</aside>
+
 <header>
   <h1>Wa-iro Palette Maker</h1>
   <nav><a href="index.html">Wheel</a><a href="list.html">List</a></nav>

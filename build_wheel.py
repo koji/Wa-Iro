@@ -90,44 +90,69 @@ TEMPLATE = r'''<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wa-iro Color Wheel</title>
 <style>
-:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--bg:#f6f6f6;--panel:#fff;--ink:#111;--line:#8886}
-@media (prefers-color-scheme:dark){:root{--bg:#161616;--panel:#222;--ink:#eee;--line:#8886}}
+:root{color-scheme:light dark;--ease-out:cubic-bezier(.23,1,.32,1);--washi:#fcfaf2;--panel:#fffbeb;--ink:#373737;--ink-2:#6f4d3e;--shu:#e94709;--ai:#1e50a2;--line:rgba(55,55,55,.15);--shadow:rgba(55,55,55,.10);--chip:#efe6d2}
+@media (prefers-color-scheme:dark){:root{--washi:#1c1c1c;--panel:#26231f;--ink:#fffbeb;--ink-2:#d9cbb8;--shu:#f08300;--ai:#89c3eb;--line:rgba(255,251,235,.15);--shadow:rgba(0,0,0,.45);--chip:#2c2823}}
 *{box-sizing:border-box}
-body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
-header{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid #8884}
+body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background-color:var(--washi);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");color:var(--ink);min-height:100vh;padding-left:72px}
+header{position:sticky;top:0;z-index:6;background:var(--washi);border-bottom:1px solid var(--line)}
 .bar{max-width:1120px;margin:0 auto;display:flex;gap:12px;align-items:center;padding:16px 24px;flex-wrap:wrap}
-h1{font-size:15px;margin:0;font-weight:600;white-space:nowrap}
+h1{font-size:15px;margin:0;font-weight:600;white-space:nowrap;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.06em}
 input[type=search]{flex:1;min-width:140px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
-#count{font-size:12px;opacity:.65;white-space:nowrap}
-nav{display:flex;gap:8px;margin-left:auto}
-nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
-nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
+input[type=search]:focus-visible{outline:2px solid var(--ai);outline-offset:1px}
+#count{font-size:12px;color:var(--ink-2);white-space:nowrap}
+header nav{display:none}
 .wrap{display:flex;gap:32px;align-items:flex-start;padding:24px;max-width:1120px;margin:0 auto}
 .stage{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}
-#wheel{width:100%;max-width:min(100%,680px);height:auto;filter:drop-shadow(0 6px 18px #0002)}
+#wheel{width:100%;max-width:min(100%,680px);height:auto;filter:drop-shadow(0 6px 18px var(--shadow))}
 .tile{cursor:pointer;transition:opacity 120ms var(--ease-out),stroke 120ms var(--ease-out)}
 .tile:focus{outline:none}
-@media (hover:hover) and (pointer:fine){.tile:hover{stroke:rgba(0,0,0,.6);stroke-width:1.4}}
-@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){.tile:hover{stroke:rgba(255,255,255,.8)}}
+@media (hover:hover) and (pointer:fine){.tile:hover{stroke:rgba(55,55,55,.6);stroke-width:1.4}}
+@media (hover:hover) and (pointer:fine) and (prefers-color-scheme:dark){.tile:hover{stroke:rgba(255,251,235,.8)}}
 .tile.sel{stroke:var(--ink);stroke-width:2.2}
-.tile:focus-visible{stroke:#0a84ff;stroke-width:2.4}
+.tile:focus-visible{stroke:var(--ai);stroke-width:2.4}
 .tile.dim{opacity:.1;pointer-events:none}
-aside{flex:0 0 300px;position:sticky;top:88px;background:var(--panel);border-radius:16px;padding:20px;box-shadow:0 2px 10px #0001}
-.chip{height:160px;border-radius:12px;border:1px solid #0002;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;transition:background-color 180ms var(--ease-out)}
-.hx{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
-.name{font-size:22px;font-weight:700;margin:16px 0 2px}
-.sub{font-size:13px;opacity:.7;min-height:1.5em}
+aside:not(.rail){flex:0 0 300px;position:sticky;top:88px;background:var(--panel);border-radius:12px;padding:20px;box-shadow:0 2px 12px var(--shadow)}
+.chip{height:160px;border-radius:10px;border:1px solid var(--line);background:var(--chip);display:flex;align-items:flex-end;justify-content:flex-end;padding:10px;transition:background-color 180ms var(--ease-out)}
+.hx{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:4px}
+.name{font-size:24px;font-weight:600;margin:16px 0 2px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.sub{font-size:13px;color:var(--ink-2);min-height:1.5em}
 .rows{margin-top:16px;display:flex;flex-direction:column;gap:10px;font-size:13px}
-.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #8883;padding-top:8px}
-.row b{font-weight:500;opacity:.6}
+.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px}
+.row b{font-weight:500;color:var(--ink-2)}
 .row span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:9}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,8px);background:var(--ink);color:var(--washi);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;pointer-events:none;transition:opacity 140ms var(--ease-out),transform 140ms var(--ease-out);z-index:9}
 #toast.on{opacity:1;transform:translate(-50%,0);transition-duration:200ms}
-@media (prefers-color-scheme:dark){#toast{background:#eee;color:#111}}
+.rail{position:fixed;left:0;top:0;bottom:0;width:72px;z-index:10;display:flex;flex-direction:column;align-items:center;gap:16px;padding:16px 0 22px;background:var(--panel);border-right:1px solid var(--line)}
+.rail .seal{width:24px;height:24px;border-radius:4px;background:var(--shu);color:#fff;font:600 13px/24px "Hiragino Mincho ProN","Yu Mincho",serif;text-align:center;flex:none}
+.rail .rt{writing-mode:vertical-rl;font:600 26px/1 "Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.18em;margin-top:8px}
+.rail nav{display:flex;flex-direction:column;align-items:center;gap:18px;margin:auto 0 0}
+.rail nav a{display:inline-block;writing-mode:vertical-rl;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:14px;letter-spacing:.14em;text-decoration:none;padding:4px 3px;border:0;border-radius:0;background:none;color:var(--ink-2);transition:color 140ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.rail nav a:hover{background:none;color:var(--ink)}}
+.rail nav a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset -2px 0 0 var(--shu)}
+.rail nav a:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+@media (max-width:900px){
+  body{padding-left:0;padding-top:56px}
+  .rail{width:100%;height:56px;bottom:auto;flex-direction:row;gap:12px;padding:0 16px;border-right:0;border-bottom:1px solid var(--line)}
+  .rail .rt{writing-mode:horizontal-tb;font-size:15px;letter-spacing:.08em;margin:0}
+  .rail .seal{width:22px;height:22px;font-size:12px;line-height:22px}
+  .rail nav{flex-direction:row;margin:0 0 0 auto;gap:6px}
+  .rail nav a{writing-mode:horizontal-tb;font-size:13px;letter-spacing:.02em;padding:6px 8px;border-radius:6px}
+  .rail nav a[aria-current=page]{box-shadow:none;border-bottom:2px solid var(--shu)}
+  header{top:56px}
+}
 @media (prefers-reduced-motion:reduce){.tile,.chip{transition:opacity 120ms ease}}
-@media (max-width:900px){.wrap{flex-direction:column;padding:14px}aside{flex:1 1 auto;width:100%;position:static}}
+@media (max-width:900px){.wrap{flex-direction:column;padding:14px}aside:not(.rail){flex:1 1 auto;width:100%;position:static}}
 </style></head><body>
+<aside class="rail" aria-label="Pages">
+  <span class="seal" aria-hidden="true">和</span>
+  <div class="rt">色相環</div>
+  <nav aria-label="Pages">
+  <a href="index.html" aria-current="page">色相環</a>
+  <a href="list.html">一覧</a>
+  <a href="palette.html">配色</a>
+  </nav>
+</aside>
+
 <header>
   <div class="bar">
     <h1>Wa-iro Color Wheel</h1>
@@ -143,7 +168,7 @@ aside{flex:0 0 300px;position:sticky;top:88px;background:var(--panel);border-rad
     </svg>
   </div>
   <aside>
-    <div class="chip" id="chip" style="background:#ddd"><span class="hx" id="chipHex"></span></div>
+    <div class="chip" id="chip"><span class="hx" id="chipHex"></span></div>
     <div class="name" id="name">Pick a color</div>
     <div class="sub" id="sub">Click a tile to see its details</div>
     <div class="rows" id="rows" hidden>
