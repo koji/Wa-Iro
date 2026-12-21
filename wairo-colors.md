@@ -1,640 +1,636 @@
-# 和色 – 色一覧（wa-iro.com + iro-code.com）
+# 和色 – 色一覧
 
-- wa-iro.com（https://wa-iro.com/）: 313色（読み・ローマ字・色名・HEX）
-- iro-code.com 和色図鑑: 全347件のうち、HEXが重複しない317色を追加（読みの記載なし、ローマ字はスラッグ由来）
-- 合計 630色（HEX重複は除外、小文字表記に統一）
+- 630色（HEX重複は除外、小文字表記に統一）
 
-| # | 読み | ローマ字 | 色名 | HEX | 出典 |
-|---|---|---|---|---|---|
-| 1 | あか | aka | 赤 | #e6002f | wa-iro |
-| 2 | べにあか | beniaka | 紅赤 | #d9333f | wa-iro |
-| 3 | じんざもみ | jinzamomi | 甚三紅 | #d23f40 | wa-iro |
-| 4 | ようこう | youkou | 洋紅 | #cf0030 | wa-iro |
-| 5 | くれない | kurenai | 紅 | #e60051 | wa-iro |
-| 6 | ざくろ | zakuro | 柘榴 | #c70532 | wa-iro |
-| 7 | あかね | akane | 茜 | #bf1648 | wa-iro |
-| 8 | しんく | shinku | 真紅 | #b80028 | wa-iro |
-| 9 | くれないのやしお | kurenainoyashio | 紅の八塩 | #b20024 | wa-iro |
-| 10 | こきあけ | kokiake | 深緋 | #b3000d | wa-iro |
-| 11 | ぎんしゅ | ginshu | 銀朱 | #c73e3a | wa-iro |
-| 12 | しょうじょうひ | shoujouhi | 猩猩緋 | #e7311d | wa-iro |
-| 13 | えんたん | entan | 鉛丹 | #e66a4f | wa-iro |
-| 14 | きんあか | kinaka | 金赤 | #e8380d | wa-iro |
-| 15 | きょうひ | kyouhi | 京緋 | #e94824 | wa-iro |
-| 16 | もみじ | momiji | 紅葉 | #e2421f | wa-iro |
-| 17 | しゅ | shu | 朱 | #e94709 | wa-iro |
-| 18 | なかべに | nakabeni | 中紅 | #eb6159 | wa-iro |
-| 19 | べにひ | benihi | 紅緋 | #ff8264 | wa-iro |
-| 20 | あけぼの | akebono | 曙 | #f8a484 | wa-iro |
-| 21 | そほ | soho | 赭 | #ff814a | wa-iro |
-| 22 | に | ni | 丹 | #ed6d46 | wa-iro |
-| 23 | かき | kaki | 柿 | #ed6d3d | wa-iro |
-| 24 | きあか | kiaka | 黄赤 | #ec6800 | wa-iro |
-| 25 | こいくちば | koikuchiba | 濃朽葉 | #e07400 | wa-iro |
-| 26 | こはく | kohaku | 琥珀 | #ca7a2c | wa-iro |
-| 27 | あめ | ame | 飴 | #d17e1d | wa-iro |
-| 28 | こうろぜん | kourozen | 黄櫨染 | #c67414 | wa-iro |
-| 29 | あかくちば | akakuchiba | 赤朽葉 | #db8449 | wa-iro |
-| 30 | にっけいいろ | nikkeiiro | 肉桂色 | #dd7a55 | wa-iro |
-| 31 | あらいしゅ | araishu | 洗朱 | #e37e58 | wa-iro |
-| 32 | あんず | anzu | 杏 | #f7b977 | wa-iro |
-| 33 | はねず | hanezu | 朱華 | #f4a57a | wa-iro |
-| 34 | こむぎ | komugi | 小麦 | #e59f5c | wa-iro |
-| 35 | きんもくせい | kinmokusei | 金木犀 | #e0803a | wa-iro |
-| 36 | にんじん | ninjin | 人参 | #ee7836 | wa-iro |
-| 37 | こうじ | kouji | 柑子 | #f6ad48 | wa-iro |
-| 38 | かんぞう | kanzou | 萱草 | #f49d43 | wa-iro |
-| 39 | けいかんせき | keikanseki | 鶏冠石 | #e79a3e | wa-iro |
-| 40 | だいだい | daidai | 橙 | #f08300 | wa-iro |
-| 41 | ひ | hi | 緋 | #d15a20 | wa-iro |
-| 42 | かば | kaba | 蒲 | #ba5126 | wa-iro |
-| 43 | たいしゃいろ | taishairo | 代赭色 | #bb541f | wa-iro |
-| 44 | れんが | renga | 煉瓦 | #b55233 | wa-iro |
-| 45 | あかさび | akasabi | 赤錆 | #8a3318 | wa-iro |
-| 46 | べんがら | bengara | 弁柄 | #8f2d12 | wa-iro |
-| 47 | とび | tobi | 鳶 | #8b4239 | wa-iro |
-| 48 | すおう | suou | 蘇芳 | #9e3d3e | wa-iro |
-| 49 | すずめ | suzume | 雀 | #954039 | wa-iro |
-| 50 | くり | kuri | 栗 | #762e05 | wa-iro |
-| 51 | しゃくどう | shakudou | 赤銅 | #72221a | wa-iro |
-| 52 | えびちゃ | ebicha | 海老茶 | #662933 | wa-iro |
-| 53 | くろちゃ | kurocha | 黒茶 | #4b2d16 | wa-iro |
-| 54 | くり | kuri | 涅 | #4e3f36 | wa-iro |
-| 55 | つるばみ | tsurubami | 橡色 | #60564f | wa-iro |
-| 56 | すすたけ | susutake | 煤竹 | #6b5146 | wa-iro |
-| 57 | こびちゃ | kobicha | 媚茶 | #706145 | wa-iro |
-| 58 | にせむらさき | nisemurasaki | 似紫 | #745858 | wa-iro |
-| 59 | けんぽう | kenpou | 憲法 | #594828 | wa-iro |
-| 60 | こげちゃ | kogecha | 焦茶 | #6f4d3e | wa-iro |
-| 61 | ようかん | youkan | 羊羹 | #74492b | wa-iro |
-| 62 | ちゃ | cha | 茶 | #8d5025 | wa-iro |
-| 63 | くりかわちゃ | kurikawacha | 栗皮茶 | #824522 | wa-iro |
-| 64 | ひわだ | hiwada | 檜皮 | #965036 | wa-iro |
-| 65 | かきしぶ | kakishibu | 柿渋 | #9b5438 | wa-iro |
-| 66 | あずき | azuki | 小豆 | #a0564d | wa-iro |
-| 67 | だんじゅうろうちゃ | danjuuroucha | 団十郎茶 | #a26540 | wa-iro |
-| 68 | しぶがみ | shibugami | 渋紙 | #926041 | wa-iro |
-| 69 | あかがね | akagane | 銅 | #a26748 | wa-iro |
-| 70 | ろこうちゃ | rokoucha | 路考茶 | #8c7042 | wa-iro |
-| 71 | たばこ | tabako | 煙草 | #996c3f | wa-iro |
-| 72 | くちば | kuchiba | 朽葉 | #917347 | wa-iro |
-| 73 | はりずり | harizuri | 榛摺 | #956f00 | wa-iro |
-| 74 | らくだいろ | rakudairo | 駱駝色 | #bf794e | wa-iro |
-| 75 | つち | tsuchi | 土 | #bc7b3d | wa-iro |
-| 76 | かわらけ | kawarake | 土器 | #be7552 | wa-iro |
-| 77 | くるみ | kurumi | 胡桃 | #bf783d | wa-iro |
-| 78 | しかんちゃ | shikancha | 芝翫茶 | #c49a69 | wa-iro |
-| 79 | さがねず | saganezu | 嵯峨鼠 | #c29b8f | wa-iro |
-| 80 | おうどいろ | oudoiro | 黄土 | #c39043 | wa-iro |
-| 81 | こがれこう | kogarekou | 焦香 | #c89259 | wa-iro |
-| 82 | えどちゃ | edocha | 江戸茶 | #d6a569 | wa-iro |
-| 83 | きゃら | kyara | 伽羅 | #e1b982 | wa-iro |
-| 84 | おきなちゃ | okinacha | 翁茶 | #e0bf9a | wa-iro |
-| 85 | くわぞめ | kuwazome | 桑染 | #dabc91 | wa-iro |
-| 86 | むぎわら | mugiwara | 麦藁 | #ecd38b | wa-iro |
-| 87 | かれの | kareno | 枯野 | #e4ce9d | wa-iro |
-| 88 | きくちば | kikuchiba | 黄朽葉 | #dfb755 | wa-iro |
-| 89 | べっこう | bekkou | 鼈甲 | #eac05d | wa-iro |
-| 90 | とうもろこし | toumorokoshi | 玉蜀黍 | #f2cf74 | wa-iro |
-| 91 | うすくちば | usukuchiba | 淡朽葉 | #e4b267 | wa-iro |
-| 92 | たまご | tamago | 卵 | #fcd475 | wa-iro |
-| 93 | あかこう | akakou | 赤香 | #f4c99a | wa-iro |
-| 94 | ちょうじ | chouji | 丁子 | #eac897 | wa-iro |
-| 95 | されがき | saregaki | 晒柿 | #f7ce98 | wa-iro |
-| 96 | みつだそう | mitsudasou | 密陀僧 | #fcd697 | wa-iro |
-| 97 | こがね | kogane | 黄金 | #ecc129 | wa-iro |
-| 98 | とうおう | touou | 藤黄 | #fbcf00 | wa-iro |
-| 99 | うこん | ukon | 鬱金 | #fabf13 | wa-iro |
-| 100 | やまぶき | yamabuki | 山吹 | #f8b500 | wa-iro |
-| 101 | ひまわり | himawari | 向日葵 | #fcc800 | wa-iro |
-| 102 | なのはな | nanohana | 菜の花 | #f6d600 | wa-iro |
-| 103 | かな | kana | 金 | #f9ca00 | wa-iro |
-| 104 | たんぽぽ | tanpopo | 蒲公英 | #ffd530 | wa-iro |
-| 105 | そが | soga | 承和 | #f7ed92 | wa-iro |
-| 106 | き | ki | 黄 | #ffd900 | wa-iro |
-| 107 | くちなし | kuchinashi | 支子 | #fddb5d | wa-iro |
-| 108 | ちゅうき | chuuki | 中黄 | #ffea00 | wa-iro |
-| 109 | きはだ | kihada | 黄檗 | #fef263 | wa-iro |
-| 110 | れもん | remon | 檸檬 | #ffef64 | wa-iro |
-| 111 | むしぐり | mushiguri | 蒸栗 | #f3e9be | wa-iro |
-| 112 | はだいろ | hadairo | 肌色 | #fce2c4 | wa-iro |
-| 113 | ぼけ | boke | 惚 | #eddece | wa-iro |
-| 114 | ぞうげ | zouge | 象牙 | #feecd2 | wa-iro |
-| 115 | ゆうおう | yuuou | 雄黄 | #fde7b3 | wa-iro |
-| 116 | たんこう | tankou | 淡黄 | #fbe89f | wa-iro |
-| 117 | とのこ | tonoko | 砥粉 | #f9e7b7 | wa-iro |
-| 118 | かりやす | kariyasu | 刈安 | #f5e56b | wa-iro |
-| 119 | わかな | wakana | 若菜 | #e6e49d | wa-iro |
-| 120 | おみなえし | ominaeshi | 女郎花 | #efecad | wa-iro |
-| 121 | びゃくろく | byakuroku | 白緑 | #d6e9ca | wa-iro |
-| 122 | うらやなぎ | urayanagi | 裏柳 | #d2dbc4 | wa-iro |
-| 123 | わさび | wasabi | 山葵 | #b4cf8f | wa-iro |
-| 124 | やなぎ | yanagi | 柳 | #c0ca9c | wa-iro |
-| 125 | まっちゃ | matcha | 抹茶 | #c4c46a | wa-iro |
-| 126 | なえ | nae | 苗 | #bcd079 | wa-iro |
-| 127 | わかば | wakaba | 若葉 | #b9d08b | wa-iro |
-| 128 | わかみどり | wakamidori | 若緑 | #a2cc89 | wa-iro |
-| 129 | わかくさ | wakakusa | 若草 | #c8d921 | wa-iro |
-| 130 | きみどり | kimidori | 黄緑 | #b8d200 | wa-iro |
-| 131 | もえぎ | moegi | 萌黄 | #aacf53 | wa-iro |
-| 132 | ひわ | hiwa | 鶸 | #d7cf3a | wa-iro |
-| 133 | なたねあぶら | nataneabura | 菜種油 | #bfa933 | wa-iro |
-| 134 | あおくちば | aokuchiba | 青朽葉 | #ada350 | wa-iro |
-| 135 | うぐいす | uguisu | 鶯 | #9d973b | wa-iro |
-| 136 | ねぎし | negishi | 根岸 | #91884a | wa-iro |
-| 137 | こじか | kojika | 子鹿 | #a89165 | wa-iro |
-| 138 | むささび | musasabi | 鼯鼠 | #9b8e82 | wa-iro |
-| 139 | あく | aku | 灰汁 | #b8b096 | wa-iro |
-| 140 | あま | ama | 亜麻 | #e1d1b3 | wa-iro |
-| 141 | すな | suna | 砂 | #d6c7b6 | wa-iro |
-| 142 | うつぶし | utsubushi | 空五倍子 | #b7a688 | wa-iro |
-| 143 | なまかべ | namakabe | 生壁 | #9e8d64 | wa-iro |
-| 144 | ばいこうちゃ | baikoucha | 梅幸茶 | #857736 | wa-iro |
-| 145 | みる | miru | 海松 | #706a3e | wa-iro |
-| 146 | りかんちゃ | rikancha | 璃寛茶 | #6e6636 | wa-iro |
-| 147 | きくじん | kikujin | 麹塵 | #6e7753 | wa-iro |
-| 148 | とかげ | tokage | 蜥蜴 | #687961 | wa-iro |
-| 149 | ちとせみどり | chitosemidori | 千歳緑 | #5a7561 | wa-iro |
-| 150 | おいみどり | oimidori | 老緑 | #3e5b35 | wa-iro |
-| 151 | あおに | aoni | 青丹 | #878e3d | wa-iro |
-| 152 | くさ | kusa | 草 | #7b8d41 | wa-iro |
-| 153 | こけ | koke | 苔 | #86964e | wa-iro |
-| 154 | やなぎちゃ | yanagicha | 柳茶 | #9da36a | wa-iro |
-| 155 | りきゅうねずみ | rikyuunezumi | 利休鼠 | #9ba582 | wa-iro |
-| 156 | あおしろつるばみ | aoshirotsurubami | 青白橡 | #85916d | wa-iro |
-| 157 | やまばと | yamabato | 山鳩 | #80876d | wa-iro |
-| 158 | まつば | matsuba | 松葉 | #839a5c | wa-iro |
-| 159 | やなぎぞめ | yanagizome | 柳染 | #91b37f | wa-iro |
-| 160 | せんりょく | senryoku | 鮮緑 | #67b255 | wa-iro |
-| 161 | あおやぎ | aoyagi | 青柳 | #7baa17 | wa-iro |
-| 162 | みどり | midori | 緑 | #3eb370 | wa-iro |
-| 163 | ひすい | hisui | 翡翠 | #3cab84 | wa-iro |
-| 164 | あおみどり | aomidori | 青緑 | #00a48d | wa-iro |
-| 165 | おうりょく | ouryoku | 鸚緑 | #00866b | wa-iro |
-| 166 | すい | sui | 翠 | #007e66 | wa-iro |
-| 167 | ときわ | tokiwa | 常磐 | #007c45 | wa-iro |
-| 168 | ろくしょう | rokushou | 緑青 | #4f8a5d | wa-iro |
-| 169 | ぬれは | nureha | 濡葉 | #367331 | wa-iro |
-| 170 | もえぎ | moegi | 萌葱 | #006d4d | wa-iro |
-| 171 | ゆずは | yuzuha | 柚葉 | #006242 | wa-iro |
-| 172 | ふかみどり | fukamidori | 深緑 | #005a42 | wa-iro |
-| 173 | おりべ | oribe | 織部 | #00512d | wa-iro |
-| 174 | てつ | tetsu | 鉄 | #005243 | wa-iro |
-| 175 | てつなんど | tetsunando | 鉄納戸 | #2d5667 | wa-iro |
-| 176 | おめしちゃ | omeshicha | 御召茶 | #426669 | wa-iro |
-| 177 | むしあお | mushiao | 虫襖 | #006350 | wa-iro |
-| 178 | かものは | kamonoha | 鴨の羽 | #007364 | wa-iro |
-| 179 | とくさ | tokusa | 木賊 | #3c765c | wa-iro |
-| 180 | なんど | nando | 納戸 | #007d8e | wa-iro |
-| 181 | へき | heki | 碧 | #007f89 | wa-iro |
-| 182 | しんばし | shinbashi | 新橋 | #64bcc7 | wa-iro |
-| 183 | あさぎいろ | asagiiro | 浅葱色 | #00a2af | wa-iro |
-| 184 | びゃくぐん | byakugun | 白群 | #78ccd2 | wa-iro |
-| 185 | みずあさぎ | mizuasagi | 水浅葱 | #74aea9 | wa-iro |
-| 186 | ふかがわねず | fukagawanezu | 深川鼠 | #7f9698 | wa-iro |
-| 187 | ちぐさ | chigusa | 千草 | #92b1a5 | wa-iro |
-| 188 | せいじ | seiji | 青磁 | #68b7a1 | wa-iro |
-| 189 | あおたけ | aotake | 青竹 | #7ebeab | wa-iro |
-| 190 | あさみどり | asamidori | 浅緑 | #bdd7ca | wa-iro |
-| 191 | そらいろねず | soraironezu | 空色鼠 | #b9c9d2 | wa-iro |
-| 192 | かめのぞきいろ | kamenozokiiro | 瓶覗色 | #a2d7dd | wa-iro |
-| 193 | みはなだ | mihanada | 水縹 | #7ec7d8 | wa-iro |
-| 194 | きぬたせいじ | kinutaseiji | 砧青磁 | #bbd3e6 | wa-iro |
-| 195 | そらいろ | sorairo | 空色 | #a0d8ef | wa-iro |
-| 196 | わすれなぐさ | wasurenagusa | 勿忘草 | #89c3eb | wa-iro |
-| 197 | つゆくさいろ | tsuyukusairo | 露草色 | #38a1db | wa-iro |
-| 198 | あお | ao | 青 | #0095d9 | wa-iro |
-| 199 | あま | ama | 天 | #0083c6 | wa-iro |
-| 200 | はなだ | hanada | 縹 | #2980af | wa-iro |
-| 201 | くじゃくあお | kujakuao | 孔雀青 | #00669f | wa-iro |
-| 202 | るりこん | rurikon | 瑠璃紺 | #1e50a2 | wa-iro |
-| 203 | うら | ura | 裏 | #0c5a85 | wa-iro |
-| 204 | あい | ai | 藍 | #3d597d | wa-iro |
-| 205 | ごす | gosu | 呉須 | #004676 | wa-iro |
-| 206 | こんじょう | konjou | 紺青 | #133463 | wa-iro |
-| 207 | こいあい | koiai | 濃藍 | #082752 | wa-iro |
-| 208 | あおかち | aokachi | 青褐 | #121d3b | wa-iro |
-| 209 | てつこん | tetsukon | 鉄紺 | #17184b | wa-iro |
-| 210 | はなこんじょう | hanakonjou | 花紺青 | #062c54 | wa-iro |
-| 211 | こんあい | konai | 紺藍 | #3b3176 | wa-iro |
-| 212 | めい | mei | 瞑 | #213d5d | wa-iro |
-| 213 | かきつばた | kakitsubata | 杜若 | #4653a2 | wa-iro |
-| 214 | ききょう | kikyou | 桔梗 | #5654a2 | wa-iro |
-| 215 | ふじなんど | fujinando | 藤納戸 | #706caa | wa-iro |
-| 216 | りんどう | rindou | 竜胆 | #6662a4 | wa-iro |
-| 217 | ぐんじょう | gunjou | 群青 | #4e67b0 | wa-iro |
-| 218 | うすぐんじょう | usugunjou | 薄群青 | #5383c2 | wa-iro |
-| 219 | みそら | misora | 御空 | #7c94c0 | wa-iro |
-| 220 | あおふじ | aofuji | 青藤 | #839cca | wa-iro |
-| 221 | べにかけそら | benikakesora | 紅掛空 | #999ab9 | wa-iro |
-| 222 | なにわねず | naniwanezu | 浪花鼠 | #d8bebd | wa-iro |
-| 223 | さくらねず | sakuranezu | 桜鼠 | #d3c2c1 | wa-iro |
-| 224 | はしたいろ | hashitairo | 半色 | #baafbf | wa-iro |
-| 225 | ふじ | fuji | 藤 | #bbbcde | wa-iro |
-| 226 | ふじむらさき | fujimurasaki | 藤紫 | #a59aca | wa-iro |
-| 227 | おうち | ouchi | 楝 | #a596c7 | wa-iro |
-| 228 | しおん | shion | 紫苑 | #968abd | wa-iro |
-| 229 | あおい | aoi | 葵 | #aa89bd | wa-iro |
-| 230 | わかむらさき | wakamurasaki | 若紫 | #be84b8 | wa-iro |
-| 231 | べにふじ | benifuji | 紅藤 | #d093bf | wa-iro |
-| 232 | きょうふじ | kyoufuji | 京藤 | #c08fb3 | wa-iro |
-| 233 | うめねず | umenezu | 梅鼠 | #b07da3 | wa-iro |
-| 234 | すみれ | sumire | 菫 | #a26aa9 | wa-iro |
-| 235 | むらさき | murasaki | 紫 | #8e4898 | wa-iro |
-| 236 | こだいむらさき | kodaimurasaki | 古代紫 | #895b8a | wa-iro |
-| 237 | えどむらさき | edomurasaki | 江戸紫 | #734e95 | wa-iro |
-| 238 | あおむらさき | aomurasaki | 青紫 | #6e4598 | wa-iro |
-| 239 | あやめ | ayame | 菖蒲 | #674196 | wa-iro |
-| 240 | ほんむらさき | honmurasaki | 本紫 | #612f85 | wa-iro |
-| 241 | しこん | shikon | 紫紺 | #460d43 | wa-iro |
-| 242 | こむらさき | komurasaki | 小紫 | #4b0d43 | wa-iro |
-| 243 | なすこん | nasukon | 茄子紺 | #4b1a47 | wa-iro |
-| 244 | くわのみ | kuwanomi | 桑の実 | #542658 | wa-iro |
-| 245 | ぶどう | budou | 葡萄 | #763166 | wa-iro |
-| 246 | むらさきしきぶ | murasakishikibu | 紫式部 | #90326d | wa-iro |
-| 247 | えび | ebi | 海老 | #7f2334 | wa-iro |
-| 248 | べにかば | benikaba | 紅樺 | #b3364f | wa-iro |
-| 249 | えんじいろ | enjiiro | 臙脂色 | #b94047 | wa-iro |
-| 250 | いまよう | imayou | 今様 | #c5475d | wa-iro |
-| 251 | いちご | ichigo | 苺 | #bb5561 | wa-iro |
-| 252 | うすべに | usubeni | 薄紅 | #b3535e | wa-iro |
-| 253 | ばら | bara | 薔薇 | #db536b | wa-iro |
-| 254 | べにひわ | benihiwa | 紅鶸 | #e9528e | wa-iro |
-| 255 | ぼたん | botan | 牡丹 | #e55a9b | wa-iro |
-| 256 | はぎ | hagi | 萩 | #e24f93 | wa-iro |
-| 257 | つつじ | tsutsuji | 躑躅 | #e95295 | wa-iro |
-| 258 | からくれない | karakurenai | 韓紅花 | #ff338d | wa-iro |
-| 259 | さんごしゅ | sangoshu | 珊瑚朱 | #f3275c | wa-iro |
-| 260 | うめがさね | umegasane | 梅重 | #e9546b | wa-iro |
-| 261 | あかむらさき | akamurasaki | 赤紫 | #f071ad | wa-iro |
-| 262 | むくげ | mukuge | 木槿 | #df7ea9 | wa-iro |
-| 263 | ちょうしゅん | choushun | 長春 | #e68683 | wa-iro |
-| 264 | からさけ | karasake | 乾鮭 | #eb9793 | wa-iro |
-| 265 | ももいろ | momoiro | 桃色 | #f09199 | wa-iro |
-| 266 | こうばいいろ | koubaiiro | 紅梅 | #f2a0a1 | wa-iro |
-| 267 | せきちく | sekichiku | 石竹 | #f7c8d6 | wa-iro |
-| 268 | あらぞめ | arazome | 退紅 | #e8b2aa | wa-iro |
-| 269 | にじ | niji | 虹 | #f2bbb8 | wa-iro |
-| 270 | とき | toki | 鴇 | #f4b3bf | wa-iro |
-| 271 | ひとえうめ | hitoeume | 一重梅 | #f6bdc0 | wa-iro |
-| 272 | なでしこ | nadeshiko | 撫子 | #f2c3ca | wa-iro |
-| 273 | ごしょぞめ | goshozome | 御所染 | #f8d8cd | wa-iro |
-| 274 | おとめ | otome | 乙女 | #f8d8c6 | wa-iro |
-| 275 | いっこんぞめ | ikkonzome | 一斤染 | #fbe1d4 | wa-iro |
-| 276 | たんこう | tankou | 淡紅 | #fae8e5 | wa-iro |
-| 277 | さくら | sakura | 桜 | #fef4f4 | wa-iro |
-| 278 | はいざくら | haizakura | 灰桜 | #eddbd8 | wa-iro |
-| 279 | かいはく | kaihaku | 灰白 | #f1ede1 | wa-iro |
-| 280 | おばな | obana | 尾花 | #fbf6e8 | wa-iro |
-| 281 | とりのこ | torinoko | 鳥の子 | #fffbeb | wa-iro |
-| 282 | にゅうはく | nyuuhaku | 乳白 | #fffffb | wa-iro |
-| 283 | じゅんぱく | junpaku | 純白 | #ffffff | wa-iro |
-| 284 | ごふんいろ | gofuniro | 胡粉色 | #fffffc | wa-iro |
-| 285 | しろ | shiro | 白 | #fffffe | wa-iro |
-| 286 | うのはな | unohana | 卯の花 | #fdfcfa | wa-iro |
-| 287 | しんじゅ | shinju | 真珠 | #fbfbf8 | wa-iro |
-| 288 | ぎんはくしょく | ginhakushoku | 銀白色 | #f6f6f6 | wa-iro |
-| 289 | げっぱく | geppaku | 月白 | #f6f7f8 | wa-iro |
-| 290 | きなり | kinari | 生成 | #fbfaf3 | wa-iro |
-| 291 | しろねり | shironeri | 白練 | #fcfaf2 | wa-iro |
-| 292 | なまがき | namagaki | 生牡蠣 | #f5f4eb | wa-iro |
-| 293 | そばきり | sobakiri | 蕎麦切 | #e1e5e4 | wa-iro |
-| 294 | はっきん | hakkin | 白金 | #e4e5e6 | wa-iro |
-| 295 | かすみ | kasumi | 霞 | #d8d6d7 | wa-iro |
-| 296 | うすずみ | usuzumi | 薄墨 | #bdbebe | wa-iro |
-| 297 | すず | suzu | 錫 | #b9bbbd | wa-iro |
-| 298 | ぎんねず | ginnezu | 銀鼠 | #b9b9b9 | wa-iro |
-| 299 | げんじねず | genjinezu | 源氏鼠 | #a5a0a0 | wa-iro |
-| 300 | ねずみ | nezumi | 鼠 | #949495 | wa-iro |
-| 301 | なまり | namari | 鉛 | #7a7c7d | wa-iro |
-| 302 | はい | hai | 灰 | #767676 | wa-iro |
-| 303 | けしずみ | keshizumi | 消炭 | #76726f | wa-iro |
-| 304 | にび | nibi | 鈍 | #666464 | wa-iro |
-| 305 | いぶしぎん | ibushigin | 燻銀 | #646364 | wa-iro |
-| 306 | すみ | sumi | 墨 | #373737 | wa-iro |
-| 307 | てつぐろ | tetsuguro | 鉄黒 | #232323 | wa-iro |
-| 308 | しっこく | shikkoku | 漆黒 | #212121 | wa-iro |
-| 309 | ふしかね | fushikane | 五倍子鉄漿 | #051419 | wa-iro |
-| 310 | びんろうじぞめ | binroujizome | 檳榔子染 | #000026 | wa-iro |
-| 311 | そうこく | soukoku | 蒼黒 | #000023 | wa-iro |
-| 312 | あんこく | ankoku | 暗黒 | #00001c | wa-iro |
-| 313 | くろ | kuro | 黒 | #080808 | wa-iro |
-| 314 | — | nisemurasaki | 似紫 | #513743 | iro-code |
-| 315 | — | sabinezumi | 錆鼠 | #47585c | iro-code |
-| 316 | — | kaimurasakiiro | 貝紫色 | #7f1184 | iro-code |
-| 317 | — | usunibi | 薄鈍 | #adadad | iro-code |
-| 318 | — | sumireiro | 菫色 | #705da8 | iro-code |
-| 319 | — | gunjouiro | 群青色 | #465daa | iro-code |
-| 320 | — | ginkaiiro | 銀灰色 | #91989f | iro-code |
-| 321 | — | wakatakeiro | 若竹色 | #7ba23f | iro-code |
-| 322 | — | rikyuucha | 利休茶 | #897845 | iro-code |
-| 323 | — | ainezumi | 藍鼠 | #566c73 | iro-code |
-| 324 | — | aka | 赤 | #ed1a3d | iro-code |
-| 325 | — | fujinezumi | 藤鼠 | #6e75a4 | iro-code |
-| 326 | — | fujimurasaki | 藤紫 | #8b81c3 | iro-code |
-| 327 | — | rokushou | 緑青 | #24936e | iro-code |
-| 328 | — | kuriiro | 栗色 | #762f07 | iro-code |
-| 329 | — | yuuouiro | 雄黄色 | #ee9d19 | iro-code |
-| 330 | — | taishairo | 代赭色 | #b36c3c | iro-code |
-| 331 | — | karakurenai | 唐紅 | #d93448 | iro-code |
-| 332 | — | shirahagi | 白萩 | #f2f1f3 | iro-code |
-| 333 | — | hiwacha | 鶸茶 | #a5a051 | iro-code |
-| 334 | — | kyomurasaki | 京紫 | #9d5b8b | iro-code |
-| 335 | — | sencha | 煎茶色 | #855b32 | iro-code |
-| 336 | — | kohakuiro | 琥珀色 | #ea930a | iro-code |
-| 337 | — | mikan | 蜜柑色 | #ff8c00 | iro-code |
-| 338 | — | mizuiro | 水色 | #00ced1 | iro-code |
-| 339 | — | botaniro | 牡丹色 | #e761a4 | iro-code |
-| 340 | — | shironeri | 白練 | #f5f5f5 | iro-code |
-| 341 | — | rengairo | 煉瓦色 | #a0674b | iro-code |
-| 342 | — | kuchibairo | 朽葉色 | #896a45 | iro-code |
-| 343 | — | shojohi | 猩々緋 | #e2041b | iro-code |
-| 344 | — | hiwa | 鶸 | #bec23f | iro-code |
-| 345 | — | kabairo | 樺色 | #c5591a | iro-code |
-| 346 | — | nurebairo | 濡羽色 | #000b00 | iro-code |
-| 347 | — | araishu | 洗朱 | #fb966e | iro-code |
-| 348 | — | noshimehana | 熨斗目花 | #426579 | iro-code |
-| 349 | — | sumizome | 墨染 | #4f4f48 | iro-code |
-| 350 | — | fukagawanezumi | 深川鼠 | #85a1a0 | iro-code |
-| 351 | — | kachiiro | 搗色 | #4d4c61 | iro-code |
-| 352 | — | araigaki | 洗柿 | #f0b694 | iro-code |
-| 353 | — | koujiiro | 柑子色 | #f6ad49 | iro-code |
-| 354 | — | aonibiiro | 青鈍色 | #324356 | iro-code |
-| 355 | — | kuriume | 栗梅 | #904840 | iro-code |
-| 356 | — | konjouiro | 紺青色 | #1a4472 | iro-code |
-| 357 | — | usuiro | 薄色 | #a89dac | iro-code |
-| 358 | — | namakabeiro | 生壁色 | #aa8c63 | iro-code |
-| 359 | — | nadeshikoiro | 撫子色 | #eebbcb | iro-code |
-| 360 | — | susutakeiro | 煤竹色 | #6f514c | iro-code |
-| 361 | — | momoshiocha | 百塩茶 | #724938 | iro-code |
-| 362 | — | aikobicha | 藍媚茶 | #4b4e2a | iro-code |
-| 363 | — | kuriiro | 涅色 | #433634 | iro-code |
-| 364 | — | sekichiku | 石竹色 | #f596aa | iro-code |
-| 365 | — | akadaidai | 赤橙 | #f47a55 | iro-code |
-| 366 | — | hashitairo | 半色 | #a69abd | iro-code |
-| 367 | — | unohanairo | 卯の花色 | #fbfbf6 | iro-code |
-| 368 | — | suzumeka | 雀茶 | #aa4f37 | iro-code |
-| 369 | — | ukoniro | 鬱金色 | #fabf14 | iro-code |
-| 370 | — | amairo | 亜麻色 | #d6c6af | iro-code |
-| 371 | — | akani | 赤丹 | #ce5242 | iro-code |
-| 372 | — | usukobai | 薄紅梅 | #e597b2 | iro-code |
-| 373 | — | byakuroku | 白緑 | #a8d8b9 | iro-code |
-| 374 | — | mirucha | 海松茶 | #62592c | iro-code |
-| 375 | — | chigusa | 千草色 | #3a8fb7 | iro-code |
-| 376 | — | kiniro | 金色 | #ffd700 | iro-code |
-| 377 | — | kurumiiro | 胡桃色 | #a86f4c | iro-code |
-| 378 | — | edocha | 江戸茶 | #af5f3c | iro-code |
-| 379 | — | tokiwairo | 常磐色 | #007b43 | iro-code |
-| 380 | — | fujinando | 藤納戸 | #9790a4 | iro-code |
-| 381 | — | murasakinibi | 紫鈍 | #966f9c | iro-code |
-| 382 | — | shinku | 深紅 | #b22222 | iro-code |
-| 383 | — | beniukon | 紅鬱金 | #e98b2a | iro-code |
-| 384 | — | oitakeiro | 老竹色 | #769164 | iro-code |
-| 385 | — | kyarairo | 伽羅色 | #d8a373 | iro-code |
-| 386 | — | usuzumi | 薄墨 | #a9a9a9 | iro-code |
-| 387 | — | kokeiro | 苔色 | #78882d | iro-code |
-| 388 | — | chairo | 茶色 | #994c00 | iro-code |
-| 389 | — | kariyasuiro | 苅安色 | #ffd768 | iro-code |
-| 390 | — | kobicha | 媚茶 | #716246 | iro-code |
-| 391 | — | gureniro | 紅蓮色 | #ad002d | iro-code |
-| 392 | — | midori | 翠 | #00a381 | iro-code |
-| 393 | — | kincha | 金茶 | #c7802d | iro-code |
-| 394 | — | wakanairo | 若菜色 | #ccde68 | iro-code |
-| 395 | — | remoniro | 檸檬色 | #fff450 | iro-code |
-| 396 | — | kurobeni | 黒紅 | #302833 | iro-code |
-| 397 | — | tokiwamidori | 常磐緑 | #00533f | iro-code |
-| 398 | — | magaibeni | 紛紅 | #fb3c02 | iro-code |
-| 399 | — | tankoh | 淡黄 | #f8e58c | iro-code |
-| 400 | — | usubeni | 薄紅 | #f08f90 | iro-code |
-| 401 | — | kurikawacha | 栗皮茶 | #7d4e2d | iro-code |
-| 402 | — | mizugaki | 水がき | #b9887d | iro-code |
-| 403 | — | chitosemidori | 千歳緑 | #36563c | iro-code |
-| 404 | — | kicha | 黄茶 | #956f29 | iro-code |
-| 405 | — | onandoiro | 御納戸色 | #5f9ea0 | iro-code |
-| 406 | — | enjiiro | 臙脂色 | #b3424a | iro-code |
-| 407 | — | ebizome | 葡萄染 | #7a4171 | iro-code |
-| 408 | — | ikkonzome | 一斤染 | #f5b199 | iro-code |
-| 409 | — | murasakisuishou | 紫水晶 | #8b00ff | iro-code |
-| 410 | — | kurotetsu | 黒鉄 | #281a14 | iro-code |
-| 411 | — | komugiiro | 小麦色 | #e4a343 | iro-code |
-| 412 | — | ginsusutake | 銀煤竹 | #856b55 | iro-code |
-| 413 | — | tomekon | 留紺 | #1c305c | iro-code |
-| 414 | — | kuwazome | 桑染 | #64363c | iro-code |
-| 415 | — | kawarakeiro | 土器色 | #c37854 | iro-code |
-| 416 | — | mokuraniro | 木蘭色 | #c7b370 | iro-code |
-| 417 | — | mizuasagi | 水浅葱 | #66bab7 | iro-code |
-| 418 | — | hadairo | 肌色 | #f1bb93 | iro-code |
-| 419 | — | sakuranezumi | 桜鼠 | #b19693 | iro-code |
-| 420 | — | kuro | 黒 | #000000 | iro-code |
-| 421 | — | benikabairo | 紅樺色 | #bb5548 | iro-code |
-| 422 | — | hanaasagi | 花浅葱 | #1e88a8 | iro-code |
-| 423 | — | omeshicha | 御召茶 | #43676b | iro-code |
-| 424 | — | benihi | 紅緋 | #f83929 | iro-code |
-| 425 | — | beniaka | 紅赤 | #d7003a | iro-code |
-| 426 | — | konezumi | 濃鼠 | #696969 | iro-code |
-| 427 | — | iwaicha | 岩井茶 | #6b6f59 | iro-code |
-| 428 | — | hatobairo | 鳩羽色 | #95859c | iro-code |
-| 429 | — | shikkoku | 漆黒 | #0d0015 | iro-code |
-| 430 | — | naeiro | 苗色 | #86c166 | iro-code |
-| 431 | — | aomurasaki | 青紫 | #6f51a1 | iro-code |
-| 432 | — | wasurenagusairo | 勿忘草色 | #9cc5e6 | iro-code |
-| 433 | — | uguisu | 鶯 | #6c6a2d | iro-code |
-| 434 | — | hashibamiiro | 榛色 | #bfa46f | iro-code |
-| 435 | — | ruriiro | 瑠璃色 | #2a5caa | iro-code |
-| 436 | — | kabacha | 樺茶 | #b35c37 | iro-code |
-| 437 | — | asamidori | 浅緑 | #88cb7f | iro-code |
-| 438 | — | soho | 赭 | #ab6953 | iro-code |
-| 439 | — | roiro | 蝋色 | #2b2b2b | iro-code |
-| 440 | — | tokiiro | 鴇色 | #eea9a9 | iro-code |
-| 441 | — | ao | 青 | #0067c0 | iro-code |
-| 442 | — | murasakitobi | 紫鳶 | #5f414b | iro-code |
-| 443 | — | shiracha | 白茶 | #bc9f77 | iro-code |
-| 444 | — | uguisucha | 鶯茶 | #715c1f | iro-code |
-| 445 | — | hiwadairo | 桧皮色 | #7b4334 | iro-code |
-| 446 | — | negishiiro | 根岸色 | #908e65 | iro-code |
-| 447 | — | kiaka | 黄赤 | #e17b34 | iro-code |
-| 448 | — | yomogiiro | 蓬色 | #616b07 | iro-code |
-| 449 | — | tsuyukusairo | 露草色 | #21a0db | iro-code |
-| 450 | — | shironezumi | 白鼠 | #bdc0ba | iro-code |
-| 451 | — | suou | 蘇芳 | #8e354a | iro-code |
-| 452 | — | moegiiro | 萌葱色 | #006c4f | iro-code |
-| 453 | — | barairo | 薔薇色 | #e73275 | iro-code |
-| 454 | — | karacha | 唐茶 | #a06705 | iro-code |
-| 455 | — | rurikon | 瑠璃紺 | #0b346e | iro-code |
-| 456 | — | haiume | 灰梅 | #e8d3d1 | iro-code |
-| 457 | — | aotake | 青竹 | #00896c | iro-code |
-| 458 | — | shikon | 紫紺 | #3c2f41 | iro-code |
-| 459 | — | nibiiro | 鈍色 | #727171 | iro-code |
-| 460 | — | kihadairo | 黄蘗色 | #fcf16e | iro-code |
-| 461 | — | fujiiro | 藤色 | #afb4db | iro-code |
-| 462 | — | hisame | 緋褪 | #922628 | iro-code |
-| 463 | — | sangoiro | 珊瑚色 | #f17c67 | iro-code |
-| 464 | — | akabeni | 赤紅 | #cb4042 | iro-code |
-| 465 | — | torinokoiro | 鳥の子色 | #fff1cf | iro-code |
-| 466 | — | shishiiro | 宍色 | #efab93 | iro-code |
-| 467 | — | aoni | 青丹 | #858954 | iro-code |
-| 468 | — | ameiro | 飴色 | #cd6118 | iro-code |
-| 469 | — | shimbashiiro | 新橋色 | #59b9c6 | iro-code |
-| 470 | — | byakugun | 白群 | #78c2c4 | iro-code |
-| 471 | — | kogarekou | 焦香 | #ae7c4f | iro-code |
-| 472 | — | seiheki | 青碧 | #268785 | iro-code |
-| 473 | — | tamago | 卵色 | #ffe4b5 | iro-code |
-| 474 | — | kogecha | 焦茶 | #6c3524 | iro-code |
-| 475 | — | fukamidori | 深緑 | #006e54 | iro-code |
-| 476 | — | akuiro | 灰汁色 | #9e9478 | iro-code |
-| 477 | — | midori | 緑 | #227d51 | iro-code |
-| 478 | — | kodaimurasaki | 古代紫 | #5f3f81 | iro-code |
-| 479 | — | kariyasu | 刈安 | #ffdb4f | iro-code |
-| 480 | — | masuhanairo | 舛花色 | #5b7e91 | iro-code |
-| 481 | — | kokutan | 黒檀 | #250d00 | iro-code |
-| 482 | — | wakamidori | 若緑 | #68be8d | iro-code |
-| 483 | — | danjurocha | 団十郎茶 | #9f563a | iro-code |
-| 484 | — | kokuboiro | 国防色 | #7b6c3e | iro-code |
-| 485 | — | akebonoiro | 曙色 | #f19072 | iro-code |
-| 486 | — | matchairo | 抹茶色 | #c5c56a | iro-code |
-| 487 | — | kachi | 褐 | #08192d | iro-code |
-| 488 | — | kaakiiro | カーキ色 | #c3b091 | iro-code |
-| 489 | — | minatonezumi | 湊鼠 | #80989b | iro-code |
-| 490 | — | matsubairo | 松葉色 | #42602d | iro-code |
-| 491 | — | kuchinashiiro | 梔子色 | #f6c555 | iro-code |
-| 492 | — | akacha | 赤茶 | #a0522d | iro-code |
-| 493 | — | rikuncha | 璃寛茶 | #6a5d21 | iro-code |
-| 494 | — | aomidori | 青緑 | #00a497 | iro-code |
-| 495 | — | himawari | 向日葵 | #f5b800 | iro-code |
-| 496 | — | sabitetsuonando | 錆鉄御納戸 | #485859 | iro-code |
-| 497 | — | usuhanairo | 薄花色 | #698aab | iro-code |
-| 498 | — | kachiiro | 勝色 | #4d5269 | iro-code |
-| 499 | — | koiai | 濃藍 | #002e4e | iro-code |
-| 500 | — | suzuiro | 錫色 | #9e93a3 | iro-code |
-| 501 | — | imayoiro | 今様色 | #d05a6e | iro-code |
-| 502 | — | kamenozoki | 瓶覗 | #c5e4ed | iro-code |
-| 503 | — | murasaki | 紫 | #592c63 | iro-code |
-| 504 | — | usukou | 淡香 | #f3bf88 | iro-code |
-| 505 | — | usuao | 薄青 | #93b69c | iro-code |
-| 506 | — | suna | 砂色 | #8b7355 | iro-code |
-| 507 | — | sakurairo | 桜色 | #feeeed | iro-code |
-| 508 | — | touka | 桃花 | #f19ca7 | iro-code |
-| 509 | — | konpeki | 紺碧 | #165e83 | iro-code |
-| 510 | — | akakouiro | 赤香色 | #f6b894 | iro-code |
-| 511 | — | asaake | 浅緋 | #df7163 | iro-code |
-| 512 | — | touou | 藤黄 | #f7c114 | iro-code |
-| 513 | — | umenezumi | 梅鼠 | #9e7a7a | iro-code |
-| 514 | — | entan | 鉛丹 | #d75455 | iro-code |
-| 515 | — | shinku | 真紅 | #8b0000 | iro-code |
-| 516 | — | yanagiiro | 柳色 | #a8c97f | iro-code |
-| 517 | — | wakakusairo | 若草色 | #abc900 | iro-code |
-| 518 | — | sunezumi | 素鼠 | #787d7b | iro-code |
-| 519 | — | shakudouiro | 赤銅色 | #7e0f09 | iro-code |
-| 520 | — | suzumeiro | 雀色 | #864337 | iro-code |
-| 521 | — | haizakura | 灰桜 | #d7c4bb | iro-code |
-| 522 | — | daidai | 橙 | #ee7800 | iro-code |
-| 523 | — | nanohanairo | 菜の花色 | #fcd900 | iro-code |
-| 524 | — | yamabatoiro | 山鳩色 | #767c6b | iro-code |
-| 525 | — | komurasaki | 濃紫 | #9400d3 | iro-code |
-| 526 | — | ginshu | 銀朱 | #f12b00 | iro-code |
-| 527 | — | kon | 紺 | #0f2350 | iro-code |
-| 528 | — | kusairo | 草色 | #7b8d42 | iro-code |
-| 529 | — | sabiiro | 錆色 | #6c3424 | iro-code |
-| 530 | — | gofun | 胡粉 | #f3f3f3 | iro-code |
-| 531 | — | gin | 銀 | #c0c0c0 | iro-code |
-| 532 | — | kinara | 黄楢 | #996c33 | iro-code |
-| 533 | — | nasukon | 茄子紺 | #824880 | iro-code |
-| 534 | — | oudoiro | 黄土色 | #c39143 | iro-code |
-| 535 | — | kakishibuiro | 柿渋色 | #bd7862 | iro-code |
-| 536 | — | korainando | 高麗納戸 | #2c4f54 | iro-code |
-| 537 | — | genjinezumi | 源氏鼠 | #847b89 | iro-code |
-| 538 | — | kikujin | 麹塵 | #b1b479 | iro-code |
-| 539 | — | keshizumiiro | 消炭色 | #595045 | iro-code |
-| 540 | — | karashiiro | 芥子色 | #d0af4c | iro-code |
-| 541 | — | wasabiiro | 山葵色 | #8ec298 | iro-code |
-| 542 | — | sensaicha | 仙斎茶 | #474b42 | iro-code |
-| 543 | — | hiiro | 緋色 | #dc143c | iro-code |
-| 544 | — | yanagisusutake | 柳煤竹 | #4a593d | iro-code |
-| 545 | — | azukiiro | 小豆色 | #96514d | iro-code |
-| 546 | — | hanadairo | 縹色 | #267ca7 | iro-code |
-| 547 | — | hisui | 翡翠色 | #00a86b | iro-code |
-| 548 | — | momoshiocha | 百入茶 | #1f3134 | iro-code |
-| 549 | — | tokusairo | 木賊色 | #22825d | iro-code |
-| 550 | — | chanezumi | 茶鼠 | #a99e93 | iro-code |
-| 551 | — | kimirucha | 黄海松茶 | #867835 | iro-code |
-| 552 | — | shion | 紫苑 | #8f77b5 | iro-code |
-| 553 | — | haiiro | 灰色 | #808080 | iro-code |
-| 554 | — | nokon | 濃紺 | #000080 | iro-code |
-| 555 | — | momoiro | 桃色 | #f58f98 | iro-code |
-| 556 | — | kenpouiro | 憲法色 | #543f32 | iro-code |
-| 557 | — | shirotsurubami | 白橡 | #dcb879 | iro-code |
-| 558 | — | benikakehana | 紅掛花 | #4e4f97 | iro-code |
-| 559 | — | rokocha | 路考茶 | #85654c | iro-code |
-| 560 | — | aitetsu | 藍鉄 | #393f4c | iro-code |
-| 561 | — | asagiiro | 浅黄色 | #ffcc33 | iro-code |
-| 562 | — | tamagoiro | 玉子色 | #fbc27b | iro-code |
-| 563 | — | wakanaeiro | 若苗色 | #c7dc68 | iro-code |
-| 564 | — | ebicha | 葡萄茶 | #6c2c2f | iro-code |
-| 565 | — | taikoh | 退紅 | #f8c3cd | iro-code |
-| 566 | — | kanzo | 萱草 | #fc9f4d | iro-code |
-| 567 | — | sabiasagi | 錆浅葱 | #5c9291 | iro-code |
-| 568 | — | kuwacha | 桑茶 | #c99833 | iro-code |
-| 569 | — | nakabeni | 中紅 | #db4d6d | iro-code |
-| 570 | — | kitsuneiro | 狐色 | #c48847 | iro-code |
-| 571 | — | saitazumairo | 左伊多津万色 | #328131 | iro-code |
-| 572 | — | aimirucha | 藍海松茶 | #0f4c3a | iro-code |
-| 573 | — | seiji | 青磁 | #69b0ac | iro-code |
-| 574 | — | edomurasaki | 江戸紫 | #884898 | iro-code |
-| 575 | — | akamurasaki | 赤紫 | #eb6ea5 | iro-code |
-| 576 | — | ayameiro | 菖蒲色 | #ba55d3 | iro-code |
-| 577 | — | sakuragai | 桜貝 | #fb9996 | iro-code |
-| 578 | — | tobiiro | 鳶色 | #85403a | iro-code |
-| 579 | — | anzuiro | 杏色 | #f4a466 | iro-code |
-| 580 | — | tetsuonando | 鉄御納戸 | #255359 | iro-code |
-| 581 | — | bengarairo | 弁柄色 | #8f2e14 | iro-code |
-| 582 | — | ten | 天 | #87ceeb | iro-code |
-| 583 | — | kujyakumidori | 孔雀緑 | #028760 | iro-code |
-| 584 | — | konkikyou | 紺桔梗 | #211e55 | iro-code |
-| 585 | — | suoukoh | 蘇芳香 | #a86965 | iro-code |
-| 586 | — | yanaginezumi | 柳鼠 | #808f7c | iro-code |
-| 587 | — | kogane | 黄金 | #ffc20e | iro-code |
-| 588 | — | niiro | 丹色 | #e45e32 | iro-code |
-| 589 | — | rikyunezumi | 利休鼠 | #707c74 | iro-code |
-| 590 | — | asagiiro | 浅葱色 | #00a4ac | iro-code |
-| 591 | — | kikyouiro | 桔梗色 | #6a4c9c | iro-code |
-| 592 | — | usumizuiro | 薄水色 | #bce1df | iro-code |
-| 593 | — | kinunezumi | 絹鼠 | #dddcd6 | iro-code |
-| 594 | — | tonokoiro | 砥粉色 | #f4dda5 | iro-code |
-| 595 | — | namari | 鉛 | #787878 | iro-code |
-| 596 | — | roiro | 呂色 | #0c0c0c | iro-code |
-| 597 | — | shikoku | 紫黒 | #14001a | iro-code |
-| 598 | — | sorairo | 空色 | #00bfff | iro-code |
-| 599 | — | kachikaeshi | 褐返 | #203744 | iro-code |
-| 600 | — | shuiro | 朱色 | #ef454a | iro-code |
-| 601 | — | hiwamoegi | 鶸萌黄 | #82ae46 | iro-code |
-| 602 | — | youkaniro | 羊羹色 | #6d3c14 | iro-code |
-| 603 | — | nouzumi | 濃墨 | #2f4f4f | iro-code |
-| 604 | — | urahayanagi | 裏葉柳 | #c1d8ac | iro-code |
-| 605 | — | tetsukon | 鉄紺 | #261e47 | iro-code |
-| 606 | — | rindo | 竜胆色 | #9079ad | iro-code |
-| 607 | — | kobaiiro | 紅梅色 | #e16b8c | iro-code |
-| 608 | — | akane | 茜 | #c91f37 | iro-code |
-| 609 | — | karakurenai | 韓紅花 | #d0104c | iro-code |
-| 610 | — | choshun | 長春 | #cc5959 | iro-code |
-| 611 | — | futaai | 二藍 | #70649a | iro-code |
-| 612 | — | shiou | 雌黄 | #f9c89b | iro-code |
-| 613 | — | kurenaiiro | 紅色 | #c22047 | iro-code |
-| 614 | — | neriiro | 練色 | #fff9e2 | iro-code |
-| 615 | — | miruiro | 海松色 | #4d5139 | iro-code |
-| 616 | — | nandoiro | 納戸色 | #008899 | iro-code |
-| 617 | — | karacha | 枯茶 | #8d6449 | iro-code |
-| 618 | — | ebiiro | 葡萄色-海老色 | #640125 | iro-code |
-| 619 | — | sabiseiji | 錆青磁 | #86a697 | iro-code |
-| 620 | — | sumi | 墨 | #1c1c1c | iro-code |
-| 621 | — | kourozen | 黄櫨染 | #7d532c | iro-code |
-| 622 | — | fukamurasaki | 深紫 | #4a225d | iro-code |
-| 623 | — | oribeiro | 織部色 | #125115 | iro-code |
-| 624 | — | kinariiro | 生成色 | #c2b280 | iro-code |
-| 625 | — | wakameiro | 若芽色 | #e0ebaf | iro-code |
-| 626 | — | yamabukiiro | 山吹色 | #f8b400 | iro-code |
-| 627 | — | kakitsubatairo | 杜若色 | #5e3862 | iro-code |
-| 628 | — | keshimurasaki | 滅紫 | #594255 | iro-code |
-| 629 | — | utsubushiiro | 空五倍子色 | #9d896c | iro-code |
-| 630 | — | kouiro | 香色 | #efcd9a | iro-code |
-
-※ wa-iro のローマ字は読み（ひらがな）からのヘボン式変換、iro-code はページスラッグの表記のまま。
+| # | 読み | ローマ字 | 色名 | HEX |
+|---|---|---|---|---|
+| 1 | あか | aka | 赤 | #e6002f |
+| 2 | べにあか | beniaka | 紅赤 | #d9333f |
+| 3 | じんざもみ | jinzamomi | 甚三紅 | #d23f40 |
+| 4 | ようこう | youkou | 洋紅 | #cf0030 |
+| 5 | くれない | kurenai | 紅 | #e60051 |
+| 6 | ざくろ | zakuro | 柘榴 | #c70532 |
+| 7 | あかね | akane | 茜 | #bf1648 |
+| 8 | しんく | shinku | 真紅 | #b80028 |
+| 9 | くれないのやしお | kurenainoyashio | 紅の八塩 | #b20024 |
+| 10 | こきあけ | kokiake | 深緋 | #b3000d |
+| 11 | ぎんしゅ | ginshu | 銀朱 | #c73e3a |
+| 12 | しょうじょうひ | shoujouhi | 猩猩緋 | #e7311d |
+| 13 | えんたん | entan | 鉛丹 | #e66a4f |
+| 14 | きんあか | kinaka | 金赤 | #e8380d |
+| 15 | きょうひ | kyouhi | 京緋 | #e94824 |
+| 16 | もみじ | momiji | 紅葉 | #e2421f |
+| 17 | しゅ | shu | 朱 | #e94709 |
+| 18 | なかべに | nakabeni | 中紅 | #eb6159 |
+| 19 | べにひ | benihi | 紅緋 | #ff8264 |
+| 20 | あけぼの | akebono | 曙 | #f8a484 |
+| 21 | そほ | soho | 赭 | #ff814a |
+| 22 | に | ni | 丹 | #ed6d46 |
+| 23 | かき | kaki | 柿 | #ed6d3d |
+| 24 | きあか | kiaka | 黄赤 | #ec6800 |
+| 25 | こいくちば | koikuchiba | 濃朽葉 | #e07400 |
+| 26 | こはく | kohaku | 琥珀 | #ca7a2c |
+| 27 | あめ | ame | 飴 | #d17e1d |
+| 28 | こうろぜん | kourozen | 黄櫨染 | #c67414 |
+| 29 | あかくちば | akakuchiba | 赤朽葉 | #db8449 |
+| 30 | にっけいいろ | nikkeiiro | 肉桂色 | #dd7a55 |
+| 31 | あらいしゅ | araishu | 洗朱 | #e37e58 |
+| 32 | あんず | anzu | 杏 | #f7b977 |
+| 33 | はねず | hanezu | 朱華 | #f4a57a |
+| 34 | こむぎ | komugi | 小麦 | #e59f5c |
+| 35 | きんもくせい | kinmokusei | 金木犀 | #e0803a |
+| 36 | にんじん | ninjin | 人参 | #ee7836 |
+| 37 | こうじ | kouji | 柑子 | #f6ad48 |
+| 38 | かんぞう | kanzou | 萱草 | #f49d43 |
+| 39 | けいかんせき | keikanseki | 鶏冠石 | #e79a3e |
+| 40 | だいだい | daidai | 橙 | #f08300 |
+| 41 | ひ | hi | 緋 | #d15a20 |
+| 42 | かば | kaba | 蒲 | #ba5126 |
+| 43 | たいしゃいろ | taishairo | 代赭色 | #bb541f |
+| 44 | れんが | renga | 煉瓦 | #b55233 |
+| 45 | あかさび | akasabi | 赤錆 | #8a3318 |
+| 46 | べんがら | bengara | 弁柄 | #8f2d12 |
+| 47 | とび | tobi | 鳶 | #8b4239 |
+| 48 | すおう | suou | 蘇芳 | #9e3d3e |
+| 49 | すずめ | suzume | 雀 | #954039 |
+| 50 | くり | kuri | 栗 | #762e05 |
+| 51 | しゃくどう | shakudou | 赤銅 | #72221a |
+| 52 | えびちゃ | ebicha | 海老茶 | #662933 |
+| 53 | くろちゃ | kurocha | 黒茶 | #4b2d16 |
+| 54 | くり | kuri | 涅 | #4e3f36 |
+| 55 | つるばみ | tsurubami | 橡色 | #60564f |
+| 56 | すすたけ | susutake | 煤竹 | #6b5146 |
+| 57 | こびちゃ | kobicha | 媚茶 | #706145 |
+| 58 | にせむらさき | nisemurasaki | 似紫 | #745858 |
+| 59 | けんぽう | kenpou | 憲法 | #594828 |
+| 60 | こげちゃ | kogecha | 焦茶 | #6f4d3e |
+| 61 | ようかん | youkan | 羊羹 | #74492b |
+| 62 | ちゃ | cha | 茶 | #8d5025 |
+| 63 | くりかわちゃ | kurikawacha | 栗皮茶 | #824522 |
+| 64 | ひわだ | hiwada | 檜皮 | #965036 |
+| 65 | かきしぶ | kakishibu | 柿渋 | #9b5438 |
+| 66 | あずき | azuki | 小豆 | #a0564d |
+| 67 | だんじゅうろうちゃ | danjuuroucha | 団十郎茶 | #a26540 |
+| 68 | しぶがみ | shibugami | 渋紙 | #926041 |
+| 69 | あかがね | akagane | 銅 | #a26748 |
+| 70 | ろこうちゃ | rokoucha | 路考茶 | #8c7042 |
+| 71 | たばこ | tabako | 煙草 | #996c3f |
+| 72 | くちば | kuchiba | 朽葉 | #917347 |
+| 73 | はりずり | harizuri | 榛摺 | #956f00 |
+| 74 | らくだいろ | rakudairo | 駱駝色 | #bf794e |
+| 75 | つち | tsuchi | 土 | #bc7b3d |
+| 76 | かわらけ | kawarake | 土器 | #be7552 |
+| 77 | くるみ | kurumi | 胡桃 | #bf783d |
+| 78 | しかんちゃ | shikancha | 芝翫茶 | #c49a69 |
+| 79 | さがねず | saganezu | 嵯峨鼠 | #c29b8f |
+| 80 | おうどいろ | oudoiro | 黄土 | #c39043 |
+| 81 | こがれこう | kogarekou | 焦香 | #c89259 |
+| 82 | えどちゃ | edocha | 江戸茶 | #d6a569 |
+| 83 | きゃら | kyara | 伽羅 | #e1b982 |
+| 84 | おきなちゃ | okinacha | 翁茶 | #e0bf9a |
+| 85 | くわぞめ | kuwazome | 桑染 | #dabc91 |
+| 86 | むぎわら | mugiwara | 麦藁 | #ecd38b |
+| 87 | かれの | kareno | 枯野 | #e4ce9d |
+| 88 | きくちば | kikuchiba | 黄朽葉 | #dfb755 |
+| 89 | べっこう | bekkou | 鼈甲 | #eac05d |
+| 90 | とうもろこし | toumorokoshi | 玉蜀黍 | #f2cf74 |
+| 91 | うすくちば | usukuchiba | 淡朽葉 | #e4b267 |
+| 92 | たまご | tamago | 卵 | #fcd475 |
+| 93 | あかこう | akakou | 赤香 | #f4c99a |
+| 94 | ちょうじ | chouji | 丁子 | #eac897 |
+| 95 | されがき | saregaki | 晒柿 | #f7ce98 |
+| 96 | みつだそう | mitsudasou | 密陀僧 | #fcd697 |
+| 97 | こがね | kogane | 黄金 | #ecc129 |
+| 98 | とうおう | touou | 藤黄 | #fbcf00 |
+| 99 | うこん | ukon | 鬱金 | #fabf13 |
+| 100 | やまぶき | yamabuki | 山吹 | #f8b500 |
+| 101 | ひまわり | himawari | 向日葵 | #fcc800 |
+| 102 | なのはな | nanohana | 菜の花 | #f6d600 |
+| 103 | かな | kana | 金 | #f9ca00 |
+| 104 | たんぽぽ | tanpopo | 蒲公英 | #ffd530 |
+| 105 | そが | soga | 承和 | #f7ed92 |
+| 106 | き | ki | 黄 | #ffd900 |
+| 107 | くちなし | kuchinashi | 支子 | #fddb5d |
+| 108 | ちゅうき | chuuki | 中黄 | #ffea00 |
+| 109 | きはだ | kihada | 黄檗 | #fef263 |
+| 110 | れもん | remon | 檸檬 | #ffef64 |
+| 111 | むしぐり | mushiguri | 蒸栗 | #f3e9be |
+| 112 | はだいろ | hadairo | 肌色 | #fce2c4 |
+| 113 | ぼけ | boke | 惚 | #eddece |
+| 114 | ぞうげ | zouge | 象牙 | #feecd2 |
+| 115 | ゆうおう | yuuou | 雄黄 | #fde7b3 |
+| 116 | たんこう | tankou | 淡黄 | #fbe89f |
+| 117 | とのこ | tonoko | 砥粉 | #f9e7b7 |
+| 118 | かりやす | kariyasu | 刈安 | #f5e56b |
+| 119 | わかな | wakana | 若菜 | #e6e49d |
+| 120 | おみなえし | ominaeshi | 女郎花 | #efecad |
+| 121 | びゃくろく | byakuroku | 白緑 | #d6e9ca |
+| 122 | うらやなぎ | urayanagi | 裏柳 | #d2dbc4 |
+| 123 | わさび | wasabi | 山葵 | #b4cf8f |
+| 124 | やなぎ | yanagi | 柳 | #c0ca9c |
+| 125 | まっちゃ | matcha | 抹茶 | #c4c46a |
+| 126 | なえ | nae | 苗 | #bcd079 |
+| 127 | わかば | wakaba | 若葉 | #b9d08b |
+| 128 | わかみどり | wakamidori | 若緑 | #a2cc89 |
+| 129 | わかくさ | wakakusa | 若草 | #c8d921 |
+| 130 | きみどり | kimidori | 黄緑 | #b8d200 |
+| 131 | もえぎ | moegi | 萌黄 | #aacf53 |
+| 132 | ひわ | hiwa | 鶸 | #d7cf3a |
+| 133 | なたねあぶら | nataneabura | 菜種油 | #bfa933 |
+| 134 | あおくちば | aokuchiba | 青朽葉 | #ada350 |
+| 135 | うぐいす | uguisu | 鶯 | #9d973b |
+| 136 | ねぎし | negishi | 根岸 | #91884a |
+| 137 | こじか | kojika | 子鹿 | #a89165 |
+| 138 | むささび | musasabi | 鼯鼠 | #9b8e82 |
+| 139 | あく | aku | 灰汁 | #b8b096 |
+| 140 | あま | ama | 亜麻 | #e1d1b3 |
+| 141 | すな | suna | 砂 | #d6c7b6 |
+| 142 | うつぶし | utsubushi | 空五倍子 | #b7a688 |
+| 143 | なまかべ | namakabe | 生壁 | #9e8d64 |
+| 144 | ばいこうちゃ | baikoucha | 梅幸茶 | #857736 |
+| 145 | みる | miru | 海松 | #706a3e |
+| 146 | りかんちゃ | rikancha | 璃寛茶 | #6e6636 |
+| 147 | きくじん | kikujin | 麹塵 | #6e7753 |
+| 148 | とかげ | tokage | 蜥蜴 | #687961 |
+| 149 | ちとせみどり | chitosemidori | 千歳緑 | #5a7561 |
+| 150 | おいみどり | oimidori | 老緑 | #3e5b35 |
+| 151 | あおに | aoni | 青丹 | #878e3d |
+| 152 | くさ | kusa | 草 | #7b8d41 |
+| 153 | こけ | koke | 苔 | #86964e |
+| 154 | やなぎちゃ | yanagicha | 柳茶 | #9da36a |
+| 155 | りきゅうねずみ | rikyuunezumi | 利休鼠 | #9ba582 |
+| 156 | あおしろつるばみ | aoshirotsurubami | 青白橡 | #85916d |
+| 157 | やまばと | yamabato | 山鳩 | #80876d |
+| 158 | まつば | matsuba | 松葉 | #839a5c |
+| 159 | やなぎぞめ | yanagizome | 柳染 | #91b37f |
+| 160 | せんりょく | senryoku | 鮮緑 | #67b255 |
+| 161 | あおやぎ | aoyagi | 青柳 | #7baa17 |
+| 162 | みどり | midori | 緑 | #3eb370 |
+| 163 | ひすい | hisui | 翡翠 | #3cab84 |
+| 164 | あおみどり | aomidori | 青緑 | #00a48d |
+| 165 | おうりょく | ouryoku | 鸚緑 | #00866b |
+| 166 | すい | sui | 翠 | #007e66 |
+| 167 | ときわ | tokiwa | 常磐 | #007c45 |
+| 168 | ろくしょう | rokushou | 緑青 | #4f8a5d |
+| 169 | ぬれは | nureha | 濡葉 | #367331 |
+| 170 | もえぎ | moegi | 萌葱 | #006d4d |
+| 171 | ゆずは | yuzuha | 柚葉 | #006242 |
+| 172 | ふかみどり | fukamidori | 深緑 | #005a42 |
+| 173 | おりべ | oribe | 織部 | #00512d |
+| 174 | てつ | tetsu | 鉄 | #005243 |
+| 175 | てつなんど | tetsunando | 鉄納戸 | #2d5667 |
+| 176 | おめしちゃ | omeshicha | 御召茶 | #426669 |
+| 177 | むしあお | mushiao | 虫襖 | #006350 |
+| 178 | かものは | kamonoha | 鴨の羽 | #007364 |
+| 179 | とくさ | tokusa | 木賊 | #3c765c |
+| 180 | なんど | nando | 納戸 | #007d8e |
+| 181 | へき | heki | 碧 | #007f89 |
+| 182 | しんばし | shinbashi | 新橋 | #64bcc7 |
+| 183 | あさぎいろ | asagiiro | 浅葱色 | #00a2af |
+| 184 | びゃくぐん | byakugun | 白群 | #78ccd2 |
+| 185 | みずあさぎ | mizuasagi | 水浅葱 | #74aea9 |
+| 186 | ふかがわねず | fukagawanezu | 深川鼠 | #7f9698 |
+| 187 | ちぐさ | chigusa | 千草 | #92b1a5 |
+| 188 | せいじ | seiji | 青磁 | #68b7a1 |
+| 189 | あおたけ | aotake | 青竹 | #7ebeab |
+| 190 | あさみどり | asamidori | 浅緑 | #bdd7ca |
+| 191 | そらいろねず | soraironezu | 空色鼠 | #b9c9d2 |
+| 192 | かめのぞきいろ | kamenozokiiro | 瓶覗色 | #a2d7dd |
+| 193 | みはなだ | mihanada | 水縹 | #7ec7d8 |
+| 194 | きぬたせいじ | kinutaseiji | 砧青磁 | #bbd3e6 |
+| 195 | そらいろ | sorairo | 空色 | #a0d8ef |
+| 196 | わすれなぐさ | wasurenagusa | 勿忘草 | #89c3eb |
+| 197 | つゆくさいろ | tsuyukusairo | 露草色 | #38a1db |
+| 198 | あお | ao | 青 | #0095d9 |
+| 199 | あま | ama | 天 | #0083c6 |
+| 200 | はなだ | hanada | 縹 | #2980af |
+| 201 | くじゃくあお | kujakuao | 孔雀青 | #00669f |
+| 202 | るりこん | rurikon | 瑠璃紺 | #1e50a2 |
+| 203 | うら | ura | 裏 | #0c5a85 |
+| 204 | あい | ai | 藍 | #3d597d |
+| 205 | ごす | gosu | 呉須 | #004676 |
+| 206 | こんじょう | konjou | 紺青 | #133463 |
+| 207 | こいあい | koiai | 濃藍 | #082752 |
+| 208 | あおかち | aokachi | 青褐 | #121d3b |
+| 209 | てつこん | tetsukon | 鉄紺 | #17184b |
+| 210 | はなこんじょう | hanakonjou | 花紺青 | #062c54 |
+| 211 | こんあい | konai | 紺藍 | #3b3176 |
+| 212 | めい | mei | 瞑 | #213d5d |
+| 213 | かきつばた | kakitsubata | 杜若 | #4653a2 |
+| 214 | ききょう | kikyou | 桔梗 | #5654a2 |
+| 215 | ふじなんど | fujinando | 藤納戸 | #706caa |
+| 216 | りんどう | rindou | 竜胆 | #6662a4 |
+| 217 | ぐんじょう | gunjou | 群青 | #4e67b0 |
+| 218 | うすぐんじょう | usugunjou | 薄群青 | #5383c2 |
+| 219 | みそら | misora | 御空 | #7c94c0 |
+| 220 | あおふじ | aofuji | 青藤 | #839cca |
+| 221 | べにかけそら | benikakesora | 紅掛空 | #999ab9 |
+| 222 | なにわねず | naniwanezu | 浪花鼠 | #d8bebd |
+| 223 | さくらねず | sakuranezu | 桜鼠 | #d3c2c1 |
+| 224 | はしたいろ | hashitairo | 半色 | #baafbf |
+| 225 | ふじ | fuji | 藤 | #bbbcde |
+| 226 | ふじむらさき | fujimurasaki | 藤紫 | #a59aca |
+| 227 | おうち | ouchi | 楝 | #a596c7 |
+| 228 | しおん | shion | 紫苑 | #968abd |
+| 229 | あおい | aoi | 葵 | #aa89bd |
+| 230 | わかむらさき | wakamurasaki | 若紫 | #be84b8 |
+| 231 | べにふじ | benifuji | 紅藤 | #d093bf |
+| 232 | きょうふじ | kyoufuji | 京藤 | #c08fb3 |
+| 233 | うめねず | umenezu | 梅鼠 | #b07da3 |
+| 234 | すみれ | sumire | 菫 | #a26aa9 |
+| 235 | むらさき | murasaki | 紫 | #8e4898 |
+| 236 | こだいむらさき | kodaimurasaki | 古代紫 | #895b8a |
+| 237 | えどむらさき | edomurasaki | 江戸紫 | #734e95 |
+| 238 | あおむらさき | aomurasaki | 青紫 | #6e4598 |
+| 239 | あやめ | ayame | 菖蒲 | #674196 |
+| 240 | ほんむらさき | honmurasaki | 本紫 | #612f85 |
+| 241 | しこん | shikon | 紫紺 | #460d43 |
+| 242 | こむらさき | komurasaki | 小紫 | #4b0d43 |
+| 243 | なすこん | nasukon | 茄子紺 | #4b1a47 |
+| 244 | くわのみ | kuwanomi | 桑の実 | #542658 |
+| 245 | ぶどう | budou | 葡萄 | #763166 |
+| 246 | むらさきしきぶ | murasakishikibu | 紫式部 | #90326d |
+| 247 | えび | ebi | 海老 | #7f2334 |
+| 248 | べにかば | benikaba | 紅樺 | #b3364f |
+| 249 | えんじいろ | enjiiro | 臙脂色 | #b94047 |
+| 250 | いまよう | imayou | 今様 | #c5475d |
+| 251 | いちご | ichigo | 苺 | #bb5561 |
+| 252 | うすべに | usubeni | 薄紅 | #b3535e |
+| 253 | ばら | bara | 薔薇 | #db536b |
+| 254 | べにひわ | benihiwa | 紅鶸 | #e9528e |
+| 255 | ぼたん | botan | 牡丹 | #e55a9b |
+| 256 | はぎ | hagi | 萩 | #e24f93 |
+| 257 | つつじ | tsutsuji | 躑躅 | #e95295 |
+| 258 | からくれない | karakurenai | 韓紅花 | #ff338d |
+| 259 | さんごしゅ | sangoshu | 珊瑚朱 | #f3275c |
+| 260 | うめがさね | umegasane | 梅重 | #e9546b |
+| 261 | あかむらさき | akamurasaki | 赤紫 | #f071ad |
+| 262 | むくげ | mukuge | 木槿 | #df7ea9 |
+| 263 | ちょうしゅん | choushun | 長春 | #e68683 |
+| 264 | からさけ | karasake | 乾鮭 | #eb9793 |
+| 265 | ももいろ | momoiro | 桃色 | #f09199 |
+| 266 | こうばいいろ | koubaiiro | 紅梅 | #f2a0a1 |
+| 267 | せきちく | sekichiku | 石竹 | #f7c8d6 |
+| 268 | あらぞめ | arazome | 退紅 | #e8b2aa |
+| 269 | にじ | niji | 虹 | #f2bbb8 |
+| 270 | とき | toki | 鴇 | #f4b3bf |
+| 271 | ひとえうめ | hitoeume | 一重梅 | #f6bdc0 |
+| 272 | なでしこ | nadeshiko | 撫子 | #f2c3ca |
+| 273 | ごしょぞめ | goshozome | 御所染 | #f8d8cd |
+| 274 | おとめ | otome | 乙女 | #f8d8c6 |
+| 275 | いっこんぞめ | ikkonzome | 一斤染 | #fbe1d4 |
+| 276 | たんこう | tankou | 淡紅 | #fae8e5 |
+| 277 | さくら | sakura | 桜 | #fef4f4 |
+| 278 | はいざくら | haizakura | 灰桜 | #eddbd8 |
+| 279 | かいはく | kaihaku | 灰白 | #f1ede1 |
+| 280 | おばな | obana | 尾花 | #fbf6e8 |
+| 281 | とりのこ | torinoko | 鳥の子 | #fffbeb |
+| 282 | にゅうはく | nyuuhaku | 乳白 | #fffffb |
+| 283 | じゅんぱく | junpaku | 純白 | #ffffff |
+| 284 | ごふんいろ | gofuniro | 胡粉色 | #fffffc |
+| 285 | しろ | shiro | 白 | #fffffe |
+| 286 | うのはな | unohana | 卯の花 | #fdfcfa |
+| 287 | しんじゅ | shinju | 真珠 | #fbfbf8 |
+| 288 | ぎんはくしょく | ginhakushoku | 銀白色 | #f6f6f6 |
+| 289 | げっぱく | geppaku | 月白 | #f6f7f8 |
+| 290 | きなり | kinari | 生成 | #fbfaf3 |
+| 291 | しろねり | shironeri | 白練 | #fcfaf2 |
+| 292 | なまがき | namagaki | 生牡蠣 | #f5f4eb |
+| 293 | そばきり | sobakiri | 蕎麦切 | #e1e5e4 |
+| 294 | はっきん | hakkin | 白金 | #e4e5e6 |
+| 295 | かすみ | kasumi | 霞 | #d8d6d7 |
+| 296 | うすずみ | usuzumi | 薄墨 | #bdbebe |
+| 297 | すず | suzu | 錫 | #b9bbbd |
+| 298 | ぎんねず | ginnezu | 銀鼠 | #b9b9b9 |
+| 299 | げんじねず | genjinezu | 源氏鼠 | #a5a0a0 |
+| 300 | ねずみ | nezumi | 鼠 | #949495 |
+| 301 | なまり | namari | 鉛 | #7a7c7d |
+| 302 | はい | hai | 灰 | #767676 |
+| 303 | けしずみ | keshizumi | 消炭 | #76726f |
+| 304 | にび | nibi | 鈍 | #666464 |
+| 305 | いぶしぎん | ibushigin | 燻銀 | #646364 |
+| 306 | すみ | sumi | 墨 | #373737 |
+| 307 | てつぐろ | tetsuguro | 鉄黒 | #232323 |
+| 308 | しっこく | shikkoku | 漆黒 | #212121 |
+| 309 | ふしかね | fushikane | 五倍子鉄漿 | #051419 |
+| 310 | びんろうじぞめ | binroujizome | 檳榔子染 | #000026 |
+| 311 | そうこく | soukoku | 蒼黒 | #000023 |
+| 312 | あんこく | ankoku | 暗黒 | #00001c |
+| 313 | くろ | kuro | 黒 | #080808 |
+| 314 | — | nisemurasaki | 似紫 | #513743 |
+| 315 | — | sabinezumi | 錆鼠 | #47585c |
+| 316 | — | kaimurasakiiro | 貝紫色 | #7f1184 |
+| 317 | — | usunibi | 薄鈍 | #adadad |
+| 318 | — | sumireiro | 菫色 | #705da8 |
+| 319 | — | gunjouiro | 群青色 | #465daa |
+| 320 | — | ginkaiiro | 銀灰色 | #91989f |
+| 321 | — | wakatakeiro | 若竹色 | #7ba23f |
+| 322 | — | rikyuucha | 利休茶 | #897845 |
+| 323 | — | ainezumi | 藍鼠 | #566c73 |
+| 324 | — | aka | 赤 | #ed1a3d |
+| 325 | — | fujinezumi | 藤鼠 | #6e75a4 |
+| 326 | — | fujimurasaki | 藤紫 | #8b81c3 |
+| 327 | — | rokushou | 緑青 | #24936e |
+| 328 | — | kuriiro | 栗色 | #762f07 |
+| 329 | — | yuuouiro | 雄黄色 | #ee9d19 |
+| 330 | — | taishairo | 代赭色 | #b36c3c |
+| 331 | — | karakurenai | 唐紅 | #d93448 |
+| 332 | — | shirahagi | 白萩 | #f2f1f3 |
+| 333 | — | hiwacha | 鶸茶 | #a5a051 |
+| 334 | — | kyomurasaki | 京紫 | #9d5b8b |
+| 335 | — | sencha | 煎茶色 | #855b32 |
+| 336 | — | kohakuiro | 琥珀色 | #ea930a |
+| 337 | — | mikan | 蜜柑色 | #ff8c00 |
+| 338 | — | mizuiro | 水色 | #00ced1 |
+| 339 | — | botaniro | 牡丹色 | #e761a4 |
+| 340 | — | shironeri | 白練 | #f5f5f5 |
+| 341 | — | rengairo | 煉瓦色 | #a0674b |
+| 342 | — | kuchibairo | 朽葉色 | #896a45 |
+| 343 | — | shojohi | 猩々緋 | #e2041b |
+| 344 | — | hiwa | 鶸 | #bec23f |
+| 345 | — | kabairo | 樺色 | #c5591a |
+| 346 | — | nurebairo | 濡羽色 | #000b00 |
+| 347 | — | araishu | 洗朱 | #fb966e |
+| 348 | — | noshimehana | 熨斗目花 | #426579 |
+| 349 | — | sumizome | 墨染 | #4f4f48 |
+| 350 | — | fukagawanezumi | 深川鼠 | #85a1a0 |
+| 351 | — | kachiiro | 搗色 | #4d4c61 |
+| 352 | — | araigaki | 洗柿 | #f0b694 |
+| 353 | — | koujiiro | 柑子色 | #f6ad49 |
+| 354 | — | aonibiiro | 青鈍色 | #324356 |
+| 355 | — | kuriume | 栗梅 | #904840 |
+| 356 | — | konjouiro | 紺青色 | #1a4472 |
+| 357 | — | usuiro | 薄色 | #a89dac |
+| 358 | — | namakabeiro | 生壁色 | #aa8c63 |
+| 359 | — | nadeshikoiro | 撫子色 | #eebbcb |
+| 360 | — | susutakeiro | 煤竹色 | #6f514c |
+| 361 | — | momoshiocha | 百塩茶 | #724938 |
+| 362 | — | aikobicha | 藍媚茶 | #4b4e2a |
+| 363 | — | kuriiro | 涅色 | #433634 |
+| 364 | — | sekichiku | 石竹色 | #f596aa |
+| 365 | — | akadaidai | 赤橙 | #f47a55 |
+| 366 | — | hashitairo | 半色 | #a69abd |
+| 367 | — | unohanairo | 卯の花色 | #fbfbf6 |
+| 368 | — | suzumeka | 雀茶 | #aa4f37 |
+| 369 | — | ukoniro | 鬱金色 | #fabf14 |
+| 370 | — | amairo | 亜麻色 | #d6c6af |
+| 371 | — | akani | 赤丹 | #ce5242 |
+| 372 | — | usukobai | 薄紅梅 | #e597b2 |
+| 373 | — | byakuroku | 白緑 | #a8d8b9 |
+| 374 | — | mirucha | 海松茶 | #62592c |
+| 375 | — | chigusa | 千草色 | #3a8fb7 |
+| 376 | — | kiniro | 金色 | #ffd700 |
+| 377 | — | kurumiiro | 胡桃色 | #a86f4c |
+| 378 | — | edocha | 江戸茶 | #af5f3c |
+| 379 | — | tokiwairo | 常磐色 | #007b43 |
+| 380 | — | fujinando | 藤納戸 | #9790a4 |
+| 381 | — | murasakinibi | 紫鈍 | #966f9c |
+| 382 | — | shinku | 深紅 | #b22222 |
+| 383 | — | beniukon | 紅鬱金 | #e98b2a |
+| 384 | — | oitakeiro | 老竹色 | #769164 |
+| 385 | — | kyarairo | 伽羅色 | #d8a373 |
+| 386 | — | usuzumi | 薄墨 | #a9a9a9 |
+| 387 | — | kokeiro | 苔色 | #78882d |
+| 388 | — | chairo | 茶色 | #994c00 |
+| 389 | — | kariyasuiro | 苅安色 | #ffd768 |
+| 390 | — | kobicha | 媚茶 | #716246 |
+| 391 | — | gureniro | 紅蓮色 | #ad002d |
+| 392 | — | midori | 翠 | #00a381 |
+| 393 | — | kincha | 金茶 | #c7802d |
+| 394 | — | wakanairo | 若菜色 | #ccde68 |
+| 395 | — | remoniro | 檸檬色 | #fff450 |
+| 396 | — | kurobeni | 黒紅 | #302833 |
+| 397 | — | tokiwamidori | 常磐緑 | #00533f |
+| 398 | — | magaibeni | 紛紅 | #fb3c02 |
+| 399 | — | tankoh | 淡黄 | #f8e58c |
+| 400 | — | usubeni | 薄紅 | #f08f90 |
+| 401 | — | kurikawacha | 栗皮茶 | #7d4e2d |
+| 402 | — | mizugaki | 水がき | #b9887d |
+| 403 | — | chitosemidori | 千歳緑 | #36563c |
+| 404 | — | kicha | 黄茶 | #956f29 |
+| 405 | — | onandoiro | 御納戸色 | #5f9ea0 |
+| 406 | — | enjiiro | 臙脂色 | #b3424a |
+| 407 | — | ebizome | 葡萄染 | #7a4171 |
+| 408 | — | ikkonzome | 一斤染 | #f5b199 |
+| 409 | — | murasakisuishou | 紫水晶 | #8b00ff |
+| 410 | — | kurotetsu | 黒鉄 | #281a14 |
+| 411 | — | komugiiro | 小麦色 | #e4a343 |
+| 412 | — | ginsusutake | 銀煤竹 | #856b55 |
+| 413 | — | tomekon | 留紺 | #1c305c |
+| 414 | — | kuwazome | 桑染 | #64363c |
+| 415 | — | kawarakeiro | 土器色 | #c37854 |
+| 416 | — | mokuraniro | 木蘭色 | #c7b370 |
+| 417 | — | mizuasagi | 水浅葱 | #66bab7 |
+| 418 | — | hadairo | 肌色 | #f1bb93 |
+| 419 | — | sakuranezumi | 桜鼠 | #b19693 |
+| 420 | — | kuro | 黒 | #000000 |
+| 421 | — | benikabairo | 紅樺色 | #bb5548 |
+| 422 | — | hanaasagi | 花浅葱 | #1e88a8 |
+| 423 | — | omeshicha | 御召茶 | #43676b |
+| 424 | — | benihi | 紅緋 | #f83929 |
+| 425 | — | beniaka | 紅赤 | #d7003a |
+| 426 | — | konezumi | 濃鼠 | #696969 |
+| 427 | — | iwaicha | 岩井茶 | #6b6f59 |
+| 428 | — | hatobairo | 鳩羽色 | #95859c |
+| 429 | — | shikkoku | 漆黒 | #0d0015 |
+| 430 | — | naeiro | 苗色 | #86c166 |
+| 431 | — | aomurasaki | 青紫 | #6f51a1 |
+| 432 | — | wasurenagusairo | 勿忘草色 | #9cc5e6 |
+| 433 | — | uguisu | 鶯 | #6c6a2d |
+| 434 | — | hashibamiiro | 榛色 | #bfa46f |
+| 435 | — | ruriiro | 瑠璃色 | #2a5caa |
+| 436 | — | kabacha | 樺茶 | #b35c37 |
+| 437 | — | asamidori | 浅緑 | #88cb7f |
+| 438 | — | soho | 赭 | #ab6953 |
+| 439 | — | roiro | 蝋色 | #2b2b2b |
+| 440 | — | tokiiro | 鴇色 | #eea9a9 |
+| 441 | — | ao | 青 | #0067c0 |
+| 442 | — | murasakitobi | 紫鳶 | #5f414b |
+| 443 | — | shiracha | 白茶 | #bc9f77 |
+| 444 | — | uguisucha | 鶯茶 | #715c1f |
+| 445 | — | hiwadairo | 桧皮色 | #7b4334 |
+| 446 | — | negishiiro | 根岸色 | #908e65 |
+| 447 | — | kiaka | 黄赤 | #e17b34 |
+| 448 | — | yomogiiro | 蓬色 | #616b07 |
+| 449 | — | tsuyukusairo | 露草色 | #21a0db |
+| 450 | — | shironezumi | 白鼠 | #bdc0ba |
+| 451 | — | suou | 蘇芳 | #8e354a |
+| 452 | — | moegiiro | 萌葱色 | #006c4f |
+| 453 | — | barairo | 薔薇色 | #e73275 |
+| 454 | — | karacha | 唐茶 | #a06705 |
+| 455 | — | rurikon | 瑠璃紺 | #0b346e |
+| 456 | — | haiume | 灰梅 | #e8d3d1 |
+| 457 | — | aotake | 青竹 | #00896c |
+| 458 | — | shikon | 紫紺 | #3c2f41 |
+| 459 | — | nibiiro | 鈍色 | #727171 |
+| 460 | — | kihadairo | 黄蘗色 | #fcf16e |
+| 461 | — | fujiiro | 藤色 | #afb4db |
+| 462 | — | hisame | 緋褪 | #922628 |
+| 463 | — | sangoiro | 珊瑚色 | #f17c67 |
+| 464 | — | akabeni | 赤紅 | #cb4042 |
+| 465 | — | torinokoiro | 鳥の子色 | #fff1cf |
+| 466 | — | shishiiro | 宍色 | #efab93 |
+| 467 | — | aoni | 青丹 | #858954 |
+| 468 | — | ameiro | 飴色 | #cd6118 |
+| 469 | — | shimbashiiro | 新橋色 | #59b9c6 |
+| 470 | — | byakugun | 白群 | #78c2c4 |
+| 471 | — | kogarekou | 焦香 | #ae7c4f |
+| 472 | — | seiheki | 青碧 | #268785 |
+| 473 | — | tamago | 卵色 | #ffe4b5 |
+| 474 | — | kogecha | 焦茶 | #6c3524 |
+| 475 | — | fukamidori | 深緑 | #006e54 |
+| 476 | — | akuiro | 灰汁色 | #9e9478 |
+| 477 | — | midori | 緑 | #227d51 |
+| 478 | — | kodaimurasaki | 古代紫 | #5f3f81 |
+| 479 | — | kariyasu | 刈安 | #ffdb4f |
+| 480 | — | masuhanairo | 舛花色 | #5b7e91 |
+| 481 | — | kokutan | 黒檀 | #250d00 |
+| 482 | — | wakamidori | 若緑 | #68be8d |
+| 483 | — | danjurocha | 団十郎茶 | #9f563a |
+| 484 | — | kokuboiro | 国防色 | #7b6c3e |
+| 485 | — | akebonoiro | 曙色 | #f19072 |
+| 486 | — | matchairo | 抹茶色 | #c5c56a |
+| 487 | — | kachi | 褐 | #08192d |
+| 488 | — | kaakiiro | カーキ色 | #c3b091 |
+| 489 | — | minatonezumi | 湊鼠 | #80989b |
+| 490 | — | matsubairo | 松葉色 | #42602d |
+| 491 | — | kuchinashiiro | 梔子色 | #f6c555 |
+| 492 | — | akacha | 赤茶 | #a0522d |
+| 493 | — | rikuncha | 璃寛茶 | #6a5d21 |
+| 494 | — | aomidori | 青緑 | #00a497 |
+| 495 | — | himawari | 向日葵 | #f5b800 |
+| 496 | — | sabitetsuonando | 錆鉄御納戸 | #485859 |
+| 497 | — | usuhanairo | 薄花色 | #698aab |
+| 498 | — | kachiiro | 勝色 | #4d5269 |
+| 499 | — | koiai | 濃藍 | #002e4e |
+| 500 | — | suzuiro | 錫色 | #9e93a3 |
+| 501 | — | imayoiro | 今様色 | #d05a6e |
+| 502 | — | kamenozoki | 瓶覗 | #c5e4ed |
+| 503 | — | murasaki | 紫 | #592c63 |
+| 504 | — | usukou | 淡香 | #f3bf88 |
+| 505 | — | usuao | 薄青 | #93b69c |
+| 506 | — | suna | 砂色 | #8b7355 |
+| 507 | — | sakurairo | 桜色 | #feeeed |
+| 508 | — | touka | 桃花 | #f19ca7 |
+| 509 | — | konpeki | 紺碧 | #165e83 |
+| 510 | — | akakouiro | 赤香色 | #f6b894 |
+| 511 | — | asaake | 浅緋 | #df7163 |
+| 512 | — | touou | 藤黄 | #f7c114 |
+| 513 | — | umenezumi | 梅鼠 | #9e7a7a |
+| 514 | — | entan | 鉛丹 | #d75455 |
+| 515 | — | shinku | 真紅 | #8b0000 |
+| 516 | — | yanagiiro | 柳色 | #a8c97f |
+| 517 | — | wakakusairo | 若草色 | #abc900 |
+| 518 | — | sunezumi | 素鼠 | #787d7b |
+| 519 | — | shakudouiro | 赤銅色 | #7e0f09 |
+| 520 | — | suzumeiro | 雀色 | #864337 |
+| 521 | — | haizakura | 灰桜 | #d7c4bb |
+| 522 | — | daidai | 橙 | #ee7800 |
+| 523 | — | nanohanairo | 菜の花色 | #fcd900 |
+| 524 | — | yamabatoiro | 山鳩色 | #767c6b |
+| 525 | — | komurasaki | 濃紫 | #9400d3 |
+| 526 | — | ginshu | 銀朱 | #f12b00 |
+| 527 | — | kon | 紺 | #0f2350 |
+| 528 | — | kusairo | 草色 | #7b8d42 |
+| 529 | — | sabiiro | 錆色 | #6c3424 |
+| 530 | — | gofun | 胡粉 | #f3f3f3 |
+| 531 | — | gin | 銀 | #c0c0c0 |
+| 532 | — | kinara | 黄楢 | #996c33 |
+| 533 | — | nasukon | 茄子紺 | #824880 |
+| 534 | — | oudoiro | 黄土色 | #c39143 |
+| 535 | — | kakishibuiro | 柿渋色 | #bd7862 |
+| 536 | — | korainando | 高麗納戸 | #2c4f54 |
+| 537 | — | genjinezumi | 源氏鼠 | #847b89 |
+| 538 | — | kikujin | 麹塵 | #b1b479 |
+| 539 | — | keshizumiiro | 消炭色 | #595045 |
+| 540 | — | karashiiro | 芥子色 | #d0af4c |
+| 541 | — | wasabiiro | 山葵色 | #8ec298 |
+| 542 | — | sensaicha | 仙斎茶 | #474b42 |
+| 543 | — | hiiro | 緋色 | #dc143c |
+| 544 | — | yanagisusutake | 柳煤竹 | #4a593d |
+| 545 | — | azukiiro | 小豆色 | #96514d |
+| 546 | — | hanadairo | 縹色 | #267ca7 |
+| 547 | — | hisui | 翡翠色 | #00a86b |
+| 548 | — | momoshiocha | 百入茶 | #1f3134 |
+| 549 | — | tokusairo | 木賊色 | #22825d |
+| 550 | — | chanezumi | 茶鼠 | #a99e93 |
+| 551 | — | kimirucha | 黄海松茶 | #867835 |
+| 552 | — | shion | 紫苑 | #8f77b5 |
+| 553 | — | haiiro | 灰色 | #808080 |
+| 554 | — | nokon | 濃紺 | #000080 |
+| 555 | — | momoiro | 桃色 | #f58f98 |
+| 556 | — | kenpouiro | 憲法色 | #543f32 |
+| 557 | — | shirotsurubami | 白橡 | #dcb879 |
+| 558 | — | benikakehana | 紅掛花 | #4e4f97 |
+| 559 | — | rokocha | 路考茶 | #85654c |
+| 560 | — | aitetsu | 藍鉄 | #393f4c |
+| 561 | — | asagiiro | 浅黄色 | #ffcc33 |
+| 562 | — | tamagoiro | 玉子色 | #fbc27b |
+| 563 | — | wakanaeiro | 若苗色 | #c7dc68 |
+| 564 | — | ebicha | 葡萄茶 | #6c2c2f |
+| 565 | — | taikoh | 退紅 | #f8c3cd |
+| 566 | — | kanzo | 萱草 | #fc9f4d |
+| 567 | — | sabiasagi | 錆浅葱 | #5c9291 |
+| 568 | — | kuwacha | 桑茶 | #c99833 |
+| 569 | — | nakabeni | 中紅 | #db4d6d |
+| 570 | — | kitsuneiro | 狐色 | #c48847 |
+| 571 | — | saitazumairo | 左伊多津万色 | #328131 |
+| 572 | — | aimirucha | 藍海松茶 | #0f4c3a |
+| 573 | — | seiji | 青磁 | #69b0ac |
+| 574 | — | edomurasaki | 江戸紫 | #884898 |
+| 575 | — | akamurasaki | 赤紫 | #eb6ea5 |
+| 576 | — | ayameiro | 菖蒲色 | #ba55d3 |
+| 577 | — | sakuragai | 桜貝 | #fb9996 |
+| 578 | — | tobiiro | 鳶色 | #85403a |
+| 579 | — | anzuiro | 杏色 | #f4a466 |
+| 580 | — | tetsuonando | 鉄御納戸 | #255359 |
+| 581 | — | bengarairo | 弁柄色 | #8f2e14 |
+| 582 | — | ten | 天 | #87ceeb |
+| 583 | — | kujyakumidori | 孔雀緑 | #028760 |
+| 584 | — | konkikyou | 紺桔梗 | #211e55 |
+| 585 | — | suoukoh | 蘇芳香 | #a86965 |
+| 586 | — | yanaginezumi | 柳鼠 | #808f7c |
+| 587 | — | kogane | 黄金 | #ffc20e |
+| 588 | — | niiro | 丹色 | #e45e32 |
+| 589 | — | rikyunezumi | 利休鼠 | #707c74 |
+| 590 | — | asagiiro | 浅葱色 | #00a4ac |
+| 591 | — | kikyouiro | 桔梗色 | #6a4c9c |
+| 592 | — | usumizuiro | 薄水色 | #bce1df |
+| 593 | — | kinunezumi | 絹鼠 | #dddcd6 |
+| 594 | — | tonokoiro | 砥粉色 | #f4dda5 |
+| 595 | — | namari | 鉛 | #787878 |
+| 596 | — | roiro | 呂色 | #0c0c0c |
+| 597 | — | shikoku | 紫黒 | #14001a |
+| 598 | — | sorairo | 空色 | #00bfff |
+| 599 | — | kachikaeshi | 褐返 | #203744 |
+| 600 | — | shuiro | 朱色 | #ef454a |
+| 601 | — | hiwamoegi | 鶸萌黄 | #82ae46 |
+| 602 | — | youkaniro | 羊羹色 | #6d3c14 |
+| 603 | — | nouzumi | 濃墨 | #2f4f4f |
+| 604 | — | urahayanagi | 裏葉柳 | #c1d8ac |
+| 605 | — | tetsukon | 鉄紺 | #261e47 |
+| 606 | — | rindo | 竜胆色 | #9079ad |
+| 607 | — | kobaiiro | 紅梅色 | #e16b8c |
+| 608 | — | akane | 茜 | #c91f37 |
+| 609 | — | karakurenai | 韓紅花 | #d0104c |
+| 610 | — | choshun | 長春 | #cc5959 |
+| 611 | — | futaai | 二藍 | #70649a |
+| 612 | — | shiou | 雌黄 | #f9c89b |
+| 613 | — | kurenaiiro | 紅色 | #c22047 |
+| 614 | — | neriiro | 練色 | #fff9e2 |
+| 615 | — | miruiro | 海松色 | #4d5139 |
+| 616 | — | nandoiro | 納戸色 | #008899 |
+| 617 | — | karacha | 枯茶 | #8d6449 |
+| 618 | — | ebiiro | 葡萄色-海老色 | #640125 |
+| 619 | — | sabiseiji | 錆青磁 | #86a697 |
+| 620 | — | sumi | 墨 | #1c1c1c |
+| 621 | — | kourozen | 黄櫨染 | #7d532c |
+| 622 | — | fukamurasaki | 深紫 | #4a225d |
+| 623 | — | oribeiro | 織部色 | #125115 |
+| 624 | — | kinariiro | 生成色 | #c2b280 |
+| 625 | — | wakameiro | 若芽色 | #e0ebaf |
+| 626 | — | yamabukiiro | 山吹色 | #f8b400 |
+| 627 | — | kakitsubatairo | 杜若色 | #5e3862 |
+| 628 | — | keshimurasaki | 滅紫 | #594255 |
+| 629 | — | utsubushiiro | 空五倍子色 | #9d896c |
+| 630 | — | kouiro | 香色 | #efcd9a |
