@@ -1,6 +1,7 @@
-# 和色 – 色一覧
+# 和色 (wairo) – Color List
 
-- 630色（HEX重複は除外、小文字表記に統一）
+- 630 traditional Japanese colors (和色)
+- Colors with the same HEX code are kept once, written in lowercase
 
 | # | 読み | ローマ字 | 色名 | HEX |
 |---|---|---|---|---|
