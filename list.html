@@ -6,7 +6,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#181818;--panel:#222;--ink:#eee}}
 *{box-sizing:border-box}
 body{margin:0;font:14px/1.5 -apple-system,"Hiragino Sans",sans-serif;background:var(--bg);color:var(--ink)}
-header{position:sticky;top:0;z-index:5;padding:12px 16px;background:var(--bg);border-bottom:1px solid #8884;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+header{position:sticky;top:0;z-index:5;padding:14px 24px;background:var(--bg);border-bottom:1px solid #8884;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 h1{font-size:16px;margin:0 10px 0 0}
 input[type=search]{flex:1;min-width:200px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font-size:14px}
 #count{font-size:12px;opacity:.65;white-space:nowrap}
@@ -14,14 +14,14 @@ nav{display:flex;gap:8px;margin-left:auto}
 nav a{font-size:13px;text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px;transition:background-color 140ms var(--ease-out)}
 @media (hover:hover) and (pointer:fine){nav a:hover{background:#8881}}
 nav a:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:12px;padding:16px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:16px;padding:24px}
 .c{border-radius:12px;overflow:hidden;background:var(--panel);box-shadow:0 1px 3px #0002;cursor:copy;transition:transform 140ms var(--ease-out),box-shadow 160ms var(--ease-out)}
 @media (hover:hover) and (pointer:fine){.c:hover{transform:translateY(-2px);box-shadow:0 6px 18px #0002}}
 .c:active{transform:scale(.985)}
 .c:focus-visible{outline:2px solid #0a84ff;outline-offset:2px}
 .sw{height:108px;display:flex;align-items:flex-end;justify-content:flex-end;padding:6px 8px;border:1px solid #0002}
 .hx{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(0,0,0,.55);color:#fff;padding:2px 6px;border-radius:6px}
-.meta{padding:8px 10px 10px;display:flex;flex-direction:column;gap:1px}
+.meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px}
 .meta b{font-size:14px;font-weight:600}
 .k{font-size:11px;opacity:.7}
 .c.copied{box-shadow:0 0 0 2px #0a84ff,0 4px 14px #0002}
